@@ -1,7 +1,10 @@
-# Local sealed markets + raw captures (~180GB+) — too large for GitHub
-/data/
+# Local data except geopolitics sealed markets (split for GitHub)
+/data/**
+!/data/geopolitics/
+!/data/geopolitics/**
 /raw/
 /logs/
+/dist/
 
 # Rebuilt feature shards
 /analysis/features/
@@ -29,7 +32,9 @@ Thumbs.db
 .idea/
 .vscode/
 
-# Large local DBs / dumps
+# Large local DBs / dumps (geopolitics markets are allowed; oversized ones
+# are stored as *.partNNN and listed in data/geopolitics/markets/.gitignore)
 *.sqlite3
 !tests/**/*.sqlite3
+!data/geopolitics/markets/*.sqlite3
 research.sqlite3

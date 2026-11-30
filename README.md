@@ -135,11 +135,27 @@ Trades require `trade_id`, `wallet`, `market_id`, `timestamp`, `side`, `outcome`
 
 The `ingest` command stores this normalized data idempotently in SQLite. The `holdout` command ranks wallets using markets resolved on or before the cutoff and evaluates only eligible wallets on later-resolved markets.
 
-## Data (not in git)
+## Data
 
-Sealed market SQLite files and feature caches live under `data/` and `analysis/features/` on the machine that ran the fetches. Together they are on the order of **hundreds of GB**, with individual files well over GitHub’s 100 MB limit, so they are **gitignored** and not pushed.
+GitHub will not accept ~30 GB of geopolitics markets as normal git objects (push fails with HTTP 500 / connection resets). **Geopolitics sealed markets** are published as a **GitHub Release** instead (`geopolitics-data-v1`), split into &lt;2 GB tar volumes. Oversized individual DBs inside that bundle are further split into `*.sqlite3.partNNN` chunks.
 
-Rebuild locally with the existing fetch commands, for example:
+After cloning the code repo:
+
+```powershell
+# requires GitHub CLI (gh) authenticated
+python scripts/download_geopolitics_release.py
+# downloads release assets, extracts into data/geopolitics, then assembles part files
+```
+
+Or manually:
+
+```powershell
+gh release download geopolitics-data-v1 --repo ZishaanM/PolyMkt-Anomaly-Detector --dir dist/geopolitics-download
+# extract each geopolitics-data.tar.* at the repo root, then:
+python scripts/assemble_geopolitics_parts.py
+```
+
+Other categories, raw captures, and `analysis/features/` stay local/gitignored. Rebuild or extend with:
 
 ```powershell
 $env:PYTHONPATH="src"
@@ -147,7 +163,7 @@ python -m market_lab fetch-category --category geopolitics --resolved-after 2025
 python -m market_lab anomaly-trades --category geopolitics --database data --minimum-dollars 100 --max-entry-price 0.95
 ```
 
-Small analysis reports and scripts under `analysis/*.json` / `analysis/*.py` are kept in the repo.
+Maintainers: `python scripts/split_geopolitics_for_github.py` then `python scripts/pack_geopolitics_release.py`, then upload `dist/geopolitics-release/*` to the release.
 
 ## Safety boundary
 
