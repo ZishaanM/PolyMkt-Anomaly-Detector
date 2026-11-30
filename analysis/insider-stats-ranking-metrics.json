@@ -1,0 +1,201 @@
+{
+  "n_scored": 954278,
+  "n_gold": 147,
+  "prevalence": 0.00015404,
+  "ks": [
+    10,
+    50,
+    100,
+    500,
+    954,
+    1000,
+    5000,
+    9543
+  ],
+  "models": {
+    "isolation": {
+      "roc_auc": 0.753039,
+      "pr_auc": 0.000357,
+      "precision_at_k": {
+        "10": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "50": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "100": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "500": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "954": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "1000": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "5000": {
+          "precision": 0.0002,
+          "hits": 1,
+          "recall": 0.006803
+        },
+        "9543": {
+          "precision": 0.000524,
+          "hits": 5,
+          "recall": 0.034014
+        }
+      }
+    },
+    "gmm": {
+      "roc_auc": 0.69539,
+      "pr_auc": 0.000289,
+      "precision_at_k": {
+        "10": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "50": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "100": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "500": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "954": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "1000": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "5000": {
+          "precision": 0.0008,
+          "hits": 4,
+          "recall": 0.027211
+        },
+        "9543": {
+          "precision": 0.000524,
+          "hits": 5,
+          "recall": 0.034014
+        }
+      }
+    },
+    "statistical": {
+      "roc_auc": 0.726606,
+      "pr_auc": 0.000511,
+      "precision_at_k": {
+        "10": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "50": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "100": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "500": {
+          "precision": 0.002,
+          "hits": 1,
+          "recall": 0.006803
+        },
+        "954": {
+          "precision": 0.001048,
+          "hits": 1,
+          "recall": 0.006803
+        },
+        "1000": {
+          "precision": 0.001,
+          "hits": 1,
+          "recall": 0.006803
+        },
+        "5000": {
+          "precision": 0.0012,
+          "hits": 6,
+          "recall": 0.040816
+        },
+        "9543": {
+          "precision": 0.001048,
+          "hits": 10,
+          "recall": 0.068027
+        }
+      }
+    },
+    "consensus": {
+      "roc_auc": 0.768318,
+      "pr_auc": 0.000525,
+      "precision_at_k": {
+        "10": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "50": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "100": {
+          "precision": 0.0,
+          "hits": 0,
+          "recall": 0.0
+        },
+        "500": {
+          "precision": 0.002,
+          "hits": 1,
+          "recall": 0.006803
+        },
+        "954": {
+          "precision": 0.004193,
+          "hits": 4,
+          "recall": 0.027211
+        },
+        "1000": {
+          "precision": 0.004,
+          "hits": 4,
+          "recall": 0.027211
+        },
+        "5000": {
+          "precision": 0.001,
+          "hits": 5,
+          "recall": 0.034014
+        },
+        "9543": {
+          "precision": 0.000629,
+          "hits": 6,
+          "recall": 0.040816
+        }
+      }
+    }
+  }
+}

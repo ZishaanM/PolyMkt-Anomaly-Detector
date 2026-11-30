@@ -1,0 +1,29 @@
+{
+  "aggregation": "max",
+  "features": [
+    "log_relative_size",
+    "log_wallet_amount_ratio",
+    "log_market_amount_ratio",
+    "longshotness",
+    "wallet_newness",
+    "book_quietness"
+  ],
+  "before_mean_4feats": {
+    "model": "statistical_old_mean",
+    "baseline_flag_rate": 0.01,
+    "gold_flag_rate": 0.0,
+    "gold_flagged": 0,
+    "n_gold": 153,
+    "lift": 0.0,
+    "flagged_total": 16418
+  },
+  "after_max_expanded": {
+    "model": "statistical_new_max",
+    "baseline_flag_rate": 0.01,
+    "gold_flag_rate": 0.0588,
+    "gold_flagged": 9,
+    "n_gold": 153,
+    "lift": 5.88,
+    "flagged_total": 16420
+  }
+}

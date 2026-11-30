@@ -1,0 +1,35 @@
+# Local sealed markets + raw captures (~180GB+) — too large for GitHub
+/data/
+/raw/
+/logs/
+
+# Rebuilt feature shards
+/analysis/features/
+/analysis/v5-16-features/
+/analysis/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Environments / tooling
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Large local DBs / dumps
+*.sqlite3
+!tests/**/*.sqlite3
+research.sqlite3

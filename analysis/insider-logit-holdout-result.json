@@ -1,0 +1,175 @@
+{
+  "freeze_file": "C:\\Users\\zisha\\PolyMkt-Anamoly-Detector\\analysis\\insider-logit-test-set.json",
+  "signed_off": false,
+  "protocol": {
+    "description": "Final holdout: all scored purchases from ricosuave666/Rundeep and Fresh-Iran-0xEFD0, plus 10 non-gold negatives per test positive, sampled once with seed 42. Training never sees these rows.",
+    "test_positive_wallets": [
+      "ricosuave666/Rundeep",
+      "Fresh-Iran-0xEFD0"
+    ],
+    "neg_per_pos": 10,
+    "random_state": 42,
+    "category": "geopolitics",
+    "minimum_dollars": 100.0,
+    "features": [
+      "log_dollars",
+      "longshotness",
+      "log_relative_size",
+      "log_hours_to_scheduled_end",
+      "log_market_age_hours",
+      "log_pre_volume_surge",
+      "pre_price_move",
+      "log_trailing_active_wallets",
+      "log_wallet_prior_trades",
+      "log_wallet_amount_ratio",
+      "log_market_amount_ratio",
+      "log_event_markets"
+    ],
+    "model": "RobustScaler(10-90) + LogisticRegression(C=1, class_weight=balanced, lbfgs)"
+  },
+  "train": {
+    "n": 825,
+    "positives_by_wallet": {
+      "Bubblemaps-linked": 38,
+      "nothingeverhappens911": 18,
+      "Skoobidoobnj": 19
+    },
+    "metrics": {
+      "n": 825,
+      "n_pos": 75,
+      "n_neg": 750,
+      "accuracy": 0.9382,
+      "balanced_accuracy": 0.948,
+      "precision": 0.6,
+      "recall": 0.96,
+      "f1": 0.7385,
+      "roc_auc": 0.9813,
+      "tp": 72,
+      "fp": 48,
+      "tn": 702,
+      "fn": 3,
+      "threshold": 0.5,
+      "score_pos_mean": 0.9006,
+      "score_neg_mean": 0.0995
+    }
+  },
+  "test": {
+    "n": 858,
+    "positives_by_wallet": {
+      "ricosuave666/Rundeep": 52,
+      "Fresh-Iran-0xEFD0": 26
+    },
+    "metrics": {
+      "n": 858,
+      "n_pos": 78,
+      "n_neg": 780,
+      "accuracy": 0.8788,
+      "balanced_accuracy": 0.5353,
+      "precision": 0.2045,
+      "recall": 0.1154,
+      "f1": 0.1475,
+      "roc_auc": 0.5872,
+      "tp": 9,
+      "fp": 35,
+      "tn": 745,
+      "fn": 69,
+      "threshold": 0.5,
+      "score_pos_mean": 0.1401,
+      "score_neg_mean": 0.0905
+    },
+    "by_wallet_vs_shared_negatives": [
+      {
+        "wallet": "ricosuave666/Rundeep",
+        "metrics": {
+          "n": 832,
+          "n_pos": 52,
+          "n_neg": 780,
+          "accuracy": 0.9002,
+          "balanced_accuracy": 0.516,
+          "precision": 0.1026,
+          "recall": 0.0769,
+          "f1": 0.0879,
+          "roc_auc": 0.5426,
+          "tp": 4,
+          "fp": 35,
+          "tn": 745,
+          "fn": 48,
+          "threshold": 0.5,
+          "score_pos_mean": 0.1092,
+          "score_neg_mean": 0.0905
+        }
+      },
+      {
+        "wallet": "Fresh-Iran-0xEFD0",
+        "metrics": {
+          "n": 806,
+          "n_pos": 26,
+          "n_neg": 780,
+          "accuracy": 0.9305,
+          "balanced_accuracy": 0.5737,
+          "precision": 0.125,
+          "recall": 0.1923,
+          "f1": 0.1515,
+          "roc_auc": 0.6764,
+          "tp": 5,
+          "fp": 35,
+          "tn": 745,
+          "fn": 21,
+          "threshold": 0.5,
+          "score_pos_mean": 0.2019,
+          "score_neg_mean": 0.0905
+        }
+      }
+    ]
+  },
+  "coefficients": [
+    {
+      "feature": "longshotness",
+      "coef": 4.2409
+    },
+    {
+      "feature": "log_wallet_amount_ratio",
+      "coef": 2.1309
+    },
+    {
+      "feature": "log_relative_size",
+      "coef": -1.731
+    },
+    {
+      "feature": "log_market_age_hours",
+      "coef": -1.0844
+    },
+    {
+      "feature": "log_hours_to_scheduled_end",
+      "coef": -0.9655
+    },
+    {
+      "feature": "pre_price_move",
+      "coef": 0.7986
+    },
+    {
+      "feature": "log_wallet_prior_trades",
+      "coef": -0.6808
+    },
+    {
+      "feature": "log_trailing_active_wallets",
+      "coef": 0.6437
+    },
+    {
+      "feature": "log_pre_volume_surge",
+      "coef": 0.498
+    },
+    {
+      "feature": "log_event_markets",
+      "coef": -0.4618
+    },
+    {
+      "feature": "log_dollars",
+      "coef": -0.3802
+    },
+    {
+      "feature": "log_market_amount_ratio",
+      "coef": -0.3402
+    }
+  ]
+}

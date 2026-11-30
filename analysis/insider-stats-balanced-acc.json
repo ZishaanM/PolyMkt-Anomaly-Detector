@@ -1,0 +1,37 @@
+{
+  "setup": {
+    "n_scored": 954278,
+    "n_gold": 147,
+    "n_nongold": 954131,
+    "flag_percentile": 0.99,
+    "aggregation": "max",
+    "features": [
+      "log_relative_size",
+      "log_wallet_amount_ratio",
+      "log_market_amount_ratio",
+      "longshotness",
+      "wallet_newness",
+      "book_quietness"
+    ],
+    "price_band_buys": "< 0.95",
+    "label": "gold public-outlier wallets vs all other scored buys"
+  },
+  "confusion": {
+    "tp": 4,
+    "fp": 6060,
+    "tn": 948071,
+    "fn": 143
+  },
+  "metrics": {
+    "accuracy": 0.9935,
+    "balanced_accuracy": 0.51043,
+    "precision": 0.00066,
+    "recall": 0.027211,
+    "specificity": 0.993649,
+    "false_positive_rate": 0.006351,
+    "f1": 0.001288,
+    "average_precision": 0.000349,
+    "lift_at_top_1pct": 3.401,
+    "always_negative_accuracy": 0.999846
+  }
+}

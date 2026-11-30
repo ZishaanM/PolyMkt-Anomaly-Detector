@@ -1,0 +1,149 @@
+{
+  "price_band": {
+    "min_entry_price_sells": 0.05,
+    "max_entry_price_buys": 0.95
+  },
+  "n_scored": 954278,
+  "entry_price_max_observed": 0.95,
+  "shared_surge_dropped": {
+    "isolation": 6062,
+    "gmm": 5812,
+    "statistical": 3480,
+    "consensus": 4554
+  },
+  "model_info": {
+    "statistical_features": [
+      "log_relative_size",
+      "log_wallet_amount_ratio",
+      "log_market_amount_ratio",
+      "longshotness",
+      "wallet_newness",
+      "book_quietness"
+    ],
+    "statistical_aggregation": "max",
+    "flagged": {
+      "isolation": 3481,
+      "gmm": 3731,
+      "statistical": 6064
+    },
+    "consensus_flagged": 3173
+  },
+  "baseline_flag_rate": {
+    "isolation": 0.0036,
+    "gmm": 0.0039,
+    "statistical": 0.0064,
+    "consensus": 0.0033
+  },
+  "all_gold": {
+    "label": "all_gold",
+    "n": 147,
+    "isolation_flagged": 3,
+    "isolation_flag_rate": 0.0204,
+    "gmm_flagged": 3,
+    "gmm_flag_rate": 0.0204,
+    "statistical_flagged": 4,
+    "statistical_flag_rate": 0.0272,
+    "consensus_flagged": 3,
+    "consensus_flag_rate": 0.0204
+  },
+  "lift_vs_baseline": {
+    "isolation": {
+      "baseline_flag_rate": 0.0036,
+      "gold_flag_rate": 0.0204,
+      "gold_flagged": 3,
+      "n_gold": 147,
+      "lift": 5.67
+    },
+    "gmm": {
+      "baseline_flag_rate": 0.0039,
+      "gold_flag_rate": 0.0204,
+      "gold_flagged": 3,
+      "n_gold": 147,
+      "lift": 5.23
+    },
+    "statistical": {
+      "baseline_flag_rate": 0.0064,
+      "gold_flag_rate": 0.0272,
+      "gold_flagged": 4,
+      "n_gold": 147,
+      "lift": 4.25
+    },
+    "consensus": {
+      "baseline_flag_rate": 0.0033,
+      "gold_flag_rate": 0.0204,
+      "gold_flagged": 3,
+      "n_gold": 147,
+      "lift": 6.18
+    }
+  },
+  "by_wallet": [
+    {
+      "label": "Bubblemaps-linked",
+      "n": 38,
+      "isolation_flagged": 3,
+      "isolation_flag_rate": 0.0789,
+      "gmm_flagged": 3,
+      "gmm_flag_rate": 0.0789,
+      "statistical_flagged": 4,
+      "statistical_flag_rate": 0.1053,
+      "consensus_flagged": 3,
+      "consensus_flag_rate": 0.0789
+    },
+    {
+      "label": "Burdensome-Mix",
+      "n": 0
+    },
+    {
+      "label": "Fresh-Iran-0xEFD0",
+      "n": 20,
+      "isolation_flagged": 0,
+      "isolation_flag_rate": 0.0,
+      "gmm_flagged": 0,
+      "gmm_flag_rate": 0.0,
+      "statistical_flagged": 0,
+      "statistical_flag_rate": 0.0,
+      "consensus_flagged": 0,
+      "consensus_flag_rate": 0.0
+    },
+    {
+      "label": "SBet365",
+      "n": 0
+    },
+    {
+      "label": "Skoobidoobnj",
+      "n": 19,
+      "isolation_flagged": 0,
+      "isolation_flag_rate": 0.0,
+      "gmm_flagged": 0,
+      "gmm_flag_rate": 0.0,
+      "statistical_flagged": 0,
+      "statistical_flag_rate": 0.0,
+      "consensus_flagged": 0,
+      "consensus_flag_rate": 0.0
+    },
+    {
+      "label": "nothingeverhappens911",
+      "n": 18,
+      "isolation_flagged": 0,
+      "isolation_flag_rate": 0.0,
+      "gmm_flagged": 0,
+      "gmm_flag_rate": 0.0,
+      "statistical_flagged": 0,
+      "statistical_flag_rate": 0.0,
+      "consensus_flagged": 0,
+      "consensus_flag_rate": 0.0
+    },
+    {
+      "label": "ricosuave666/Rundeep",
+      "n": 52,
+      "isolation_flagged": 0,
+      "isolation_flag_rate": 0.0,
+      "gmm_flagged": 0,
+      "gmm_flag_rate": 0.0,
+      "statistical_flagged": 0,
+      "statistical_flag_rate": 0.0,
+      "consensus_flagged": 0,
+      "consensus_flag_rate": 0.0
+    }
+  ]
+}

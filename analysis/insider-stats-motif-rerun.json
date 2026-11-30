@@ -1,0 +1,125 @@
+{
+  "setup": {
+    "n_scored": 954278,
+    "n_gold": 147,
+    "statistical_features": [
+      "longshotness",
+      "wallet_newness",
+      "near_resolution",
+      "market_newness"
+    ],
+    "statistical_aggregation": "max",
+    "flag_percentile": 0.99,
+    "price_band_buys": "< 0.95",
+    "shared_surge_dropped": {
+      "isolation": 6062,
+      "gmm": 5812,
+      "statistical": 7016,
+      "consensus": 4301
+    },
+    "model_info": {
+      "statistical_aggregation": "max",
+      "statistical_features": [
+        "longshotness",
+        "wallet_newness",
+        "near_resolution",
+        "market_newness"
+      ]
+    }
+  },
+  "models": {
+    "isolation": {
+      "tp": 3,
+      "fp": 3478,
+      "tn": 950653,
+      "fn": 144,
+      "accuracy": 0.996204,
+      "balanced_accuracy": 0.508381,
+      "precision": 0.000862,
+      "recall": 0.020408,
+      "specificity": 0.996355,
+      "baseline_flag_rate": 0.003648,
+      "gold_flag_rate": 0.020408,
+      "lift": 5.595,
+      "lift_at_top_1pct": 3.401
+    },
+    "gmm": {
+      "tp": 3,
+      "fp": 3728,
+      "tn": 950403,
+      "fn": 144,
+      "accuracy": 0.995942,
+      "balanced_accuracy": 0.50825,
+      "precision": 0.000804,
+      "recall": 0.020408,
+      "specificity": 0.996093,
+      "baseline_flag_rate": 0.00391,
+      "gold_flag_rate": 0.020408,
+      "lift": 5.22,
+      "lift_at_top_1pct": 3.401
+    },
+    "statistical": {
+      "tp": 4,
+      "fp": 2490,
+      "tn": 951641,
+      "fn": 143,
+      "accuracy": 0.997241,
+      "balanced_accuracy": 0.512301,
+      "precision": 0.001604,
+      "recall": 0.027211,
+      "specificity": 0.99739,
+      "baseline_flag_rate": 0.002613,
+      "gold_flag_rate": 0.027211,
+      "lift": 10.412,
+      "lift_at_top_1pct": 6.803
+    },
+    "consensus": {
+      "tp": 3,
+      "fp": 1863,
+      "tn": 952268,
+      "fn": 144,
+      "accuracy": 0.997897,
+      "balanced_accuracy": 0.509228,
+      "precision": 0.001608,
+      "recall": 0.020408,
+      "specificity": 0.998047,
+      "baseline_flag_rate": 0.001955,
+      "gold_flag_rate": 0.020408,
+      "lift": 10.437,
+      "lift_at_top_1pct": 4.082
+    }
+  },
+  "by_wallet_statistical": {
+    "Bubblemaps-linked": {
+      "n": 38,
+      "flagged": 4,
+      "flag_rate": 0.1053
+    },
+    "Burdensome-Mix": {
+      "n": 0
+    },
+    "Fresh-Iran-0xEFD0": {
+      "n": 20,
+      "flagged": 0,
+      "flag_rate": 0.0
+    },
+    "SBet365": {
+      "n": 0
+    },
+    "Skoobidoobnj": {
+      "n": 19,
+      "flagged": 0,
+      "flag_rate": 0.0
+    },
+    "nothingeverhappens911": {
+      "n": 18,
+      "flagged": 0,
+      "flag_rate": 0.0
+    },
+    "ricosuave666/Rundeep": {
+      "n": 52,
+      "flagged": 0,
+      "flag_rate": 0.0
+    }
+  }
+}

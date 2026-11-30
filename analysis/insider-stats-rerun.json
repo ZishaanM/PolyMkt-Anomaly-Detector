@@ -1,0 +1,204 @@
+{
+  "n_scored": 1641787,
+  "minimum_dollars": 100.0,
+  "statistical_features": [
+    "log_relative_size",
+    "log_wallet_amount_ratio",
+    "log_market_amount_ratio",
+    "longshotness"
+  ],
+  "flag_rule": "top 1% of each model score; consensus = majority (>=2 of 3); then drop shared-surge flags",
+  "model_info": {
+    "flagged": {
+      "isolation": 6735,
+      "gmm": 7343,
+      "statistical": 10243
+    },
+    "consensus_flagged": 4190,
+    "shared_surge_dropped": {
+      "isolation": 9683,
+      "gmm": 9075,
+      "statistical": 6175,
+      "consensus": 6107
+    },
+    "gmm_components": 6
+  },
+  "baseline_flag_rate": {
+    "isolation": 0.0041,
+    "gmm": 0.0045,
+    "statistical": 0.0062,
+    "consensus": 0.0026
+  },
+  "all_gold": {
+    "label": "all_gold_wallets",
+    "n": 153,
+    "isolation_flagged": 3,
+    "isolation_flag_rate": 0.0196,
+    "isolation_score_mean": 0.4457,
+    "isolation_percentile_mean": 0.7534,
+    "gmm_flagged": 4,
+    "gmm_flag_rate": 0.0261,
+    "gmm_score_mean": 7.6784,
+    "gmm_percentile_mean": 0.7192,
+    "statistical_flagged": 0,
+    "statistical_flag_rate": 0.0,
+    "statistical_score_mean": 0.5511,
+    "statistical_percentile_mean": 0.5807,
+    "consensus_flagged": 3,
+    "consensus_flag_rate": 0.0196,
+    "consensus_score_mean": 0.6844,
+    "votes_mean": 0.0458
+  },
+  "non_gold": {
+    "label": "non_gold",
+    "n": 1641634,
+    "isolation_flagged": 6732,
+    "isolation_flag_rate": 0.0041,
+    "isolation_score_mean": 0.4156,
+    "isolation_percentile_mean": 0.5,
+    "gmm_flagged": 7339,
+    "gmm_flag_rate": 0.0045,
+    "gmm_score_mean": 3.6255,
+    "gmm_percentile_mean": 0.5,
+    "statistical_flagged": 10243,
+    "statistical_flag_rate": 0.0062,
+    "statistical_score_mean": 0.5,
+    "statistical_percentile_mean": 0.5,
+    "consensus_flagged": 4187,
+    "consensus_flag_rate": 0.0026,
+    "consensus_score_mean": 0.5,
+    "votes_mean": 0.0148
+  },
+  "by_wallet": [
+    {
+      "label": "Bubblemaps-linked",
+      "n": 38,
+      "isolation_flagged": 3,
+      "isolation_flag_rate": 0.0789,
+      "isolation_score_mean": 0.4668,
+      "isolation_percentile_mean": 0.857,
+      "gmm_flagged": 4,
+      "gmm_flag_rate": 0.1053,
+      "gmm_score_mean": 12.2285,
+      "gmm_percentile_mean": 0.8019,
+      "statistical_flagged": 0,
+      "statistical_flag_rate": 0.0,
+      "statistical_score_mean": 0.634,
+      "statistical_percentile_mean": 0.7175,
+      "consensus_flagged": 3,
+      "consensus_flag_rate": 0.0789,
+      "consensus_score_mean": 0.7921,
+      "votes_mean": 0.1842
+    },
+    {
+      "label": "Burdensome-Mix",
+      "n": 0
+    },
+    {
+      "label": "Fresh-Iran-0xEFD0",
+      "n": 26,
+      "isolation_flagged": 0,
+      "isolation_flag_rate": 0.0,
+      "isolation_score_mean": 0.4415,
+      "isolation_percentile_mean": 0.7329,
+      "gmm_flagged": 0,
+      "gmm_flag_rate": 0.0,
+      "gmm_score_mean": 5.8242,
+      "gmm_percentile_mean": 0.6492,
+      "statistical_flagged": 0,
+      "statistical_flag_rate": 0.0,
+      "statistical_score_mean": 0.626,
+      "statistical_percentile_mean": 0.716,
+      "consensus_flagged": 0,
+      "consensus_flag_rate": 0.0,
+      "consensus_score_mean": 0.6994,
+      "votes_mean": 0.0
+    },
+    {
+      "label": "SBet365",
+      "n": 0
+    },
+    {
+      "label": "Skoobidoobnj",
+      "n": 19,
+      "isolation_flagged": 0,
+      "isolation_flag_rate": 0.0,
+      "isolation_score_mean": 0.4658,
+      "isolation_percentile_mean": 0.8443,
+      "gmm_flagged": 0,
+      "gmm_flag_rate": 0.0,
+      "gmm_score_mean": 7.9271,
+      "gmm_percentile_mean": 0.7899,
+      "statistical_flagged": 0,
+      "statistical_flag_rate": 0.0,
+      "statistical_score_mean": 0.4565,
+      "statistical_percentile_mean": 0.4163,
+      "consensus_flagged": 0,
+      "consensus_flag_rate": 0.0,
+      "consensus_score_mean": 0.6835,
+      "votes_mean": 0.0
+    },
+    {
+      "label": "nothingeverhappens911",
+      "n": 18,
+      "isolation_flagged": 0,
+      "isolation_flag_rate": 0.0,
+      "isolation_score_mean": 0.4447,
+      "isolation_percentile_mean": 0.7733,
+      "gmm_flagged": 0,
+      "gmm_flag_rate": 0.0,
+      "gmm_score_mean": 6.1296,
+      "gmm_percentile_mean": 0.6585,
+      "statistical_flagged": 0,
+      "statistical_flag_rate": 0.0,
+      "statistical_score_mean": 0.5444,
+      "statistical_percentile_mean": 0.5695,
+      "consensus_flagged": 0,
+      "consensus_flag_rate": 0.0,
+      "consensus_score_mean": 0.6671,
+      "votes_mean": 0.0
+    },
+    {
+      "label": "ricosuave666/Rundeep",
+      "n": 52,
+      "isolation_flagged": 0,
+      "isolation_flag_rate": 0.0,
+      "isolation_score_mean": 0.4253,
+      "isolation_percentile_mean": 0.6478,
+      "gmm_flagged": 0,
+      "gmm_flag_rate": 0.0,
+      "gmm_score_mean": 5.7256,
+      "gmm_percentile_mean": 0.6889,
+      "statistical_flagged": 0,
+      "statistical_flag_rate": 0.0,
+      "statistical_score_mean": 0.49,
+      "statistical_percentile_mean": 0.4771,
+      "consensus_flagged": 0,
+      "consensus_flag_rate": 0.0,
+      "consensus_score_mean": 0.6046,
+      "votes_mean": 0.0
+    }
+  ],
+  "lift_vs_baseline": {
+    "isolation": {
+      "gold_flag_rate": 0.0196,
+      "baseline_flag_rate": 0.0041,
+      "lift": 4.78
+    },
+    "gmm": {
+      "gold_flag_rate": 0.0261,
+      "baseline_flag_rate": 0.0045,
+      "lift": 5.8
+    },
+    "statistical": {
+      "gold_flag_rate": 0.0,
+      "baseline_flag_rate": 0.0062,
+      "lift": 0.0
+    },
+    "consensus": {
+      "gold_flag_rate": 0.0196,
+      "baseline_flag_rate": 0.0026,
+      "lift": 7.54
+    }
+  }
+}

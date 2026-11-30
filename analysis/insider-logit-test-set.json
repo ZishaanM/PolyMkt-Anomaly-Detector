@@ -1,0 +1,7764 @@
+{
+  "protocol": {
+    "description": "Final holdout: all scored purchases from ricosuave666/Rundeep and Fresh-Iran-0xEFD0, plus 10 non-gold negatives per test positive, sampled once with seed 42. Training never sees these rows.",
+    "test_positive_wallets": [
+      "ricosuave666/Rundeep",
+      "Fresh-Iran-0xEFD0"
+    ],
+    "neg_per_pos": 10,
+    "random_state": 42,
+    "category": "geopolitics",
+    "minimum_dollars": 100.0,
+    "features": [
+      "log_dollars",
+      "longshotness",
+      "log_relative_size",
+      "log_hours_to_scheduled_end",
+      "log_market_age_hours",
+      "log_pre_volume_surge",
+      "pre_price_move",
+      "log_trailing_active_wallets",
+      "log_wallet_prior_trades",
+      "log_wallet_amount_ratio",
+      "log_market_amount_ratio",
+      "log_event_markets"
+    ],
+    "model": "RobustScaler(10-90) + LogisticRegression(C=1, class_weight=balanced, lbfgs)"
+  },
+  "positive_rows": [
+    {
+      "i": 9719,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1749666186,
+      "dollars": 3000.0,
+      "entry_price": 0.657745,
+      "event": 1,
+      "market": 1
+    },
+    {
+      "i": 9727,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1749666422,
+      "dollars": 2000.0,
+      "entry_price": 0.627527,
+      "event": 1,
+      "market": 1
+    },
+    {
+      "i": 9733,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1749666626,
+      "dollars": 999.999999,
+      "entry_price": 0.517701,
+      "event": 1,
+      "market": 1
+    },
+    {
+      "i": 9744,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1749667026,
+      "dollars": 499.999999,
+      "entry_price": 0.454358,
+      "event": 1,
+      "market": 1
+    },
+    {
+      "i": 9821,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1749672176,
+      "dollars": 1000.329999,
+      "entry_price": 0.397132,
+      "event": 1,
+      "market": 1
+    },
+    {
+      "i": 9822,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1749672270,
+      "dollars": 603.539999,
+      "entry_price": 0.400966,
+      "event": 1,
+      "market": 1
+    },
+    {
+      "i": 10098,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1749711947,
+      "dollars": 826.999999,
+      "entry_price": 0.472468,
+      "event": 1,
+      "market": 1
+    },
+    {
+      "i": 13737,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1749763095,
+      "dollars": 1000.0,
+      "entry_price": 0.179513,
+      "event": 17,
+      "market": 35
+    },
+    {
+      "i": 13740,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1749763247,
+      "dollars": 999.999999,
+      "entry_price": 0.179667,
+      "event": 17,
+      "market": 35
+    },
+    {
+      "i": 19974,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750766919,
+      "dollars": 1989.999999,
+      "entry_price": 0.887421,
+      "event": 35,
+      "market": 53
+    },
+    {
+      "i": 21964,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750523273,
+      "dollars": 1999.999999,
+      "entry_price": 0.092907,
+      "event": 45,
+      "market": 78
+    },
+    {
+      "i": 21965,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750523279,
+      "dollars": 999.999999,
+      "entry_price": 0.104939,
+      "event": 45,
+      "market": 78
+    },
+    {
+      "i": 55626,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750757575,
+      "dollars": 1999.299998,
+      "entry_price": 0.860718,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55628,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750757675,
+      "dollars": 1999.999994,
+      "entry_price": 0.852698,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55630,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750757863,
+      "dollars": 1999.999998,
+      "entry_price": 0.860944,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55633,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750757961,
+      "dollars": 999.999998,
+      "entry_price": 0.883907,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55634,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750758027,
+      "dollars": 999.999995,
+      "entry_price": 0.884919,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55636,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750758071,
+      "dollars": 999.999992,
+      "entry_price": 0.897664,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55638,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750758095,
+      "dollars": 999.999996,
+      "entry_price": 0.897501,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55639,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750758155,
+      "dollars": 999.999999,
+      "entry_price": 0.898504,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55640,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750758235,
+      "dollars": 999.999995,
+      "entry_price": 0.902569,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55648,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750758467,
+      "dollars": 999.999997,
+      "entry_price": 0.909626,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55660,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750758979,
+      "dollars": 999.999999,
+      "entry_price": 0.926818,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55681,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750759585,
+      "dollars": 999.999996,
+      "entry_price": 0.923886,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55773,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750762841,
+      "dollars": 1999.999988,
+      "entry_price": 0.78536,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55780,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750762925,
+      "dollars": 999.999997,
+      "entry_price": 0.7447,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55786,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763039,
+      "dollars": 999.999998,
+      "entry_price": 0.724268,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55788,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763071,
+      "dollars": 999.999998,
+      "entry_price": 0.726637,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55789,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763091,
+      "dollars": 999.999999,
+      "entry_price": 0.730205,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55790,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763103,
+      "dollars": 989.999998,
+      "entry_price": 0.773634,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55794,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763339,
+      "dollars": 4999.999998,
+      "entry_price": 0.734557,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55795,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763359,
+      "dollars": 1999.999997,
+      "entry_price": 0.711891,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55796,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763367,
+      "dollars": 1999.999999,
+      "entry_price": 0.678662,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55797,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763377,
+      "dollars": 1999.999997,
+      "entry_price": 0.693958,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55800,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763391,
+      "dollars": 1999.999999,
+      "entry_price": 0.688,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55801,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763407,
+      "dollars": 999.999999,
+      "entry_price": 0.687114,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55803,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763423,
+      "dollars": 999.999999,
+      "entry_price": 0.687446,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55804,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763443,
+      "dollars": 999.999997,
+      "entry_price": 0.685856,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55806,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763459,
+      "dollars": 999.999999,
+      "entry_price": 0.68372,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55810,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763487,
+      "dollars": 999.999998,
+      "entry_price": 0.682473,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55811,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763503,
+      "dollars": 1000.0,
+      "entry_price": 0.682594,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55813,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763519,
+      "dollars": 999.999999,
+      "entry_price": 0.68312,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55815,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763531,
+      "dollars": 999.999999,
+      "entry_price": 0.68,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55819,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763577,
+      "dollars": 1999.999999,
+      "entry_price": 0.677853,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55820,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763581,
+      "dollars": 1899.999998,
+      "entry_price": 0.653827,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55850,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763979,
+      "dollars": 999.999999,
+      "entry_price": 0.82,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55851,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763987,
+      "dollars": 999.999998,
+      "entry_price": 0.818682,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55852,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750763995,
+      "dollars": 1000.0,
+      "entry_price": 0.819672,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55893,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750764329,
+      "dollars": 999.999997,
+      "entry_price": 0.76,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 55962,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750764715,
+      "dollars": 1999.999999,
+      "entry_price": 0.654532,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 56021,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750765015,
+      "dollars": 999.999998,
+      "entry_price": 0.847,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 56024,
+      "wallet_key": 791644959152651745,
+      "timestamp": 1750765023,
+      "dollars": 999.999994,
+      "entry_price": 0.84723,
+      "event": 122,
+      "market": 186
+    },
+    {
+      "i": 346102,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1768100432,
+      "dollars": 3152.479999,
+      "entry_price": 0.48099,
+      "event": 785,
+      "market": 2108
+    },
+    {
+      "i": 349114,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1768242835,
+      "dollars": 2818.29,
+      "entry_price": 0.491371,
+      "event": 785,
+      "market": 2108
+    },
+    {
+      "i": 349672,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1768255147,
+      "dollars": 2922.499987,
+      "entry_price": 0.924589,
+      "event": 785,
+      "market": 2094
+    },
+    {
+      "i": 354004,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1768383386,
+      "dollars": 927.539999,
+      "entry_price": 0.330779,
+      "event": 785,
+      "market": 2098
+    },
+    {
+      "i": 354296,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1768389424,
+      "dollars": 1177.719999,
+      "entry_price": 0.251259,
+      "event": 785,
+      "market": 2096
+    },
+    {
+      "i": 361422,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1768434186,
+      "dollars": 2623.489999,
+      "entry_price": 0.364712,
+      "event": 785,
+      "market": 2096
+    },
+    {
+      "i": 379523,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1769210028,
+      "dollars": 2061.879999,
+      "entry_price": 0.55,
+      "event": 785,
+      "market": 2136
+    },
+    {
+      "i": 379648,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1769212656,
+      "dollars": 1971.599992,
+      "entry_price": 0.89,
+      "event": 785,
+      "market": 2101
+    },
+    {
+      "i": 380498,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1769240728,
+      "dollars": 3091.539998,
+      "entry_price": 0.87,
+      "event": 785,
+      "market": 2103
+    },
+    {
+      "i": 381315,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1769266566,
+      "dollars": 5376.289992,
+      "entry_price": 0.901353,
+      "event": 785,
+      "market": 2103
+    },
+    {
+      "i": 382405,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1769297216,
+      "dollars": 1271.539999,
+      "entry_price": 0.53,
+      "event": 785,
+      "market": 2136
+    },
+    {
+      "i": 382543,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1769304178,
+      "dollars": 1223.559988,
+      "entry_price": 0.969,
+      "event": 785,
+      "market": 2102
+    },
+    {
+      "i": 382996,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1769325012,
+      "dollars": 1229.979999,
+      "entry_price": 0.966953,
+      "event": 785,
+      "market": 2103
+    },
+    {
+      "i": 383136,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1769336634,
+      "dollars": 6999.779998,
+      "entry_price": 0.81,
+      "event": 785,
+      "market": 2108
+    },
+    {
+      "i": 390377,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1769649354,
+      "dollars": 5641.489998,
+      "entry_price": 0.9,
+      "event": 785,
+      "market": 2108
+    },
+    {
+      "i": 392844,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1769727386,
+      "dollars": 5203.129967,
+      "entry_price": 0.988904,
+      "event": 785,
+      "market": 2106
+    },
+    {
+      "i": 394886,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1769801648,
+      "dollars": 5261.509982,
+      "entry_price": 0.95,
+      "event": 785,
+      "market": 2108
+    },
+    {
+      "i": 401949,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1769982566,
+      "dollars": 1749.379998,
+      "entry_price": 0.991659,
+      "event": 785,
+      "market": 2109
+    },
+    {
+      "i": 403126,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1770038354,
+      "dollars": 1664.1,
+      "entry_price": 0.96,
+      "event": 785,
+      "market": 2114
+    },
+    {
+      "i": 411989,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1770376915,
+      "dollars": 1350.419979,
+      "entry_price": 0.965432,
+      "event": 785,
+      "market": 2115
+    },
+    {
+      "i": 789302,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1774618251,
+      "dollars": 1181.149998,
+      "entry_price": 0.886409,
+      "event": 1036,
+      "market": 3121
+    },
+    {
+      "i": 790256,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1775721261,
+      "dollars": 1053.629998,
+      "entry_price": 0.568813,
+      "event": 1036,
+      "market": 3131
+    },
+    {
+      "i": 790324,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1775735061,
+      "dollars": 780.489998,
+      "entry_price": 0.58191,
+      "event": 1036,
+      "market": 3131
+    },
+    {
+      "i": 790445,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1775750131,
+      "dollars": 683.369992,
+      "entry_price": 0.944472,
+      "event": 1036,
+      "market": 3126
+    },
+    {
+      "i": 825582,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1773654659,
+      "dollars": 1055.529998,
+      "entry_price": 0.893517,
+      "event": 1040,
+      "market": 3179
+    },
+    {
+      "i": 988265,
+      "wallet_key": 17280431730481832375,
+      "timestamp": 1773957147,
+      "dollars": 1122.259997,
+      "entry_price": 0.91,
+      "event": 1150,
+      "market": 3762
+    }
+  ],
+  "negative_rows": [
+    {
+      "i": 8028,
+      "wallet_key": 13570725110835230412,
+      "timestamp": 1750537153,
+      "dollars": 554.0,
+      "entry_price": 0.554,
+      "event": 0,
+      "market": 0
+    },
+    {
+      "i": 8710,
+      "wallet_key": 5450558877160827073,
+      "timestamp": 1746560846,
+      "dollars": 390.0,
+      "entry_price": 0.78,
+      "event": 1,
+      "market": 1
+    },
+    {
+      "i": 10693,
+      "wallet_key": 7899246773971466096,
+      "timestamp": 1749196726,
+      "dollars": 13120.0,
+      "entry_price": 0.82,
+      "event": 2,
+      "market": 2
+    },
+    {
+      "i": 11621,
+      "wallet_key": 5839203655975132250,
+      "timestamp": 1748758385,
+      "dollars": 138.0,
+      "entry_price": 0.46,
+      "event": 6,
+      "market": 6
+    },
+    {
+      "i": 12088,
+      "wallet_key": 17562632228650281285,
+      "timestamp": 1749130423,
+      "dollars": 149.999998,
+      "entry_price": 0.699967,
+      "event": 7,
+      "market": 12
+    },
+    {
+      "i": 12899,
+      "wallet_key": 1357497530472401471,
+      "timestamp": 1749839864,
+      "dollars": 2197.8,
+      "entry_price": 0.999,
+      "event": 14,
+      "market": 32
+    },
+    {
+      "i": 16283,
+      "wallet_key": 9577504662670082358,
+      "timestamp": 1750699459,
+      "dollars": 307.868852,
+      "entry_price": 0.939,
+      "event": 21,
+      "market": 39
+    },
+    {
+      "i": 22885,
+      "wallet_key": 2532853853932994540,
+      "timestamp": 1750512070,
+      "dollars": 1768.344285,
+      "entry_price": 0.86,
+      "event": 47,
+      "market": 80
+    },
+    {
+      "i": 29288,
+      "wallet_key": 17817352929533984615,
+      "timestamp": 1751133414,
+      "dollars": 280.4175,
+      "entry_price": 0.99,
+      "event": 61,
+      "market": 97
+    },
+    {
+      "i": 29491,
+      "wallet_key": 14993849345235787100,
+      "timestamp": 1734693917,
+      "dollars": 100.568,
+      "entry_price": 0.967,
+      "event": 63,
+      "market": 99
+    },
+    {
+      "i": 32052,
+      "wallet_key": 14879043931105613380,
+      "timestamp": 1750096972,
+      "dollars": 545.809998,
+      "entry_price": 0.995,
+      "event": 67,
+      "market": 103
+    },
+    {
+      "i": 34724,
+      "wallet_key": 80833034681979295,
+      "timestamp": 1740662570,
+      "dollars": 104.0,
+      "entry_price": 0.52,
+      "event": 71,
+      "market": 107
+    },
+    {
+      "i": 35480,
+      "wallet_key": 15861264958343175354,
+      "timestamp": 1742475249,
+      "dollars": 109.2,
+      "entry_price": 0.52,
+      "event": 71,
+      "market": 107
+    },
+    {
+      "i": 36306,
+      "wallet_key": 11970278050635114529,
+      "timestamp": 1745073441,
+      "dollars": 290.11,
+      "entry_price": 0.67,
+      "event": 71,
+      "market": 107
+    },
+    {
+      "i": 37283,
+      "wallet_key": 3087826238785617024,
+      "timestamp": 1746687641,
+      "dollars": 328.02,
+      "entry_price": 0.77,
+      "event": 71,
+      "market": 107
+    },
+    {
+      "i": 37436,
+      "wallet_key": 1351069761696878537,
+      "timestamp": 1746918169,
+      "dollars": 233.333333,
+      "entry_price": 0.7,
+      "event": 71,
+      "market": 107
+    },
+    {
+      "i": 40814,
+      "wallet_key": 15139101336276304803,
+      "timestamp": 1751017123,
+      "dollars": 709.29,
+      "entry_price": 0.999,
+      "event": 81,
+      "market": 132
+    },
+    {
+      "i": 41210,
+      "wallet_key": 931487812662696955,
+      "timestamp": 1752908814,
+      "dollars": 2968.7416,
+      "entry_price": 0.88,
+      "event": 81,
+      "market": 136
+    },
+    {
+      "i": 50583,
+      "wallet_key": 2644141571971266272,
+      "timestamp": 1750297861,
+      "dollars": 359.77194,
+      "entry_price": 0.981,
+      "event": 121,
+      "market": 176
+    },
+    {
+      "i": 52385,
+      "wallet_key": 11686215506725927247,
+      "timestamp": 1749893606,
+      "dollars": 579.528,
+      "entry_price": 0.9,
+      "event": 122,
+      "market": 178
+    },
+    {
+      "i": 56983,
+      "wallet_key": 11809050458384311182,
+      "timestamp": 1751143433,
+      "dollars": 101.043,
+      "entry_price": 0.981,
+      "event": 122,
+      "market": 191
+    },
+    {
+      "i": 57746,
+      "wallet_key": 3572823170846287252,
+      "timestamp": 1750716645,
+      "dollars": 1407.859997,
+      "entry_price": 0.84,
+      "event": 125,
+      "market": 196
+    },
+    {
+      "i": 61198,
+      "wallet_key": 9844445492325854904,
+      "timestamp": 1750963750,
+      "dollars": 995.0,
+      "entry_price": 0.995,
+      "event": 125,
+      "market": 196
+    },
+    {
+      "i": 61452,
+      "wallet_key": 15116166335543991783,
+      "timestamp": 1750983412,
+      "dollars": 709.285714,
+      "entry_price": 0.993,
+      "event": 125,
+      "market": 196
+    },
+    {
+      "i": 68345,
+      "wallet_key": 8234939597862521348,
+      "timestamp": 1750933374,
+      "dollars": 127.5,
+      "entry_price": 0.85,
+      "event": 126,
+      "market": 197
+    },
+    {
+      "i": 71412,
+      "wallet_key": 2650596433285128574,
+      "timestamp": 1751249676,
+      "dollars": 29850.0,
+      "entry_price": 0.995,
+      "event": 126,
+      "market": 197
+    },
+    {
+      "i": 71930,
+      "wallet_key": 6852332834741909359,
+      "timestamp": 1751284666,
+      "dollars": 101.629859,
+      "entry_price": 0.997,
+      "event": 126,
+      "market": 197
+    },
+    {
+      "i": 73555,
+      "wallet_key": 12435265940390969909,
+      "timestamp": 1750599060,
+      "dollars": 190.5,
+      "entry_price": 0.5,
+      "event": 129,
+      "market": 200
+    },
+    {
+      "i": 73759,
+      "wallet_key": 15429234748724187629,
+      "timestamp": 1750603951,
+      "dollars": 104.839999,
+      "entry_price": 0.447312,
+      "event": 129,
+      "market": 200
+    },
+    {
+      "i": 80899,
+      "wallet_key": 6495318593384364205,
+      "timestamp": 1752250774,
+      "dollars": 1135.28,
+      "entry_price": 0.92,
+      "event": 146,
+      "market": 225
+    },
+    {
+      "i": 82369,
+      "wallet_key": 2968925859866919284,
+      "timestamp": 1751665929,
+      "dollars": 236.069999,
+      "entry_price": 0.92,
+      "event": 153,
+      "market": 232
+    },
+    {
+      "i": 85344,
+      "wallet_key": 7011816043309965790,
+      "timestamp": 1753793147,
+      "dollars": 600.105555,
+      "entry_price": 0.991,
+      "event": 171,
+      "market": 250
+    },
+    {
+      "i": 87673,
+      "wallet_key": 8396919077776877481,
+      "timestamp": 1753480795,
+      "dollars": 100.32,
+      "entry_price": 0.76,
+      "event": 179,
+      "market": 259
+    },
+    {
+      "i": 90977,
+      "wallet_key": 9916329159534221805,
+      "timestamp": 1753094889,
+      "dollars": 199.999999,
+      "entry_price": 0.61889,
+      "event": 183,
+      "market": 265
+    },
+    {
+      "i": 95727,
+      "wallet_key": 10631125966980584458,
+      "timestamp": 1750755487,
+      "dollars": 120.0,
+      "entry_price": 0.2,
+      "event": 192,
+      "market": 274
+    },
+    {
+      "i": 100400,
+      "wallet_key": 1370441713588831366,
+      "timestamp": 1753334518,
+      "dollars": 146.06,
+      "entry_price": 0.4,
+      "event": 216,
+      "market": 298
+    },
+    {
+      "i": 104769,
+      "wallet_key": 16681884002523064995,
+      "timestamp": 1754682381,
+      "dollars": 199.999998,
+      "entry_price": 0.679905,
+      "event": 241,
+      "market": 331
+    },
+    {
+      "i": 106654,
+      "wallet_key": 11211599149369780431,
+      "timestamp": 1755291900,
+      "dollars": 2997.0,
+      "entry_price": 0.999,
+      "event": 241,
+      "market": 331
+    },
+    {
+      "i": 109299,
+      "wallet_key": 12469466339260667938,
+      "timestamp": 1755630853,
+      "dollars": 156.919998,
+      "entry_price": 0.994,
+      "event": 249,
+      "market": 374
+    },
+    {
+      "i": 111070,
+      "wallet_key": 9092982762935807404,
+      "timestamp": 1755796171,
+      "dollars": 19960.0,
+      "entry_price": 0.998,
+      "event": 261,
+      "market": 417
+    },
+    {
+      "i": 111501,
+      "wallet_key": 11473394201182402233,
+      "timestamp": 1755917259,
+      "dollars": 4050.999998,
+      "entry_price": 0.998,
+      "event": 264,
+      "market": 420
+    },
+    {
+      "i": 119007,
+      "wallet_key": 9626385258956117537,
+      "timestamp": 1756149059,
+      "dollars": 400.0,
+      "entry_price": 0.8,
+      "event": 294,
+      "market": 465
+    },
+    {
+      "i": 125325,
+      "wallet_key": 6199170051401760585,
+      "timestamp": 1755910506,
+      "dollars": 2743.389998,
+      "entry_price": 0.989,
+      "event": 308,
+      "market": 522
+    },
+    {
+      "i": 130013,
+      "wallet_key": 1232688982813906578,
+      "timestamp": 1758843259,
+      "dollars": 315.06,
+      "entry_price": 0.67034,
+      "event": 338,
+      "market": 630
+    },
+    {
+      "i": 130112,
+      "wallet_key": 17296909580318623417,
+      "timestamp": 1758729209,
+      "dollars": 810.55799,
+      "entry_price": 0.683266,
+      "event": 339,
+      "market": 633
+    },
+    {
+      "i": 132782,
+      "wallet_key": 2579288720482761234,
+      "timestamp": 1759154117,
+      "dollars": 101.36628,
+      "entry_price": 0.961,
+      "event": 342,
+      "market": 667
+    },
+    {
+      "i": 135823,
+      "wallet_key": 9769922443602992414,
+      "timestamp": 1755224748,
+      "dollars": 1835.446363,
+      "entry_price": 0.78,
+      "event": 343,
+      "market": 671
+    },
+    {
+      "i": 138556,
+      "wallet_key": 7219721767788592535,
+      "timestamp": 1758682531,
+      "dollars": 996.0,
+      "entry_price": 0.996,
+      "event": 347,
+      "market": 675
+    },
+    {
+      "i": 138633,
+      "wallet_key": 17075929016370070310,
+      "timestamp": 1758882253,
+      "dollars": 101.999998,
+      "entry_price": 0.997,
+      "event": 347,
+      "market": 675
+    },
+    {
+      "i": 138750,
+      "wallet_key": 1927173040112295995,
+      "timestamp": 1759114571,
+      "dollars": 213.249998,
+      "entry_price": 0.999,
+      "event": 347,
+      "market": 675
+    },
+    {
+      "i": 141076,
+      "wallet_key": 11878944071504747699,
+      "timestamp": 1759733561,
+      "dollars": 505.555555,
+      "entry_price": 0.91,
+      "event": 348,
+      "market": 688
+    },
+    {
+      "i": 141655,
+      "wallet_key": 13867903173535525723,
+      "timestamp": 1759889550,
+      "dollars": 195.22596,
+      "entry_price": 0.996,
+      "event": 348,
+      "market": 695
+    },
+    {
+      "i": 143889,
+      "wallet_key": 6612649493655820267,
+      "timestamp": 1760066453,
+      "dollars": 332.0,
+      "entry_price": 0.83,
+      "event": 348,
+      "market": 691
+    },
+    {
+      "i": 144033,
+      "wallet_key": 16487602961138922537,
+      "timestamp": 1760068971,
+      "dollars": 202.639158,
+      "entry_price": 0.999,
+      "event": 348,
+      "market": 694
+    },
+    {
+      "i": 146499,
+      "wallet_key": 6103891824947920623,
+      "timestamp": 1759131391,
+      "dollars": 479.5,
+      "entry_price": 0.959,
+      "event": 350,
+      "market": 698
+    },
+    {
+      "i": 147822,
+      "wallet_key": 11350423473277654302,
+      "timestamp": 1757339504,
+      "dollars": 553.2939,
+      "entry_price": 0.87,
+      "event": 353,
+      "market": 701
+    },
+    {
+      "i": 147964,
+      "wallet_key": 5631012873875876247,
+      "timestamp": 1756143343,
+      "dollars": 331.8168,
+      "entry_price": 0.56,
+      "event": 356,
+      "market": 705
+    },
+    {
+      "i": 148670,
+      "wallet_key": 14124809341908736295,
+      "timestamp": 1759177993,
+      "dollars": 185.714285,
+      "entry_price": 0.65,
+      "event": 356,
+      "market": 705
+    },
+    {
+      "i": 149285,
+      "wallet_key": 6292864362330969786,
+      "timestamp": 1759608614,
+      "dollars": 150.999999,
+      "entry_price": 0.55,
+      "event": 356,
+      "market": 705
+    },
+    {
+      "i": 151236,
+      "wallet_key": 10864498761457517987,
+      "timestamp": 1757458828,
+      "dollars": 578.779,
+      "entry_price": 0.896901,
+      "event": 360,
+      "market": 710
+    },
+    {
+      "i": 153232,
+      "wallet_key": 13460415724703613662,
+      "timestamp": 1758639704,
+      "dollars": 121.9309,
+      "entry_price": 0.967015,
+      "event": 366,
+      "market": 746
+    },
+    {
+      "i": 154584,
+      "wallet_key": 10918635419125265,
+      "timestamp": 1758130282,
+      "dollars": 1048.3435,
+      "entry_price": 0.652767,
+      "event": 371,
+      "market": 774
+    },
+    {
+      "i": 155093,
+      "wallet_key": 17008905819661127502,
+      "timestamp": 1759220479,
+      "dollars": 500.0,
+      "entry_price": 0.792664,
+      "event": 371,
+      "market": 775
+    },
+    {
+      "i": 155455,
+      "wallet_key": 370420338090386901,
+      "timestamp": 1759354685,
+      "dollars": 270.0588,
+      "entry_price": 0.998,
+      "event": 371,
+      "market": 775
+    },
+    {
+      "i": 156080,
+      "wallet_key": 14812802384856110333,
+      "timestamp": 1758377002,
+      "dollars": 100.17,
+      "entry_price": 0.795,
+      "event": 373,
+      "market": 784
+    },
+    {
+      "i": 156154,
+      "wallet_key": 13376951100596226035,
+      "timestamp": 1758960345,
+      "dollars": 166.379984,
+      "entry_price": 0.939435,
+      "event": 373,
+      "market": 784
+    },
+    {
+      "i": 158236,
+      "wallet_key": 8952512999291410635,
+      "timestamp": 1759524883,
+      "dollars": 668.965,
+      "entry_price": 0.453588,
+      "event": 389,
+      "market": 826
+    },
+    {
+      "i": 159595,
+      "wallet_key": 14292308733124976198,
+      "timestamp": 1759861678,
+      "dollars": 3136.108299,
+      "entry_price": 0.194506,
+      "event": 390,
+      "market": 827
+    },
+    {
+      "i": 162740,
+      "wallet_key": 17132400248283481695,
+      "timestamp": 1760168526,
+      "dollars": 170.882352,
+      "entry_price": 0.83,
+      "event": 392,
+      "market": 833
+    },
+    {
+      "i": 166939,
+      "wallet_key": 1825408364072509747,
+      "timestamp": 1760722212,
+      "dollars": 306.0,
+      "entry_price": 0.9,
+      "event": 410,
+      "market": 899
+    },
+    {
+      "i": 169747,
+      "wallet_key": 17207388048263902723,
+      "timestamp": 1752953172,
+      "dollars": 182.0,
+      "entry_price": 0.91,
+      "event": 430,
+      "market": 1033
+    },
+    {
+      "i": 172852,
+      "wallet_key": 15307883264928972328,
+      "timestamp": 1759242011,
+      "dollars": 104.7196,
+      "entry_price": 0.769997,
+      "event": 436,
+      "market": 1050
+    },
+    {
+      "i": 173862,
+      "wallet_key": 754689752682201724,
+      "timestamp": 1761408803,
+      "dollars": 425.1309,
+      "entry_price": 0.93,
+      "event": 437,
+      "market": 1058
+    },
+    {
+      "i": 174234,
+      "wallet_key": 9247488766773210159,
+      "timestamp": 1761315239,
+      "dollars": 222.4366,
+      "entry_price": 0.988607,
+      "event": 438,
+      "market": 1069
+    },
+    {
+      "i": 175262,
+      "wallet_key": 2540546105981324711,
+      "timestamp": 1759672005,
+      "dollars": 150.4,
+      "entry_price": 0.94,
+      "event": 445,
+      "market": 1084
+    },
+    {
+      "i": 176873,
+      "wallet_key": 14072142392734521597,
+      "timestamp": 1760139410,
+      "dollars": 124.0,
+      "entry_price": 0.62,
+      "event": 454,
+      "market": 1111
+    },
+    {
+      "i": 178242,
+      "wallet_key": 7675022933564151455,
+      "timestamp": 1762087059,
+      "dollars": 470.2044,
+      "entry_price": 0.940409,
+      "event": 462,
+      "market": 1131
+    },
+    {
+      "i": 179193,
+      "wallet_key": 17233107956475168834,
+      "timestamp": 1763150986,
+      "dollars": 129.1703,
+      "entry_price": 0.645851,
+      "event": 462,
+      "market": 1148
+    },
+    {
+      "i": 186721,
+      "wallet_key": 6965147253287972225,
+      "timestamp": 1766181589,
+      "dollars": 499.999998,
+      "entry_price": 0.938659,
+      "event": 502,
+      "market": 1331
+    },
+    {
+      "i": 187992,
+      "wallet_key": 5778511629443272115,
+      "timestamp": 1765665881,
+      "dollars": 105.0,
+      "entry_price": 0.84,
+      "event": 513,
+      "market": 1365
+    },
+    {
+      "i": 189616,
+      "wallet_key": 7062715135194258693,
+      "timestamp": 1766810937,
+      "dollars": 228.6174,
+      "entry_price": 0.94,
+      "event": 515,
+      "market": 1368
+    },
+    {
+      "i": 190402,
+      "wallet_key": 11383078971810380555,
+      "timestamp": 1765784329,
+      "dollars": 430.919649,
+      "entry_price": 0.999,
+      "event": 519,
+      "market": 1375
+    },
+    {
+      "i": 192286,
+      "wallet_key": 9915278827233713126,
+      "timestamp": 1766738415,
+      "dollars": 140.12,
+      "entry_price": 0.459636,
+      "event": 523,
+      "market": 1393
+    },
+    {
+      "i": 193705,
+      "wallet_key": 10266104344906902219,
+      "timestamp": 1765137165,
+      "dollars": 213.0,
+      "entry_price": 0.71,
+      "event": 525,
+      "market": 1404
+    },
+    {
+      "i": 194550,
+      "wallet_key": 11573290498378027091,
+      "timestamp": 1765607344,
+      "dollars": 3194.51229,
+      "entry_price": 0.999,
+      "event": 538,
+      "market": 1450
+    },
+    {
+      "i": 195144,
+      "wallet_key": 1145842326315929739,
+      "timestamp": 1766030264,
+      "dollars": 150.96,
+      "entry_price": 0.74,
+      "event": 546,
+      "market": 1467
+    },
+    {
+      "i": 195199,
+      "wallet_key": 2129117865697332511,
+      "timestamp": 1766309471,
+      "dollars": 157.526,
+      "entry_price": 0.997,
+      "event": 546,
+      "market": 1466
+    },
+    {
+      "i": 196604,
+      "wallet_key": 1522696593441300331,
+      "timestamp": 1767721543,
+      "dollars": 499.0,
+      "entry_price": 0.998,
+      "event": 550,
+      "market": 1477
+    },
+    {
+      "i": 200012,
+      "wallet_key": 322440830563008196,
+      "timestamp": 1769452371,
+      "dollars": 401.7475,
+      "entry_price": 0.855237,
+      "event": 561,
+      "market": 1536
+    },
+    {
+      "i": 201527,
+      "wallet_key": 14434544350303954474,
+      "timestamp": 1767682243,
+      "dollars": 4995.0,
+      "entry_price": 0.999,
+      "event": 567,
+      "market": 1557
+    },
+    {
+      "i": 203167,
+      "wallet_key": 12161477625668943462,
+      "timestamp": 1767648255,
+      "dollars": 377.04,
+      "entry_price": 0.96,
+      "event": 571,
+      "market": 1589
+    },
+    {
+      "i": 207280,
+      "wallet_key": 12329010135733312897,
+      "timestamp": 1768545796,
+      "dollars": 2874.0082,
+      "entry_price": 0.86,
+      "event": 587,
+      "market": 1615
+    },
+    {
+      "i": 209415,
+      "wallet_key": 7193440181443648240,
+      "timestamp": 1768818904,
+      "dollars": 126.45658,
+      "entry_price": 0.998,
+      "event": 590,
+      "market": 1620
+    },
+    {
+      "i": 210049,
+      "wallet_key": 7193440181443648240,
+      "timestamp": 1768875436,
+      "dollars": 449.46754,
+      "entry_price": 0.997,
+      "event": 590,
+      "market": 1620
+    },
+    {
+      "i": 210270,
+      "wallet_key": 16779698911143076688,
+      "timestamp": 1768882054,
+      "dollars": 124.659681,
+      "entry_price": 0.998,
+      "event": 590,
+      "market": 1620
+    },
+    {
+      "i": 212371,
+      "wallet_key": 6318563732510324413,
+      "timestamp": 1768988940,
+      "dollars": 488.5,
+      "entry_price": 0.977,
+      "event": 590,
+      "market": 1621
+    },
+    {
+      "i": 213243,
+      "wallet_key": 1539551755094170120,
+      "timestamp": 1769004048,
+      "dollars": 662.782498,
+      "entry_price": 0.892379,
+      "event": 590,
+      "market": 1619
+    },
+    {
+      "i": 215155,
+      "wallet_key": 2129117865697332511,
+      "timestamp": 1769052274,
+      "dollars": 303.129,
+      "entry_price": 0.981,
+      "event": 590,
+      "market": 1621
+    },
+    {
+      "i": 216407,
+      "wallet_key": 10072388267150759381,
+      "timestamp": 1769067252,
+      "dollars": 274.8,
+      "entry_price": 0.916,
+      "event": 590,
+      "market": 1618
+    },
+    {
+      "i": 216901,
+      "wallet_key": 10878754152162747067,
+      "timestamp": 1769073820,
+      "dollars": 165.6,
+      "entry_price": 0.92,
+      "event": 590,
+      "market": 1618
+    },
+    {
+      "i": 217058,
+      "wallet_key": 16779698911143076688,
+      "timestamp": 1769077162,
+      "dollars": 276.6,
+      "entry_price": 0.922,
+      "event": 590,
+      "market": 1619
+    },
+    {
+      "i": 220913,
+      "wallet_key": 11348509977808104145,
+      "timestamp": 1751094256,
+      "dollars": 132.139998,
+      "entry_price": 0.67,
+      "event": 593,
+      "market": 1625
+    },
+    {
+      "i": 225612,
+      "wallet_key": 14479279871063310658,
+      "timestamp": 1740986651,
+      "dollars": 199.999999,
+      "entry_price": 0.63,
+      "event": 595,
+      "market": 1627
+    },
+    {
+      "i": 228453,
+      "wallet_key": 13844425752149448375,
+      "timestamp": 1754717587,
+      "dollars": 590.0,
+      "entry_price": 0.59,
+      "event": 595,
+      "market": 1627
+    },
+    {
+      "i": 229379,
+      "wallet_key": 3649175674733003933,
+      "timestamp": 1755839121,
+      "dollars": 119.3546,
+      "entry_price": 0.74,
+      "event": 595,
+      "market": 1627
+    },
+    {
+      "i": 229454,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1756321613,
+      "dollars": 118.275,
+      "entry_price": 0.75,
+      "event": 595,
+      "market": 1627
+    },
+    {
+      "i": 229478,
+      "wallet_key": 7399345396675933909,
+      "timestamp": 1756429573,
+      "dollars": 2010.6125,
+      "entry_price": 0.25,
+      "event": 595,
+      "market": 1627
+    },
+    {
+      "i": 229761,
+      "wallet_key": 16263450253916780473,
+      "timestamp": 1758316864,
+      "dollars": 139.32,
+      "entry_price": 0.86,
+      "event": 595,
+      "market": 1627
+    },
+    {
+      "i": 230173,
+      "wallet_key": 6310907335357017894,
+      "timestamp": 1760012593,
+      "dollars": 199.999998,
+      "entry_price": 0.9,
+      "event": 595,
+      "market": 1627
+    },
+    {
+      "i": 230223,
+      "wallet_key": 13460415724703613662,
+      "timestamp": 1760112606,
+      "dollars": 180.0,
+      "entry_price": 0.9,
+      "event": 595,
+      "market": 1627
+    },
+    {
+      "i": 230393,
+      "wallet_key": 15180385716422557607,
+      "timestamp": 1760637175,
+      "dollars": 1999.999999,
+      "entry_price": 0.164337,
+      "event": 595,
+      "market": 1627
+    },
+    {
+      "i": 231889,
+      "wallet_key": 1522696593441300331,
+      "timestamp": 1763531827,
+      "dollars": 108.6333,
+      "entry_price": 0.93,
+      "event": 595,
+      "market": 1627
+    },
+    {
+      "i": 236200,
+      "wallet_key": 5719116425341989703,
+      "timestamp": 1765180245,
+      "dollars": 760.0,
+      "entry_price": 0.95,
+      "event": 595,
+      "market": 1627
+    },
+    {
+      "i": 236225,
+      "wallet_key": 16559201904237797517,
+      "timestamp": 1765194989,
+      "dollars": 153.376666,
+      "entry_price": 0.94,
+      "event": 595,
+      "market": 1627
+    },
+    {
+      "i": 237232,
+      "wallet_key": 17551663393949425847,
+      "timestamp": 1765697375,
+      "dollars": 1270.0792,
+      "entry_price": 0.97,
+      "event": 595,
+      "market": 1627
+    },
+    {
+      "i": 239977,
+      "wallet_key": 5319239960388210150,
+      "timestamp": 1766868661,
+      "dollars": 147.75,
+      "entry_price": 0.985,
+      "event": 595,
+      "market": 1627
+    },
+    {
+      "i": 242654,
+      "wallet_key": 5457818191004659185,
+      "timestamp": 1742104503,
+      "dollars": 108.8451,
+      "entry_price": 0.63,
+      "event": 598,
+      "market": 1631
+    },
+    {
+      "i": 243308,
+      "wallet_key": 14545716233456837455,
+      "timestamp": 1759267371,
+      "dollars": 170.0,
+      "entry_price": 0.85,
+      "event": 598,
+      "market": 1631
+    },
+    {
+      "i": 248679,
+      "wallet_key": 999266083199187685,
+      "timestamp": 1743666779,
+      "dollars": 344.0,
+      "entry_price": 0.86,
+      "event": 612,
+      "market": 1669
+    },
+    {
+      "i": 248761,
+      "wallet_key": 12176158543061777817,
+      "timestamp": 1744143485,
+      "dollars": 3440.0,
+      "entry_price": 0.86,
+      "event": 612,
+      "market": 1669
+    },
+    {
+      "i": 250001,
+      "wallet_key": 515382252091223801,
+      "timestamp": 1761798721,
+      "dollars": 199.999983,
+      "entry_price": 0.971,
+      "event": 612,
+      "market": 1669
+    },
+    {
+      "i": 251628,
+      "wallet_key": 14497453857987680953,
+      "timestamp": 1765553388,
+      "dollars": 5146.94545,
+      "entry_price": 0.994981,
+      "event": 612,
+      "market": 1669
+    },
+    {
+      "i": 252191,
+      "wallet_key": 13783419176711310637,
+      "timestamp": 1767073537,
+      "dollars": 196.9702,
+      "entry_price": 0.995,
+      "event": 612,
+      "market": 1669
+    },
+    {
+      "i": 253227,
+      "wallet_key": 14901158665845885818,
+      "timestamp": 1741384901,
+      "dollars": 255.0,
+      "entry_price": 0.85,
+      "event": 616,
+      "market": 1673
+    },
+    {
+      "i": 255879,
+      "wallet_key": 4802770109044109975,
+      "timestamp": 1739300292,
+      "dollars": 600.24,
+      "entry_price": 0.82,
+      "event": 626,
+      "market": 1697
+    },
+    {
+      "i": 258787,
+      "wallet_key": 563082301232723231,
+      "timestamp": 1769516039,
+      "dollars": 164.0,
+      "entry_price": 0.82,
+      "event": 634,
+      "market": 1705
+    },
+    {
+      "i": 263731,
+      "wallet_key": 14545716233456837455,
+      "timestamp": 1754300049,
+      "dollars": 178.0,
+      "entry_price": 0.89,
+      "event": 657,
+      "market": 1740
+    },
+    {
+      "i": 264306,
+      "wallet_key": 233561437776159662,
+      "timestamp": 1756142997,
+      "dollars": 284.615384,
+      "entry_price": 0.74,
+      "event": 657,
+      "market": 1740
+    },
+    {
+      "i": 264704,
+      "wallet_key": 720145793934233529,
+      "timestamp": 1761064705,
+      "dollars": 378.3568,
+      "entry_price": 0.89,
+      "event": 657,
+      "market": 1740
+    },
+    {
+      "i": 270207,
+      "wallet_key": 15099311151411261198,
+      "timestamp": 1760707472,
+      "dollars": 998.839989,
+      "entry_price": 0.94,
+      "event": 664,
+      "market": 1753
+    },
+    {
+      "i": 271093,
+      "wallet_key": 14182301848644109776,
+      "timestamp": 1760969345,
+      "dollars": 1061.409,
+      "entry_price": 0.93,
+      "event": 664,
+      "market": 1753
+    },
+    {
+      "i": 271175,
+      "wallet_key": 10338658638269747486,
+      "timestamp": 1761023870,
+      "dollars": 4389.8,
+      "entry_price": 0.94,
+      "event": 664,
+      "market": 1753
+    },
+    {
+      "i": 271753,
+      "wallet_key": 4478747349284688243,
+      "timestamp": 1761356434,
+      "dollars": 518.8226,
+      "entry_price": 0.965,
+      "event": 664,
+      "market": 1753
+    },
+    {
+      "i": 272462,
+      "wallet_key": 8037731964131850938,
+      "timestamp": 1761672863,
+      "dollars": 2407.5,
+      "entry_price": 0.963,
+      "event": 664,
+      "market": 1753
+    },
+    {
+      "i": 272816,
+      "wallet_key": 3552599710057810185,
+      "timestamp": 1761824205,
+      "dollars": 236.409998,
+      "entry_price": 0.969,
+      "event": 664,
+      "market": 1753
+    },
+    {
+      "i": 274058,
+      "wallet_key": 13518770916507831424,
+      "timestamp": 1762337265,
+      "dollars": 506.48,
+      "entry_price": 0.974,
+      "event": 664,
+      "market": 1753
+    },
+    {
+      "i": 275372,
+      "wallet_key": 11087088756843632756,
+      "timestamp": 1762887747,
+      "dollars": 243.74624,
+      "entry_price": 0.976,
+      "event": 664,
+      "market": 1753
+    },
+    {
+      "i": 278121,
+      "wallet_key": 1153568132095296403,
+      "timestamp": 1764676950,
+      "dollars": 114.889998,
+      "entry_price": 0.988,
+      "event": 664,
+      "market": 1753
+    },
+    {
+      "i": 280014,
+      "wallet_key": 11767902582422394434,
+      "timestamp": 1765433615,
+      "dollars": 281.999998,
+      "entry_price": 0.994,
+      "event": 664,
+      "market": 1753
+    },
+    {
+      "i": 281236,
+      "wallet_key": 7614073655894490682,
+      "timestamp": 1765879335,
+      "dollars": 142.81792,
+      "entry_price": 0.994,
+      "event": 664,
+      "market": 1753
+    },
+    {
+      "i": 286089,
+      "wallet_key": 16328321003492079583,
+      "timestamp": 1760218323,
+      "dollars": 3446.6,
+      "entry_price": 0.95,
+      "event": 669,
+      "market": 1758
+    },
+    {
+      "i": 286708,
+      "wallet_key": 6400838478152111411,
+      "timestamp": 1764510664,
+      "dollars": 986.0,
+      "entry_price": 0.986,
+      "event": 671,
+      "market": 1760
+    },
+    {
+      "i": 287550,
+      "wallet_key": 721148143568828642,
+      "timestamp": 1759323867,
+      "dollars": 320.999999,
+      "entry_price": 0.489746,
+      "event": 674,
+      "market": 1763
+    },
+    {
+      "i": 288975,
+      "wallet_key": 8065588850593416800,
+      "timestamp": 1760007427,
+      "dollars": 354.589986,
+      "entry_price": 0.967482,
+      "event": 677,
+      "market": 1766
+    },
+    {
+      "i": 290138,
+      "wallet_key": 6308811195886475967,
+      "timestamp": 1756077257,
+      "dollars": 432.6777,
+      "entry_price": 0.91,
+      "event": 678,
+      "market": 1767
+    },
+    {
+      "i": 290150,
+      "wallet_key": 6308811195886475967,
+      "timestamp": 1757195694,
+      "dollars": 1788.0348,
+      "entry_price": 0.918972,
+      "event": 678,
+      "market": 1767
+    },
+    {
+      "i": 294275,
+      "wallet_key": 775463880766675642,
+      "timestamp": 1760213628,
+      "dollars": 204.689998,
+      "entry_price": 0.63,
+      "event": 692,
+      "market": 1802
+    },
+    {
+      "i": 294558,
+      "wallet_key": 12319010014780743491,
+      "timestamp": 1759563723,
+      "dollars": 128.0,
+      "entry_price": 0.8,
+      "event": 694,
+      "market": 1807
+    },
+    {
+      "i": 296620,
+      "wallet_key": 802094779672795419,
+      "timestamp": 1763730263,
+      "dollars": 252.0,
+      "entry_price": 0.84,
+      "event": 700,
+      "market": 1813
+    },
+    {
+      "i": 297899,
+      "wallet_key": 11410420457214531851,
+      "timestamp": 1759230353,
+      "dollars": 566.34762,
+      "entry_price": 0.993,
+      "event": 701,
+      "market": 1814
+    },
+    {
+      "i": 297966,
+      "wallet_key": 6689473649981552855,
+      "timestamp": 1759323041,
+      "dollars": 1580.0,
+      "entry_price": 0.79,
+      "event": 701,
+      "market": 1817
+    },
+    {
+      "i": 299593,
+      "wallet_key": 14872737607261733259,
+      "timestamp": 1761249313,
+      "dollars": 6304.4979,
+      "entry_price": 0.93,
+      "event": 701,
+      "market": 1815
+    },
+    {
+      "i": 300306,
+      "wallet_key": 18226691729792123021,
+      "timestamp": 1761408645,
+      "dollars": 450.0,
+      "entry_price": 0.9,
+      "event": 701,
+      "market": 1817
+    },
+    {
+      "i": 308949,
+      "wallet_key": 3535935696688396586,
+      "timestamp": 1765128125,
+      "dollars": 196.8,
+      "entry_price": 0.984,
+      "event": 701,
+      "market": 1831
+    },
+    {
+      "i": 310960,
+      "wallet_key": 8417418378426563865,
+      "timestamp": 1766368548,
+      "dollars": 790.5,
+      "entry_price": 0.93,
+      "event": 701,
+      "market": 1837
+    },
+    {
+      "i": 315690,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1767432345,
+      "dollars": 999.0,
+      "entry_price": 0.999,
+      "event": 701,
+      "market": 1832
+    },
+    {
+      "i": 319435,
+      "wallet_key": 6640305537612302308,
+      "timestamp": 1760237621,
+      "dollars": 104.999999,
+      "entry_price": 0.69,
+      "event": 718,
+      "market": 1857
+    },
+    {
+      "i": 319831,
+      "wallet_key": 17472849986464408581,
+      "timestamp": 1760686586,
+      "dollars": 226.7025,
+      "entry_price": 0.332896,
+      "event": 719,
+      "market": 1858
+    },
+    {
+      "i": 322450,
+      "wallet_key": 16661194861686760276,
+      "timestamp": 1761818639,
+      "dollars": 105.0,
+      "entry_price": 0.84,
+      "event": 729,
+      "market": 1869
+    },
+    {
+      "i": 327939,
+      "wallet_key": 4452517756301843358,
+      "timestamp": 1768129328,
+      "dollars": 124.4205,
+      "entry_price": 0.43,
+      "event": 756,
+      "market": 1958
+    },
+    {
+      "i": 328092,
+      "wallet_key": 11867942336853708038,
+      "timestamp": 1768331746,
+      "dollars": 249.25,
+      "entry_price": 0.997,
+      "event": 756,
+      "market": 1951
+    },
+    {
+      "i": 330635,
+      "wallet_key": 16779698911143076688,
+      "timestamp": 1765564167,
+      "dollars": 135.189964,
+      "entry_price": 0.994,
+      "event": 759,
+      "market": 1997
+    },
+    {
+      "i": 332146,
+      "wallet_key": 1550587627504440395,
+      "timestamp": 1766443953,
+      "dollars": 488.77111,
+      "entry_price": 0.991,
+      "event": 759,
+      "market": 2003
+    },
+    {
+      "i": 332221,
+      "wallet_key": 2129117865697332511,
+      "timestamp": 1766448051,
+      "dollars": 257.01858,
+      "entry_price": 0.994,
+      "event": 759,
+      "market": 1996
+    },
+    {
+      "i": 332302,
+      "wallet_key": 1357497530472401471,
+      "timestamp": 1766517653,
+      "dollars": 3125.931392,
+      "entry_price": 0.962312,
+      "event": 759,
+      "market": 1996
+    },
+    {
+      "i": 332784,
+      "wallet_key": 7328980080070573209,
+      "timestamp": 1766804171,
+      "dollars": 108.999998,
+      "entry_price": 0.999,
+      "event": 759,
+      "market": 1998
+    },
+    {
+      "i": 341937,
+      "wallet_key": 7631927327298220460,
+      "timestamp": 1770122432,
+      "dollars": 2364.262,
+      "entry_price": 0.998,
+      "event": 782,
+      "market": 2088
+    },
+    {
+      "i": 352187,
+      "wallet_key": 13460415724703613662,
+      "timestamp": 1768331878,
+      "dollars": 173.03225,
+      "entry_price": 0.607446,
+      "event": 785,
+      "market": 2097
+    },
+    {
+      "i": 366742,
+      "wallet_key": 3871893716857775587,
+      "timestamp": 1768527124,
+      "dollars": 1172.1024,
+      "entry_price": 0.64,
+      "event": 785,
+      "market": 2108
+    },
+    {
+      "i": 372407,
+      "wallet_key": 5073199105526622066,
+      "timestamp": 1768812846,
+      "dollars": 5200.0,
+      "entry_price": 0.52,
+      "event": 785,
+      "market": 2141
+    },
+    {
+      "i": 372937,
+      "wallet_key": 15985610167334333410,
+      "timestamp": 1768854440,
+      "dollars": 151.666666,
+      "entry_price": 0.91,
+      "event": 785,
+      "market": 2100
+    },
+    {
+      "i": 374423,
+      "wallet_key": 11286330422679296905,
+      "timestamp": 1768992596,
+      "dollars": 206.69,
+      "entry_price": 0.55,
+      "event": 785,
+      "market": 2136
+    },
+    {
+      "i": 376991,
+      "wallet_key": 12893630586326192964,
+      "timestamp": 1769126074,
+      "dollars": 1139.129999,
+      "entry_price": 0.88,
+      "event": 785,
+      "market": 2103
+    },
+    {
+      "i": 377887,
+      "wallet_key": 6898849429616525839,
+      "timestamp": 1769178246,
+      "dollars": 122.857142,
+      "entry_price": 0.86,
+      "event": 785,
+      "market": 2103
+    },
+    {
+      "i": 381827,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1769281270,
+      "dollars": 904.8221,
+      "entry_price": 0.91,
+      "event": 785,
+      "market": 2103
+    },
+    {
+      "i": 381911,
+      "wallet_key": 6898849429616525839,
+      "timestamp": 1769283736,
+      "dollars": 1819.237717,
+      "entry_price": 0.977,
+      "event": 785,
+      "market": 2101
+    },
+    {
+      "i": 383968,
+      "wallet_key": 7352202405386602269,
+      "timestamp": 1769370290,
+      "dollars": 1674.137931,
+      "entry_price": 0.971,
+      "event": 785,
+      "market": 2103
+    },
+    {
+      "i": 386555,
+      "wallet_key": 674923878889602051,
+      "timestamp": 1769475781,
+      "dollars": 1990.0,
+      "entry_price": 0.995,
+      "event": 785,
+      "market": 2103
+    },
+    {
+      "i": 387005,
+      "wallet_key": 6022539553251500730,
+      "timestamp": 1769499631,
+      "dollars": 930.0,
+      "entry_price": 0.93,
+      "event": 785,
+      "market": 2107
+    },
+    {
+      "i": 388139,
+      "wallet_key": 17132400248283481695,
+      "timestamp": 1769545879,
+      "dollars": 197.920045,
+      "entry_price": 0.69,
+      "event": 785,
+      "market": 2121
+    },
+    {
+      "i": 388522,
+      "wallet_key": 6263348921915644876,
+      "timestamp": 1769563485,
+      "dollars": 177.486666,
+      "entry_price": 0.79,
+      "event": 785,
+      "market": 2114
+    },
+    {
+      "i": 388670,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1769573305,
+      "dollars": 572.76,
+      "entry_price": 0.9,
+      "event": 785,
+      "market": 2108
+    },
+    {
+      "i": 391899,
+      "wallet_key": 6928360295636006824,
+      "timestamp": 1769706400,
+      "dollars": 1518.47999,
+      "entry_price": 0.919979,
+      "event": 785,
+      "market": 2107
+    },
+    {
+      "i": 393177,
+      "wallet_key": 14500613304929632143,
+      "timestamp": 1769739490,
+      "dollars": 100.0,
+      "entry_price": 0.8,
+      "event": 785,
+      "market": 2110
+    },
+    {
+      "i": 393822,
+      "wallet_key": 11102814767555506578,
+      "timestamp": 1769772146,
+      "dollars": 1166.589999,
+      "entry_price": 0.37038,
+      "event": 785,
+      "market": 2141
+    },
+    {
+      "i": 395566,
+      "wallet_key": 378570859444815728,
+      "timestamp": 1769813764,
+      "dollars": 665.52,
+      "entry_price": 0.75,
+      "event": 785,
+      "market": 2114
+    },
+    {
+      "i": 400313,
+      "wallet_key": 1058277795104524383,
+      "timestamp": 1769938368,
+      "dollars": 400.0,
+      "entry_price": 0.011,
+      "event": 785,
+      "market": 2109
+    },
+    {
+      "i": 402904,
+      "wallet_key": 6898849429616525839,
+      "timestamp": 1770027814,
+      "dollars": 516.315789,
+      "entry_price": 0.981,
+      "event": 785,
+      "market": 2111
+    },
+    {
+      "i": 406872,
+      "wallet_key": 15023605792399864261,
+      "timestamp": 1770163506,
+      "dollars": 144.91841,
+      "entry_price": 0.977,
+      "event": 785,
+      "market": 2114
+    },
+    {
+      "i": 409428,
+      "wallet_key": 7031401088390444276,
+      "timestamp": 1770250723,
+      "dollars": 232.10901,
+      "entry_price": 0.967,
+      "event": 785,
+      "market": 2114
+    },
+    {
+      "i": 410115,
+      "wallet_key": 10322552291863559166,
+      "timestamp": 1770286963,
+      "dollars": 100.0,
+      "entry_price": 0.5,
+      "event": 785,
+      "market": 2142
+    },
+    {
+      "i": 411254,
+      "wallet_key": 12243311504365253615,
+      "timestamp": 1770347189,
+      "dollars": 4091.4335,
+      "entry_price": 0.977993,
+      "event": 785,
+      "market": 2114
+    },
+    {
+      "i": 416020,
+      "wallet_key": 3549799533426924599,
+      "timestamp": 1770585587,
+      "dollars": 491.5,
+      "entry_price": 0.983,
+      "event": 785,
+      "market": 2117
+    },
+    {
+      "i": 420168,
+      "wallet_key": 3837483859584721049,
+      "timestamp": 1770678139,
+      "dollars": 188.61375,
+      "entry_price": 0.949,
+      "event": 785,
+      "market": 2118
+    },
+    {
+      "i": 428626,
+      "wallet_key": 11192667466137753179,
+      "timestamp": 1771041521,
+      "dollars": 2449.252,
+      "entry_price": 0.988,
+      "event": 785,
+      "market": 2122
+    },
+    {
+      "i": 430838,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1771182419,
+      "dollars": 2470.9425,
+      "entry_price": 0.975,
+      "event": 785,
+      "market": 2127
+    },
+    {
+      "i": 432539,
+      "wallet_key": 4933930600851134097,
+      "timestamp": 1771266179,
+      "dollars": 100.448275,
+      "entry_price": 0.971,
+      "event": 785,
+      "market": 2126
+    },
+    {
+      "i": 436387,
+      "wallet_key": 5131986588988638923,
+      "timestamp": 1771395810,
+      "dollars": 668.997114,
+      "entry_price": 0.945,
+      "event": 785,
+      "market": 2128
+    },
+    {
+      "i": 437471,
+      "wallet_key": 13491019244310702100,
+      "timestamp": 1771418256,
+      "dollars": 132.6,
+      "entry_price": 0.78,
+      "event": 785,
+      "market": 2133
+    },
+    {
+      "i": 438225,
+      "wallet_key": 16214466412374344232,
+      "timestamp": 1771424082,
+      "dollars": 6441.3934,
+      "entry_price": 0.67,
+      "event": 785,
+      "market": 2136
+    },
+    {
+      "i": 441100,
+      "wallet_key": 6103891824947920623,
+      "timestamp": 1771447574,
+      "dollars": 684.0,
+      "entry_price": 0.684,
+      "event": 785,
+      "market": 2135
+    },
+    {
+      "i": 444188,
+      "wallet_key": 18226691729792123021,
+      "timestamp": 1771492450,
+      "dollars": 272.999999,
+      "entry_price": 0.76,
+      "event": 785,
+      "market": 2135
+    },
+    {
+      "i": 444907,
+      "wallet_key": 15948669998439582376,
+      "timestamp": 1771503266,
+      "dollars": 148.0,
+      "entry_price": 0.74,
+      "event": 785,
+      "market": 2136
+    },
+    {
+      "i": 446846,
+      "wallet_key": 9535230123033486042,
+      "timestamp": 1771527128,
+      "dollars": 4252.7,
+      "entry_price": 0.989,
+      "event": 785,
+      "market": 2127
+    },
+    {
+      "i": 449936,
+      "wallet_key": 18226691729792123021,
+      "timestamp": 1771599548,
+      "dollars": 467.999998,
+      "entry_price": 0.7,
+      "event": 785,
+      "market": 2142
+    },
+    {
+      "i": 452781,
+      "wallet_key": 9972395621778903645,
+      "timestamp": 1771656520,
+      "dollars": 109.666666,
+      "entry_price": 0.94,
+      "event": 785,
+      "market": 2130
+    },
+    {
+      "i": 453893,
+      "wallet_key": 15011877632461084070,
+      "timestamp": 1771685262,
+      "dollars": 115.42619,
+      "entry_price": 0.989,
+      "event": 785,
+      "market": 2129
+    },
+    {
+      "i": 454212,
+      "wallet_key": 1844027121413631549,
+      "timestamp": 1771692234,
+      "dollars": 4100.0,
+      "entry_price": 0.41,
+      "event": 785,
+      "market": 2141
+    },
+    {
+      "i": 454825,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1771706140,
+      "dollars": 183.707333,
+      "entry_price": 0.94,
+      "event": 785,
+      "market": 2132
+    },
+    {
+      "i": 458480,
+      "wallet_key": 9937016472352508773,
+      "timestamp": 1771781984,
+      "dollars": 414.12,
+      "entry_price": 0.986,
+      "event": 785,
+      "market": 2130
+    },
+    {
+      "i": 460464,
+      "wallet_key": 6161299822335325986,
+      "timestamp": 1771824210,
+      "dollars": 759.294,
+      "entry_price": 0.981,
+      "event": 785,
+      "market": 2131
+    },
+    {
+      "i": 461630,
+      "wallet_key": 10349124595127051226,
+      "timestamp": 1771857582,
+      "dollars": 130.4996,
+      "entry_price": 0.76,
+      "event": 785,
+      "market": 2145
+    },
+    {
+      "i": 461831,
+      "wallet_key": 5588692943958764867,
+      "timestamp": 1771860900,
+      "dollars": 866.187218,
+      "entry_price": 0.983,
+      "event": 785,
+      "market": 2131
+    },
+    {
+      "i": 463417,
+      "wallet_key": 7753772313557208441,
+      "timestamp": 1771881786,
+      "dollars": 399.999998,
+      "entry_price": 0.989,
+      "event": 785,
+      "market": 2131
+    },
+    {
+      "i": 467083,
+      "wallet_key": 2148665599573939848,
+      "timestamp": 1771959060,
+      "dollars": 146.0,
+      "entry_price": 0.73,
+      "event": 785,
+      "market": 2150
+    },
+    {
+      "i": 467415,
+      "wallet_key": 3837483859584721049,
+      "timestamp": 1771962984,
+      "dollars": 2759.043,
+      "entry_price": 0.959,
+      "event": 785,
+      "market": 2133
+    },
+    {
+      "i": 470224,
+      "wallet_key": 15945992620523535977,
+      "timestamp": 1772012734,
+      "dollars": 393.2,
+      "entry_price": 0.983,
+      "event": 785,
+      "market": 2133
+    },
+    {
+      "i": 472671,
+      "wallet_key": 14364095781095499475,
+      "timestamp": 1772072784,
+      "dollars": 9990.0,
+      "entry_price": 0.999,
+      "event": 785,
+      "market": 2133
+    },
+    {
+      "i": 473090,
+      "wallet_key": 3795240821996814642,
+      "timestamp": 1772084886,
+      "dollars": 143.491,
+      "entry_price": 0.71,
+      "event": 785,
+      "market": 2151
+    },
+    {
+      "i": 473211,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1772087920,
+      "dollars": 5457.1911,
+      "entry_price": 0.978,
+      "event": 785,
+      "market": 2134
+    },
+    {
+      "i": 475833,
+      "wallet_key": 3379434440578440839,
+      "timestamp": 1772127476,
+      "dollars": 1475.39608,
+      "entry_price": 0.982,
+      "event": 785,
+      "market": 2134
+    },
+    {
+      "i": 477532,
+      "wallet_key": 3186012497870670926,
+      "timestamp": 1772142092,
+      "dollars": 299.999994,
+      "entry_price": 0.92,
+      "event": 785,
+      "market": 2136
+    },
+    {
+      "i": 481868,
+      "wallet_key": 17942514797640136889,
+      "timestamp": 1772194779,
+      "dollars": 124.1775,
+      "entry_price": 0.75,
+      "event": 785,
+      "market": 2137
+    },
+    {
+      "i": 483806,
+      "wallet_key": 15033381185731750364,
+      "timestamp": 1772204023,
+      "dollars": 352.857142,
+      "entry_price": 0.65,
+      "event": 785,
+      "market": 2145
+    },
+    {
+      "i": 486775,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1772221375,
+      "dollars": 262.5,
+      "entry_price": 0.84,
+      "event": 785,
+      "market": 2136
+    },
+    {
+      "i": 487400,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1772225867,
+      "dollars": 734.516129,
+      "entry_price": 0.69,
+      "event": 785,
+      "market": 2145
+    },
+    {
+      "i": 490475,
+      "wallet_key": 12666093813043768179,
+      "timestamp": 1772251005,
+      "dollars": 1499.999998,
+      "entry_price": 0.998,
+      "event": 785,
+      "market": 2135
+    },
+    {
+      "i": 492409,
+      "wallet_key": 8815054554958073210,
+      "timestamp": 1772260457,
+      "dollars": 398.81,
+      "entry_price": 0.76,
+      "event": 785,
+      "market": 2136
+    },
+    {
+      "i": 494031,
+      "wallet_key": 9018347120417897037,
+      "timestamp": 1772261965,
+      "dollars": 194.0,
+      "entry_price": 0.97,
+      "event": 785,
+      "market": 2136
+    },
+    {
+      "i": 494880,
+      "wallet_key": 13460415724703613662,
+      "timestamp": 1772262997,
+      "dollars": 4403.27767,
+      "entry_price": 0.979,
+      "event": 785,
+      "market": 2136
+    },
+    {
+      "i": 496010,
+      "wallet_key": 2960849835864733563,
+      "timestamp": 1772264957,
+      "dollars": 1497.0,
+      "entry_price": 0.998,
+      "event": 785,
+      "market": 2136
+    },
+    {
+      "i": 498865,
+      "wallet_key": 12066385930409588789,
+      "timestamp": 1767803533,
+      "dollars": 140.0,
+      "entry_price": 0.7,
+      "event": 786,
+      "market": 2155
+    },
+    {
+      "i": 502185,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1768599490,
+      "dollars": 106.363636,
+      "entry_price": 0.78,
+      "event": 786,
+      "market": 2155
+    },
+    {
+      "i": 506637,
+      "wallet_key": 10277934576960659282,
+      "timestamp": 1768291301,
+      "dollars": 117.999979,
+      "entry_price": 0.985,
+      "event": 794,
+      "market": 2186
+    },
+    {
+      "i": 508780,
+      "wallet_key": 17693266430072912064,
+      "timestamp": 1769557737,
+      "dollars": 110.854545,
+      "entry_price": 0.56,
+      "event": 794,
+      "market": 2203
+    },
+    {
+      "i": 509405,
+      "wallet_key": 11583454034111392002,
+      "timestamp": 1767885804,
+      "dollars": 304.92,
+      "entry_price": 0.63,
+      "event": 796,
+      "market": 2210
+    },
+    {
+      "i": 509463,
+      "wallet_key": 14146048303199043511,
+      "timestamp": 1767937474,
+      "dollars": 329.28,
+      "entry_price": 0.84,
+      "event": 796,
+      "market": 2208
+    },
+    {
+      "i": 512661,
+      "wallet_key": 8594204920304304160,
+      "timestamp": 1767901760,
+      "dollars": 160.0,
+      "entry_price": 0.8,
+      "event": 804,
+      "market": 2220
+    },
+    {
+      "i": 513935,
+      "wallet_key": 5552545826020005430,
+      "timestamp": 1767997580,
+      "dollars": 305.728,
+      "entry_price": 0.8,
+      "event": 804,
+      "market": 2220
+    },
+    {
+      "i": 515023,
+      "wallet_key": 7271412926053925298,
+      "timestamp": 1768086476,
+      "dollars": 120.0,
+      "entry_price": 0.24,
+      "event": 804,
+      "market": 2220
+    },
+    {
+      "i": 516271,
+      "wallet_key": 16182622740976156053,
+      "timestamp": 1768218826,
+      "dollars": 809.19,
+      "entry_price": 0.81,
+      "event": 804,
+      "market": 2220
+    },
+    {
+      "i": 518188,
+      "wallet_key": 9023667704506682750,
+      "timestamp": 1768421190,
+      "dollars": 14529.303299,
+      "entry_price": 0.800867,
+      "event": 804,
+      "market": 2220
+    },
+    {
+      "i": 518595,
+      "wallet_key": 17867420564785444170,
+      "timestamp": 1768435312,
+      "dollars": 205.95,
+      "entry_price": 0.2,
+      "event": 804,
+      "market": 2220
+    },
+    {
+      "i": 520571,
+      "wallet_key": 15315196262084985540,
+      "timestamp": 1768822776,
+      "dollars": 999.999996,
+      "entry_price": 0.94,
+      "event": 804,
+      "market": 2220
+    },
+    {
+      "i": 522039,
+      "wallet_key": 2088586160076708584,
+      "timestamp": 1769489625,
+      "dollars": 490.1274,
+      "entry_price": 0.98,
+      "event": 804,
+      "market": 2220
+    },
+    {
+      "i": 523232,
+      "wallet_key": 14875880887107721387,
+      "timestamp": 1767753427,
+      "dollars": 337.0692,
+      "entry_price": 0.93,
+      "event": 806,
+      "market": 2222
+    },
+    {
+      "i": 525973,
+      "wallet_key": 12900523092778206508,
+      "timestamp": 1769293942,
+      "dollars": 5382.999997,
+      "entry_price": 0.975017,
+      "event": 806,
+      "market": 2222
+    },
+    {
+      "i": 526377,
+      "wallet_key": 12400690446006417665,
+      "timestamp": 1769695982,
+      "dollars": 142.679673,
+      "entry_price": 0.997,
+      "event": 806,
+      "market": 2222
+    },
+    {
+      "i": 526492,
+      "wallet_key": 11456493167512212112,
+      "timestamp": 1769779530,
+      "dollars": 26524.689823,
+      "entry_price": 0.997,
+      "event": 806,
+      "market": 2222
+    },
+    {
+      "i": 527207,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1769896422,
+      "dollars": 291.2175,
+      "entry_price": 0.63,
+      "event": 810,
+      "market": 2227
+    },
+    {
+      "i": 530414,
+      "wallet_key": 10322552291863559166,
+      "timestamp": 1770033766,
+      "dollars": 248.0,
+      "entry_price": 0.992,
+      "event": 815,
+      "market": 2234
+    },
+    {
+      "i": 534739,
+      "wallet_key": 4155394295074056602,
+      "timestamp": 1768420488,
+      "dollars": 137.193,
+      "entry_price": 0.987,
+      "event": 819,
+      "market": 2249
+    },
+    {
+      "i": 537665,
+      "wallet_key": 378570859444815728,
+      "timestamp": 1768665452,
+      "dollars": 101.27206,
+      "entry_price": 0.986,
+      "event": 819,
+      "market": 2246
+    },
+    {
+      "i": 539090,
+      "wallet_key": 4155394295074056602,
+      "timestamp": 1768911614,
+      "dollars": 196.8,
+      "entry_price": 0.984,
+      "event": 819,
+      "market": 2250
+    },
+    {
+      "i": 541423,
+      "wallet_key": 3285906564112083875,
+      "timestamp": 1769186502,
+      "dollars": 4587.19821,
+      "entry_price": 0.999,
+      "event": 819,
+      "market": 2249
+    },
+    {
+      "i": 541915,
+      "wallet_key": 15659278926875132422,
+      "timestamp": 1769207900,
+      "dollars": 479.0,
+      "entry_price": 0.958,
+      "event": 819,
+      "market": 2251
+    },
+    {
+      "i": 544239,
+      "wallet_key": 378570859444815728,
+      "timestamp": 1769383696,
+      "dollars": 2089.90117,
+      "entry_price": 0.978313,
+      "event": 819,
+      "market": 2254
+    },
+    {
+      "i": 547783,
+      "wallet_key": 289566682827964751,
+      "timestamp": 1769672212,
+      "dollars": 182.0,
+      "entry_price": 0.91,
+      "event": 819,
+      "market": 2260
+    },
+    {
+      "i": 548665,
+      "wallet_key": 18226691729792123021,
+      "timestamp": 1769782480,
+      "dollars": 123.9414,
+      "entry_price": 0.89,
+      "event": 819,
+      "market": 2260
+    },
+    {
+      "i": 548694,
+      "wallet_key": 16384824026072463710,
+      "timestamp": 1769788280,
+      "dollars": 126.0,
+      "entry_price": 0.9,
+      "event": 819,
+      "market": 2260
+    },
+    {
+      "i": 550854,
+      "wallet_key": 3837483859584721049,
+      "timestamp": 1771422268,
+      "dollars": 2672.5,
+      "entry_price": 0.628824,
+      "event": 828,
+      "market": 2269
+    },
+    {
+      "i": 555296,
+      "wallet_key": 18226691729792123021,
+      "timestamp": 1770336883,
+      "dollars": 935.669998,
+      "entry_price": 0.95,
+      "event": 846,
+      "market": 2316
+    },
+    {
+      "i": 556311,
+      "wallet_key": 12698886967417997627,
+      "timestamp": 1770410271,
+      "dollars": 1023.7298,
+      "entry_price": 0.819226,
+      "event": 849,
+      "market": 2320
+    },
+    {
+      "i": 562295,
+      "wallet_key": 16779698911143076688,
+      "timestamp": 1771105445,
+      "dollars": 178.909955,
+      "entry_price": 0.995,
+      "event": 863,
+      "market": 2374
+    },
+    {
+      "i": 569342,
+      "wallet_key": 10567178985645251692,
+      "timestamp": 1771170613,
+      "dollars": 1498.5,
+      "entry_price": 0.999,
+      "event": 868,
+      "market": 2392
+    },
+    {
+      "i": 570330,
+      "wallet_key": 16661194861686760276,
+      "timestamp": 1771678322,
+      "dollars": 110.86782,
+      "entry_price": 0.998,
+      "event": 875,
+      "market": 2408
+    },
+    {
+      "i": 581827,
+      "wallet_key": 6571456967210804120,
+      "timestamp": 1770299479,
+      "dollars": 493.999998,
+      "entry_price": 0.97,
+      "event": 891,
+      "market": 2500
+    },
+    {
+      "i": 587471,
+      "wallet_key": 11251706309074453919,
+      "timestamp": 1769650534,
+      "dollars": 499.0,
+      "entry_price": 0.998,
+      "event": 892,
+      "market": 2501
+    },
+    {
+      "i": 592355,
+      "wallet_key": 13448518923991291996,
+      "timestamp": 1767581493,
+      "dollars": 753.32,
+      "entry_price": 0.8,
+      "event": 898,
+      "market": 2519
+    },
+    {
+      "i": 593838,
+      "wallet_key": 11044975758558963842,
+      "timestamp": 1768342036,
+      "dollars": 1899.999999,
+      "entry_price": 0.596803,
+      "event": 898,
+      "market": 2519
+    },
+    {
+      "i": 596939,
+      "wallet_key": 1319307544284640334,
+      "timestamp": 1772259355,
+      "dollars": 739.5576,
+      "entry_price": 0.75082,
+      "event": 898,
+      "market": 2519
+    },
+    {
+      "i": 597222,
+      "wallet_key": 8441222723884377274,
+      "timestamp": 1772266121,
+      "dollars": 4118.6784,
+      "entry_price": 0.51,
+      "event": 898,
+      "market": 2519
+    },
+    {
+      "i": 597944,
+      "wallet_key": 13253909028682090037,
+      "timestamp": 1772283643,
+      "dollars": 107.6559,
+      "entry_price": 0.57,
+      "event": 898,
+      "market": 2519
+    },
+    {
+      "i": 601145,
+      "wallet_key": 17521892849025945387,
+      "timestamp": 1772315935,
+      "dollars": 975.0,
+      "entry_price": 0.975,
+      "event": 898,
+      "market": 2519
+    },
+    {
+      "i": 601514,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1772319237,
+      "dollars": 362.7,
+      "entry_price": 0.975,
+      "event": 898,
+      "market": 2519
+    },
+    {
+      "i": 601717,
+      "wallet_key": 10761216686669174066,
+      "timestamp": 1772322251,
+      "dollars": 499.72,
+      "entry_price": 0.961,
+      "event": 898,
+      "market": 2519
+    },
+    {
+      "i": 602767,
+      "wallet_key": 15930909035318480590,
+      "timestamp": 1772339181,
+      "dollars": 237.81441,
+      "entry_price": 0.997,
+      "event": 898,
+      "market": 2519
+    },
+    {
+      "i": 603351,
+      "wallet_key": 10738639179204509174,
+      "timestamp": 1772462103,
+      "dollars": 399.2,
+      "entry_price": 0.998,
+      "event": 898,
+      "market": 2519
+    },
+    {
+      "i": 607982,
+      "wallet_key": 5280922233841551451,
+      "timestamp": 1772341881,
+      "dollars": 499.0,
+      "entry_price": 0.998,
+      "event": 900,
+      "market": 2525
+    },
+    {
+      "i": 608520,
+      "wallet_key": 13226399753637339253,
+      "timestamp": 1768482946,
+      "dollars": 208.649999,
+      "entry_price": 0.685204,
+      "event": 902,
+      "market": 2529
+    },
+    {
+      "i": 608839,
+      "wallet_key": 18226691729792123021,
+      "timestamp": 1772278285,
+      "dollars": 433.339999,
+      "entry_price": 0.521978,
+      "event": 902,
+      "market": 2529
+    },
+    {
+      "i": 613344,
+      "wallet_key": 14872737607261733259,
+      "timestamp": 1768485030,
+      "dollars": 3024.2468,
+      "entry_price": 0.74,
+      "event": 910,
+      "market": 2544
+    },
+    {
+      "i": 613348,
+      "wallet_key": 9640308608612132829,
+      "timestamp": 1768488294,
+      "dollars": 1226.5488,
+      "entry_price": 0.789936,
+      "event": 910,
+      "market": 2544
+    },
+    {
+      "i": 614254,
+      "wallet_key": 11970278050635114529,
+      "timestamp": 1769665958,
+      "dollars": 346.4208,
+      "entry_price": 0.81,
+      "event": 910,
+      "market": 2544
+    },
+    {
+      "i": 617927,
+      "wallet_key": 14078454157424444977,
+      "timestamp": 1772264237,
+      "dollars": 185.07167,
+      "entry_price": 0.881,
+      "event": 910,
+      "market": 2544
+    },
+    {
+      "i": 622972,
+      "wallet_key": 17864710031548837350,
+      "timestamp": 1772306925,
+      "dollars": 199.0,
+      "entry_price": 0.4,
+      "event": 910,
+      "market": 2544
+    },
+    {
+      "i": 623741,
+      "wallet_key": 13460415724703613662,
+      "timestamp": 1772308097,
+      "dollars": 12890.50147,
+      "entry_price": 0.954888,
+      "event": 910,
+      "market": 2544
+    },
+    {
+      "i": 625358,
+      "wallet_key": 751299400976366938,
+      "timestamp": 1772311247,
+      "dollars": 465.675,
+      "entry_price": 0.887,
+      "event": 910,
+      "market": 2544
+    },
+    {
+      "i": 629349,
+      "wallet_key": 13518704749308408371,
+      "timestamp": 1772328677,
+      "dollars": 1032.631578,
+      "entry_price": 0.981,
+      "event": 910,
+      "market": 2544
+    },
+    {
+      "i": 632199,
+      "wallet_key": 11211599149369780431,
+      "timestamp": 1772505217,
+      "dollars": 1661.666666,
+      "entry_price": 0.997,
+      "event": 910,
+      "market": 2544
+    },
+    {
+      "i": 635918,
+      "wallet_key": 12344217222214029503,
+      "timestamp": 1771396740,
+      "dollars": 199.999997,
+      "entry_price": 0.709716,
+      "event": 916,
+      "market": 2602
+    },
+    {
+      "i": 646194,
+      "wallet_key": 6494626596752799107,
+      "timestamp": 1770684513,
+      "dollars": 294.9,
+      "entry_price": 0.983,
+      "event": 919,
+      "market": 2628
+    },
+    {
+      "i": 652629,
+      "wallet_key": 16779698911143076688,
+      "timestamp": 1771390386,
+      "dollars": 105.349998,
+      "entry_price": 0.971751,
+      "event": 919,
+      "market": 2629
+    },
+    {
+      "i": 660401,
+      "wallet_key": 14518210099400915774,
+      "timestamp": 1772061126,
+      "dollars": 167.109995,
+      "entry_price": 0.982,
+      "event": 919,
+      "market": 2636
+    },
+    {
+      "i": 663380,
+      "wallet_key": 16579868001938120060,
+      "timestamp": 1772262961,
+      "dollars": 9999.999998,
+      "entry_price": 0.985443,
+      "event": 919,
+      "market": 2637
+    },
+    {
+      "i": 666975,
+      "wallet_key": 5573364644342706843,
+      "timestamp": 1769928948,
+      "dollars": 232.74,
+      "entry_price": 0.54,
+      "event": 921,
+      "market": 2670
+    },
+    {
+      "i": 667729,
+      "wallet_key": 322440830563008196,
+      "timestamp": 1770681415,
+      "dollars": 231.36972,
+      "entry_price": 0.330226,
+      "event": 921,
+      "market": 2674
+    },
+    {
+      "i": 670481,
+      "wallet_key": 16779698911143076688,
+      "timestamp": 1772624269,
+      "dollars": 695.669951,
+      "entry_price": 0.994,
+      "event": 923,
+      "market": 2700
+    },
+    {
+      "i": 671568,
+      "wallet_key": 1522696593441300331,
+      "timestamp": 1772528187,
+      "dollars": 283.714285,
+      "entry_price": 0.993,
+      "event": 926,
+      "market": 2706
+    },
+    {
+      "i": 673351,
+      "wallet_key": 17917338726108387364,
+      "timestamp": 1772273141,
+      "dollars": 434.55,
+      "entry_price": 0.6,
+      "event": 933,
+      "market": 2718
+    },
+    {
+      "i": 674259,
+      "wallet_key": 7351601695610149516,
+      "timestamp": 1772722337,
+      "dollars": 93612.26403,
+      "entry_price": 0.999,
+      "event": 933,
+      "market": 2718
+    },
+    {
+      "i": 677261,
+      "wallet_key": 4933930600851134097,
+      "timestamp": 1773410503,
+      "dollars": 487.5,
+      "entry_price": 0.975,
+      "event": 948,
+      "market": 2752
+    },
+    {
+      "i": 682469,
+      "wallet_key": 9333754127736841603,
+      "timestamp": 1772482075,
+      "dollars": 968.45058,
+      "entry_price": 0.999,
+      "event": 953,
+      "market": 2767
+    },
+    {
+      "i": 683350,
+      "wallet_key": 14283827910580044263,
+      "timestamp": 1773120801,
+      "dollars": 179.999998,
+      "entry_price": 0.992,
+      "event": 955,
+      "market": 2783
+    },
+    {
+      "i": 684401,
+      "wallet_key": 12423774013358049237,
+      "timestamp": 1772451505,
+      "dollars": 341.77376,
+      "entry_price": 0.948397,
+      "event": 959,
+      "market": 2794
+    },
+    {
+      "i": 684559,
+      "wallet_key": 2656798657836905532,
+      "timestamp": 1772416739,
+      "dollars": 165.7593,
+      "entry_price": 0.83,
+      "event": 960,
+      "market": 2796
+    },
+    {
+      "i": 685965,
+      "wallet_key": 14943116403147862911,
+      "timestamp": 1772580013,
+      "dollars": 500.0,
+      "entry_price": 0.49148,
+      "event": 960,
+      "market": 2799
+    },
+    {
+      "i": 686333,
+      "wallet_key": 5515589485302622765,
+      "timestamp": 1772613457,
+      "dollars": 119.999999,
+      "entry_price": 0.842867,
+      "event": 960,
+      "market": 2804
+    },
+    {
+      "i": 687268,
+      "wallet_key": 10121493234316359225,
+      "timestamp": 1772755223,
+      "dollars": 839.10252,
+      "entry_price": 0.976905,
+      "event": 960,
+      "market": 2799
+    },
+    {
+      "i": 687986,
+      "wallet_key": 15139101336276304803,
+      "timestamp": 1772897835,
+      "dollars": 167.312051,
+      "entry_price": 0.61,
+      "event": 960,
+      "market": 2802
+    },
+    {
+      "i": 695816,
+      "wallet_key": 11794207034732376756,
+      "timestamp": 1773383845,
+      "dollars": 129.8892,
+      "entry_price": 0.98,
+      "event": 975,
+      "market": 2920
+    },
+    {
+      "i": 699110,
+      "wallet_key": 10333833220863927297,
+      "timestamp": 1761401665,
+      "dollars": 219.515,
+      "entry_price": 0.53804,
+      "event": 989,
+      "market": 2978
+    },
+    {
+      "i": 704674,
+      "wallet_key": 12830846771121530225,
+      "timestamp": 1773251541,
+      "dollars": 159.84,
+      "entry_price": 0.999,
+      "event": 992,
+      "market": 2987
+    },
+    {
+      "i": 709191,
+      "wallet_key": 13460415724703613662,
+      "timestamp": 1774301165,
+      "dollars": 32461.91123,
+      "entry_price": 0.997,
+      "event": 994,
+      "market": 2989
+    },
+    {
+      "i": 709271,
+      "wallet_key": 4620379988380588729,
+      "timestamp": 1774309501,
+      "dollars": 1990.0,
+      "entry_price": 0.995,
+      "event": 994,
+      "market": 2989
+    },
+    {
+      "i": 710603,
+      "wallet_key": 9121967419882784306,
+      "timestamp": 1774383369,
+      "dollars": 9970.02,
+      "entry_price": 0.998,
+      "event": 994,
+      "market": 2989
+    },
+    {
+      "i": 711861,
+      "wallet_key": 12155781535012012553,
+      "timestamp": 1774453333,
+      "dollars": 19980.0,
+      "entry_price": 0.999,
+      "event": 994,
+      "market": 2989
+    },
+    {
+      "i": 711900,
+      "wallet_key": 12155781535012012553,
+      "timestamp": 1774454893,
+      "dollars": 3996.0,
+      "entry_price": 0.999,
+      "event": 994,
+      "market": 2989
+    },
+    {
+      "i": 712137,
+      "wallet_key": 9109398136794020511,
+      "timestamp": 1774469019,
+      "dollars": 3996.0,
+      "entry_price": 0.999,
+      "event": 994,
+      "market": 2989
+    },
+    {
+      "i": 712322,
+      "wallet_key": 17082288101022784056,
+      "timestamp": 1774481183,
+      "dollars": 999.0,
+      "entry_price": 0.999,
+      "event": 994,
+      "market": 2989
+    },
+    {
+      "i": 712804,
+      "wallet_key": 9430489734011675655,
+      "timestamp": 1772679299,
+      "dollars": 999.489994,
+      "entry_price": 0.879877,
+      "event": 995,
+      "market": 2992
+    },
+    {
+      "i": 714171,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1768506280,
+      "dollars": 314.940965,
+      "entry_price": 0.816,
+      "event": 1000,
+      "market": 3001
+    },
+    {
+      "i": 714253,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1768655440,
+      "dollars": 163.8134,
+      "entry_price": 0.89,
+      "event": 1000,
+      "market": 3001
+    },
+    {
+      "i": 716737,
+      "wallet_key": 17661303504063665018,
+      "timestamp": 1772303025,
+      "dollars": 685.0,
+      "entry_price": 0.685,
+      "event": 1000,
+      "market": 3001
+    },
+    {
+      "i": 717425,
+      "wallet_key": 18283412824317549442,
+      "timestamp": 1772340889,
+      "dollars": 199.999999,
+      "entry_price": 0.667796,
+      "event": 1000,
+      "market": 3001
+    },
+    {
+      "i": 718954,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1772499153,
+      "dollars": 4782.54,
+      "entry_price": 0.826,
+      "event": 1000,
+      "market": 3001
+    },
+    {
+      "i": 720224,
+      "wallet_key": 16075586401021830351,
+      "timestamp": 1772724119,
+      "dollars": 241.97236,
+      "entry_price": 0.854,
+      "event": 1000,
+      "market": 3001
+    },
+    {
+      "i": 720407,
+      "wallet_key": 674923878889602051,
+      "timestamp": 1772757617,
+      "dollars": 122.415692,
+      "entry_price": 0.87,
+      "event": 1000,
+      "market": 3001
+    },
+    {
+      "i": 721481,
+      "wallet_key": 8199371391061735621,
+      "timestamp": 1773082357,
+      "dollars": 205.35,
+      "entry_price": 0.925,
+      "event": 1000,
+      "market": 3001
+    },
+    {
+      "i": 724105,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1773707447,
+      "dollars": 6227.38662,
+      "entry_price": 0.966,
+      "event": 1000,
+      "market": 3001
+    },
+    {
+      "i": 727678,
+      "wallet_key": 2008075586908534552,
+      "timestamp": 1774452941,
+      "dollars": 499.999918,
+      "entry_price": 0.989,
+      "event": 1000,
+      "market": 3001
+    },
+    {
+      "i": 730879,
+      "wallet_key": 3882470531580982465,
+      "timestamp": 1768085072,
+      "dollars": 180.4,
+      "entry_price": 0.902,
+      "event": 1004,
+      "market": 3007
+    },
+    {
+      "i": 731416,
+      "wallet_key": 887027786998586613,
+      "timestamp": 1768027996,
+      "dollars": 272.739998,
+      "entry_price": 0.926,
+      "event": 1005,
+      "market": 3008
+    },
+    {
+      "i": 732247,
+      "wallet_key": 10305214711680245009,
+      "timestamp": 1770181762,
+      "dollars": 105.1468,
+      "entry_price": 0.92,
+      "event": 1005,
+      "market": 3009
+    },
+    {
+      "i": 733685,
+      "wallet_key": 14821893859634823273,
+      "timestamp": 1771835680,
+      "dollars": 851.06001,
+      "entry_price": 0.902,
+      "event": 1007,
+      "market": 3012
+    },
+    {
+      "i": 733730,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1771844920,
+      "dollars": 362.80077,
+      "entry_price": 0.923181,
+      "event": 1007,
+      "market": 3012
+    },
+    {
+      "i": 737519,
+      "wallet_key": 13817238831844101281,
+      "timestamp": 1772726067,
+      "dollars": 867.729997,
+      "entry_price": 0.919366,
+      "event": 1011,
+      "market": 3020
+    },
+    {
+      "i": 739113,
+      "wallet_key": 10650932048515700043,
+      "timestamp": 1772907459,
+      "dollars": 124.0,
+      "entry_price": 0.992,
+      "event": 1011,
+      "market": 3020
+    },
+    {
+      "i": 739239,
+      "wallet_key": 16733149263961260551,
+      "timestamp": 1772921267,
+      "dollars": 1999.999999,
+      "entry_price": 0.19,
+      "event": 1011,
+      "market": 3021
+    },
+    {
+      "i": 745095,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1773720539,
+      "dollars": 770.4825,
+      "entry_price": 0.75,
+      "event": 1011,
+      "market": 3022
+    },
+    {
+      "i": 747999,
+      "wallet_key": 6263348921915644876,
+      "timestamp": 1774345187,
+      "dollars": 4517.18238,
+      "entry_price": 0.79,
+      "event": 1011,
+      "market": 3022
+    },
+    {
+      "i": 748050,
+      "wallet_key": 15847540002920109779,
+      "timestamp": 1774356135,
+      "dollars": 2758.261,
+      "entry_price": 0.55,
+      "event": 1011,
+      "market": 3023
+    },
+    {
+      "i": 750736,
+      "wallet_key": 12092637825300502829,
+      "timestamp": 1774610809,
+      "dollars": 152.0,
+      "entry_price": 0.16,
+      "event": 1011,
+      "market": 3022
+    },
+    {
+      "i": 753153,
+      "wallet_key": 9999017399237760620,
+      "timestamp": 1774799640,
+      "dollars": 101.515151,
+      "entry_price": 0.67,
+      "event": 1011,
+      "market": 3023
+    },
+    {
+      "i": 755089,
+      "wallet_key": 16160999769964482945,
+      "timestamp": 1774886793,
+      "dollars": 499.999998,
+      "entry_price": 0.67,
+      "event": 1011,
+      "market": 3023
+    },
+    {
+      "i": 755993,
+      "wallet_key": 11371978208251989981,
+      "timestamp": 1774940447,
+      "dollars": 129.32,
+      "entry_price": 0.61,
+      "event": 1011,
+      "market": 3023
+    },
+    {
+      "i": 758041,
+      "wallet_key": 9935034423457851988,
+      "timestamp": 1775034097,
+      "dollars": 1999.999872,
+      "entry_price": 0.996,
+      "event": 1011,
+      "market": 3022
+    },
+    {
+      "i": 759738,
+      "wallet_key": 7044666859355927640,
+      "timestamp": 1775096917,
+      "dollars": 120.0,
+      "entry_price": 0.6,
+      "event": 1011,
+      "market": 3023
+    },
+    {
+      "i": 759756,
+      "wallet_key": 16772955863152172025,
+      "timestamp": 1775098313,
+      "dollars": 114.0,
+      "entry_price": 0.57,
+      "event": 1011,
+      "market": 3023
+    },
+    {
+      "i": 760039,
+      "wallet_key": 3172631149702240465,
+      "timestamp": 1775128049,
+      "dollars": 149.999998,
+      "entry_price": 0.62,
+      "event": 1011,
+      "market": 3023
+    },
+    {
+      "i": 760247,
+      "wallet_key": 9268647730888868928,
+      "timestamp": 1775146925,
+      "dollars": 6216.0099,
+      "entry_price": 0.59,
+      "event": 1011,
+      "market": 3023
+    },
+    {
+      "i": 765031,
+      "wallet_key": 5842949133614135877,
+      "timestamp": 1775381359,
+      "dollars": 499.0,
+      "entry_price": 0.998,
+      "event": 1011,
+      "market": 3023
+    },
+    {
+      "i": 765933,
+      "wallet_key": 2847936335925348183,
+      "timestamp": 1775411937,
+      "dollars": 1661.666666,
+      "entry_price": 0.997,
+      "event": 1011,
+      "market": 3023
+    },
+    {
+      "i": 766671,
+      "wallet_key": 2511835542456242431,
+      "timestamp": 1775455309,
+      "dollars": 997.0,
+      "entry_price": 0.997,
+      "event": 1011,
+      "market": 3023
+    },
+    {
+      "i": 767213,
+      "wallet_key": 17082288101022784056,
+      "timestamp": 1775478983,
+      "dollars": 8684.36,
+      "entry_price": 0.995,
+      "event": 1011,
+      "market": 3023
+    },
+    {
+      "i": 770592,
+      "wallet_key": 9849969403945607308,
+      "timestamp": 1775593583,
+      "dollars": 9950.0,
+      "entry_price": 0.995,
+      "event": 1011,
+      "market": 3023
+    },
+    {
+      "i": 770714,
+      "wallet_key": 13744503473981095475,
+      "timestamp": 1775595423,
+      "dollars": 1782.573333,
+      "entry_price": 0.994,
+      "event": 1011,
+      "market": 3023
+    },
+    {
+      "i": 773145,
+      "wallet_key": 3346073555448810862,
+      "timestamp": 1775642733,
+      "dollars": 24950.0,
+      "entry_price": 0.998,
+      "event": 1011,
+      "market": 3023
+    },
+    {
+      "i": 773911,
+      "wallet_key": 8701668392939487845,
+      "timestamp": 1775660293,
+      "dollars": 515.116666,
+      "entry_price": 0.997,
+      "event": 1011,
+      "market": 3023
+    },
+    {
+      "i": 777151,
+      "wallet_key": 18144637416159255718,
+      "timestamp": 1773902473,
+      "dollars": 794.19147,
+      "entry_price": 0.993,
+      "event": 1015,
+      "market": 3041
+    },
+    {
+      "i": 780430,
+      "wallet_key": 6949050276391075730,
+      "timestamp": 1771429468,
+      "dollars": 999.0,
+      "entry_price": 0.999,
+      "event": 1017,
+      "market": 3071
+    },
+    {
+      "i": 780685,
+      "wallet_key": 3506016490072892831,
+      "timestamp": 1771976542,
+      "dollars": 293.7,
+      "entry_price": 0.89,
+      "event": 1017,
+      "market": 3082
+    },
+    {
+      "i": 781353,
+      "wallet_key": 13448518923991291996,
+      "timestamp": 1772325389,
+      "dollars": 327.58825,
+      "entry_price": 0.791028,
+      "event": 1018,
+      "market": 3084
+    },
+    {
+      "i": 784511,
+      "wallet_key": 13537766964576866013,
+      "timestamp": 1773901537,
+      "dollars": 191.6,
+      "entry_price": 0.958,
+      "event": 1028,
+      "market": 3104
+    },
+    {
+      "i": 787030,
+      "wallet_key": 15442309411706448808,
+      "timestamp": 1773913345,
+      "dollars": 134.935517,
+      "entry_price": 0.971,
+      "event": 1031,
+      "market": 3107
+    },
+    {
+      "i": 789501,
+      "wallet_key": 11550930886173813761,
+      "timestamp": 1775029713,
+      "dollars": 2046.2326,
+      "entry_price": 0.867916,
+      "event": 1036,
+      "market": 3131
+    },
+    {
+      "i": 791613,
+      "wallet_key": 8199371391061735621,
+      "timestamp": 1775909869,
+      "dollars": 929.1,
+      "entry_price": 0.978,
+      "event": 1036,
+      "market": 3123
+    },
+    {
+      "i": 798763,
+      "wallet_key": 12117795207424200239,
+      "timestamp": 1774458165,
+      "dollars": 191.16,
+      "entry_price": 0.36,
+      "event": 1039,
+      "market": 3173
+    },
+    {
+      "i": 801504,
+      "wallet_key": 11041708242323398679,
+      "timestamp": 1775047541,
+      "dollars": 910.0,
+      "entry_price": 0.91,
+      "event": 1039,
+      "market": 3176
+    },
+    {
+      "i": 802006,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1775064217,
+      "dollars": 224.95,
+      "entry_price": 0.55,
+      "event": 1039,
+      "market": 3175
+    },
+    {
+      "i": 803206,
+      "wallet_key": 3871893716857775587,
+      "timestamp": 1775138597,
+      "dollars": 1436.9802,
+      "entry_price": 0.46,
+      "event": 1039,
+      "market": 3175
+    },
+    {
+      "i": 805413,
+      "wallet_key": 3517566901401956965,
+      "timestamp": 1775405687,
+      "dollars": 149.999976,
+      "entry_price": 0.968455,
+      "event": 1039,
+      "market": 3176
+    },
+    {
+      "i": 808012,
+      "wallet_key": 1789814793043116155,
+      "timestamp": 1775524101,
+      "dollars": 199.999998,
+      "entry_price": 0.977,
+      "event": 1039,
+      "market": 3176
+    },
+    {
+      "i": 808774,
+      "wallet_key": 11155576574547270614,
+      "timestamp": 1775565855,
+      "dollars": 251.64241,
+      "entry_price": 0.967,
+      "event": 1039,
+      "market": 3176
+    },
+    {
+      "i": 809463,
+      "wallet_key": 346035123123788173,
+      "timestamp": 1775581073,
+      "dollars": 229.24,
+      "entry_price": 0.5,
+      "event": 1039,
+      "market": 3175
+    },
+    {
+      "i": 810801,
+      "wallet_key": 13460415724703613662,
+      "timestamp": 1775595893,
+      "dollars": 123.82566,
+      "entry_price": 0.789,
+      "event": 1039,
+      "market": 3176
+    },
+    {
+      "i": 812540,
+      "wallet_key": 2905228573682542311,
+      "timestamp": 1775601771,
+      "dollars": 433.692,
+      "entry_price": 0.618147,
+      "event": 1039,
+      "market": 3176
+    },
+    {
+      "i": 813451,
+      "wallet_key": 5631012873875876247,
+      "timestamp": 1775602873,
+      "dollars": 509.7885,
+      "entry_price": 0.975,
+      "event": 1039,
+      "market": 3172
+    },
+    {
+      "i": 816247,
+      "wallet_key": 14125658362390750472,
+      "timestamp": 1775616909,
+      "dollars": 27232.16388,
+      "entry_price": 0.996,
+      "event": 1039,
+      "market": 3176
+    },
+    {
+      "i": 816940,
+      "wallet_key": 7594297033416931865,
+      "timestamp": 1775631805,
+      "dollars": 434.7042,
+      "entry_price": 0.996,
+      "event": 1039,
+      "market": 3176
+    },
+    {
+      "i": 819392,
+      "wallet_key": 8909586026171676807,
+      "timestamp": 1775683527,
+      "dollars": 33265.5,
+      "entry_price": 0.993,
+      "event": 1039,
+      "market": 3176
+    },
+    {
+      "i": 819602,
+      "wallet_key": 4611148438203392216,
+      "timestamp": 1775691333,
+      "dollars": 1990.0,
+      "entry_price": 0.995,
+      "event": 1039,
+      "market": 3176
+    },
+    {
+      "i": 821124,
+      "wallet_key": 14433894379979075360,
+      "timestamp": 1775767289,
+      "dollars": 47331.24138,
+      "entry_price": 0.999,
+      "event": 1039,
+      "market": 3176
+    },
+    {
+      "i": 821956,
+      "wallet_key": 15681318314708437722,
+      "timestamp": 1775846119,
+      "dollars": 57372.57,
+      "entry_price": 0.999,
+      "event": 1039,
+      "market": 3176
+    },
+    {
+      "i": 822341,
+      "wallet_key": 15681318314708437722,
+      "timestamp": 1775865547,
+      "dollars": 999.0,
+      "entry_price": 0.999,
+      "event": 1039,
+      "market": 3176
+    },
+    {
+      "i": 826296,
+      "wallet_key": 475729142828027501,
+      "timestamp": 1774030851,
+      "dollars": 1044.6573,
+      "entry_price": 0.67,
+      "event": 1040,
+      "market": 3180
+    },
+    {
+      "i": 828245,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1774930719,
+      "dollars": 1875.3855,
+      "entry_price": 0.95,
+      "event": 1040,
+      "market": 3185
+    },
+    {
+      "i": 828847,
+      "wallet_key": 10322552291863559166,
+      "timestamp": 1775060413,
+      "dollars": 377.811605,
+      "entry_price": 0.83,
+      "event": 1040,
+      "market": 3182
+    },
+    {
+      "i": 829148,
+      "wallet_key": 6677231088452205538,
+      "timestamp": 1775102105,
+      "dollars": 269.1,
+      "entry_price": 0.69,
+      "event": 1040,
+      "market": 3180
+    },
+    {
+      "i": 829795,
+      "wallet_key": 11550930886173813761,
+      "timestamp": 1775298421,
+      "dollars": 1257.249,
+      "entry_price": 0.959,
+      "event": 1040,
+      "market": 3182
+    },
+    {
+      "i": 831137,
+      "wallet_key": 4493224541012306478,
+      "timestamp": 1775591615,
+      "dollars": 709.87819,
+      "entry_price": 0.931,
+      "event": 1040,
+      "market": 3185
+    },
+    {
+      "i": 834502,
+      "wallet_key": 11568820600478289793,
+      "timestamp": 1775728601,
+      "dollars": 128.436,
+      "entry_price": 0.556,
+      "event": 1040,
+      "market": 3185
+    },
+    {
+      "i": 842249,
+      "wallet_key": 5880182851527807807,
+      "timestamp": 1776597936,
+      "dollars": 471.582,
+      "entry_price": 0.9,
+      "event": 1040,
+      "market": 3183
+    },
+    {
+      "i": 844188,
+      "wallet_key": 11380478766901768703,
+      "timestamp": 1776715568,
+      "dollars": 911.0,
+      "entry_price": 0.911,
+      "event": 1040,
+      "market": 3185
+    },
+    {
+      "i": 845421,
+      "wallet_key": 6442871531300331132,
+      "timestamp": 1776781312,
+      "dollars": 1200.0,
+      "entry_price": 0.96,
+      "event": 1040,
+      "market": 3185
+    },
+    {
+      "i": 847067,
+      "wallet_key": 8064838422588960524,
+      "timestamp": 1776874508,
+      "dollars": 4995.0,
+      "entry_price": 0.999,
+      "event": 1040,
+      "market": 3183
+    },
+    {
+      "i": 849962,
+      "wallet_key": 6242051085633683202,
+      "timestamp": 1772813403,
+      "dollars": 1450.40259,
+      "entry_price": 0.996,
+      "event": 1041,
+      "market": 3192
+    },
+    {
+      "i": 851671,
+      "wallet_key": 3611999755897715908,
+      "timestamp": 1774769760,
+      "dollars": 825.796,
+      "entry_price": 0.958,
+      "event": 1041,
+      "market": 3215
+    },
+    {
+      "i": 854612,
+      "wallet_key": 7758407778215184750,
+      "timestamp": 1772537349,
+      "dollars": 202.8628,
+      "entry_price": 0.827876,
+      "event": 1043,
+      "market": 3233
+    },
+    {
+      "i": 854618,
+      "wallet_key": 16461446550740747891,
+      "timestamp": 1772537813,
+      "dollars": 324.39,
+      "entry_price": 0.983,
+      "event": 1043,
+      "market": 3232
+    },
+    {
+      "i": 855267,
+      "wallet_key": 6233634621091084141,
+      "timestamp": 1772627431,
+      "dollars": 176.729998,
+      "entry_price": 0.912979,
+      "event": 1043,
+      "market": 3257
+    },
+    {
+      "i": 858045,
+      "wallet_key": 16728785183752450015,
+      "timestamp": 1772886493,
+      "dollars": 103.782608,
+      "entry_price": 0.77,
+      "event": 1043,
+      "market": 3241
+    },
+    {
+      "i": 859006,
+      "wallet_key": 9451854440533277220,
+      "timestamp": 1772954607,
+      "dollars": 178.0,
+      "entry_price": 0.89,
+      "event": 1043,
+      "market": 3241
+    },
+    {
+      "i": 859815,
+      "wallet_key": 5839203655975132250,
+      "timestamp": 1772996515,
+      "dollars": 1887.5,
+      "entry_price": 0.755,
+      "event": 1043,
+      "market": 3249
+    },
+    {
+      "i": 863991,
+      "wallet_key": 11811155191428703581,
+      "timestamp": 1773107079,
+      "dollars": 271.98624,
+      "entry_price": 0.898,
+      "event": 1043,
+      "market": 3249
+    },
+    {
+      "i": 871285,
+      "wallet_key": 7505495392923817945,
+      "timestamp": 1773515531,
+      "dollars": 478.36064,
+      "entry_price": 0.904,
+      "event": 1043,
+      "market": 3241
+    },
+    {
+      "i": 871700,
+      "wallet_key": 15267513645640877180,
+      "timestamp": 1773554545,
+      "dollars": 507.416,
+      "entry_price": 0.952,
+      "event": 1043,
+      "market": 3258
+    },
+    {
+      "i": 873765,
+      "wallet_key": 14098224811939210012,
+      "timestamp": 1773688107,
+      "dollars": 213.999999,
+      "entry_price": 0.247134,
+      "event": 1043,
+      "market": 3241
+    },
+    {
+      "i": 874579,
+      "wallet_key": 6926981001563988815,
+      "timestamp": 1773750243,
+      "dollars": 199.999998,
+      "entry_price": 0.995196,
+      "event": 1043,
+      "market": 3242
+    },
+    {
+      "i": 875130,
+      "wallet_key": 4631700653655754580,
+      "timestamp": 1773804819,
+      "dollars": 129.6,
+      "entry_price": 0.498462,
+      "event": 1043,
+      "market": 3247
+    },
+    {
+      "i": 879028,
+      "wallet_key": 6917969919871785765,
+      "timestamp": 1774045093,
+      "dollars": 139.026,
+      "entry_price": 0.986,
+      "event": 1043,
+      "market": 3253
+    },
+    {
+      "i": 880045,
+      "wallet_key": 11394987382568566245,
+      "timestamp": 1774137683,
+      "dollars": 119.9968,
+      "entry_price": 0.974,
+      "event": 1043,
+      "market": 3249
+    },
+    {
+      "i": 880752,
+      "wallet_key": 7798973782700060542,
+      "timestamp": 1774194403,
+      "dollars": 399.999999,
+      "entry_price": 0.452006,
+      "event": 1043,
+      "market": 3247
+    },
+    {
+      "i": 886929,
+      "wallet_key": 16278079783611293541,
+      "timestamp": 1774454461,
+      "dollars": 111.18029,
+      "entry_price": 0.991,
+      "event": 1043,
+      "market": 3249
+    },
+    {
+      "i": 890012,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1774633021,
+      "dollars": 145.5,
+      "entry_price": 0.97,
+      "event": 1043,
+      "market": 3256
+    },
+    {
+      "i": 890976,
+      "wallet_key": 7909657529215988366,
+      "timestamp": 1774687197,
+      "dollars": 243.936,
+      "entry_price": 0.968,
+      "event": 1043,
+      "market": 3246
+    },
+    {
+      "i": 894544,
+      "wallet_key": 1777725425890177569,
+      "timestamp": 1774890653,
+      "dollars": 498.0,
+      "entry_price": 0.996,
+      "event": 1043,
+      "market": 3244
+    },
+    {
+      "i": 895096,
+      "wallet_key": 3653690711729332333,
+      "timestamp": 1774906057,
+      "dollars": 136.06494,
+      "entry_price": 0.429444,
+      "event": 1043,
+      "market": 3247
+    },
+    {
+      "i": 896982,
+      "wallet_key": 17201714876886648258,
+      "timestamp": 1774977669,
+      "dollars": 17843.71848,
+      "entry_price": 0.996,
+      "event": 1043,
+      "market": 3243
+    },
+    {
+      "i": 897516,
+      "wallet_key": 5556845515793590466,
+      "timestamp": 1772563487,
+      "dollars": 265.0,
+      "entry_price": 0.53,
+      "event": 1044,
+      "market": 3261
+    },
+    {
+      "i": 897631,
+      "wallet_key": 3833999112537352534,
+      "timestamp": 1772937823,
+      "dollars": 382.5,
+      "entry_price": 0.51,
+      "event": 1044,
+      "market": 3261
+    },
+    {
+      "i": 907913,
+      "wallet_key": 5842949133614135877,
+      "timestamp": 1776453080,
+      "dollars": 3996.0,
+      "entry_price": 0.999,
+      "event": 1048,
+      "market": 3273
+    },
+    {
+      "i": 907927,
+      "wallet_key": 5842949133614135877,
+      "timestamp": 1776454104,
+      "dollars": 29970.0,
+      "entry_price": 0.999,
+      "event": 1048,
+      "market": 3273
+    },
+    {
+      "i": 908527,
+      "wallet_key": 209402673456294549,
+      "timestamp": 1776562626,
+      "dollars": 999.0,
+      "entry_price": 0.999,
+      "event": 1048,
+      "market": 3273
+    },
+    {
+      "i": 909374,
+      "wallet_key": 17205174301815051806,
+      "timestamp": 1772738801,
+      "dollars": 270.0,
+      "entry_price": 0.9,
+      "event": 1049,
+      "market": 3274
+    },
+    {
+      "i": 910122,
+      "wallet_key": 13960612432184908706,
+      "timestamp": 1773670107,
+      "dollars": 153.4548,
+      "entry_price": 0.82,
+      "event": 1049,
+      "market": 3276
+    },
+    {
+      "i": 910725,
+      "wallet_key": 13784709371340150530,
+      "timestamp": 1775008849,
+      "dollars": 120.7,
+      "entry_price": 0.71,
+      "event": 1049,
+      "market": 3277
+    },
+    {
+      "i": 911225,
+      "wallet_key": 6100002053606889249,
+      "timestamp": 1773276477,
+      "dollars": 135.663428,
+      "entry_price": 0.972,
+      "event": 1051,
+      "market": 3280
+    },
+    {
+      "i": 911363,
+      "wallet_key": 15612570042637321143,
+      "timestamp": 1773109119,
+      "dollars": 3221.4516,
+      "entry_price": 0.785,
+      "event": 1052,
+      "market": 3284
+    },
+    {
+      "i": 911909,
+      "wallet_key": 11345527476270274414,
+      "timestamp": 1773230313,
+      "dollars": 256.926009,
+      "entry_price": 0.89,
+      "event": 1053,
+      "market": 3293
+    },
+    {
+      "i": 914207,
+      "wallet_key": 17035233538702971459,
+      "timestamp": 1773697429,
+      "dollars": 249.75,
+      "entry_price": 0.999,
+      "event": 1059,
+      "market": 3313
+    },
+    {
+      "i": 917763,
+      "wallet_key": 863424533463058113,
+      "timestamp": 1773927047,
+      "dollars": 158.1071,
+      "entry_price": 0.830525,
+      "event": 1067,
+      "market": 3386
+    },
+    {
+      "i": 926417,
+      "wallet_key": 10841933061422674146,
+      "timestamp": 1775243263,
+      "dollars": 182.0,
+      "entry_price": 0.91,
+      "event": 1083,
+      "market": 3512
+    },
+    {
+      "i": 927511,
+      "wallet_key": 11394987382568566245,
+      "timestamp": 1775943611,
+      "dollars": 120.00224,
+      "entry_price": 0.992,
+      "event": 1085,
+      "market": 3532
+    },
+    {
+      "i": 927652,
+      "wallet_key": 1697172306742141550,
+      "timestamp": 1775954987,
+      "dollars": 1334.611,
+      "entry_price": 0.978454,
+      "event": 1085,
+      "market": 3546
+    },
+    {
+      "i": 927880,
+      "wallet_key": 15546142074800162811,
+      "timestamp": 1775982407,
+      "dollars": 166.2012,
+      "entry_price": 0.99,
+      "event": 1085,
+      "market": 3535
+    },
+    {
+      "i": 931186,
+      "wallet_key": 11041708242323398679,
+      "timestamp": 1775726857,
+      "dollars": 940.0,
+      "entry_price": 0.94,
+      "event": 1086,
+      "market": 3576
+    },
+    {
+      "i": 933398,
+      "wallet_key": 16779698911143076688,
+      "timestamp": 1775787397,
+      "dollars": 291.469239,
+      "entry_price": 0.999,
+      "event": 1086,
+      "market": 3585
+    },
+    {
+      "i": 937745,
+      "wallet_key": 15106825927163828324,
+      "timestamp": 1775928837,
+      "dollars": 126.64323,
+      "entry_price": 0.999,
+      "event": 1086,
+      "market": 3582
+    },
+    {
+      "i": 938397,
+      "wallet_key": 17600216527675610816,
+      "timestamp": 1775945397,
+      "dollars": 110.32,
+      "entry_price": 0.985,
+      "event": 1086,
+      "market": 3563
+    },
+    {
+      "i": 939791,
+      "wallet_key": 16779698911143076688,
+      "timestamp": 1776007185,
+      "dollars": 299.7,
+      "entry_price": 0.999,
+      "event": 1086,
+      "market": 3574
+    },
+    {
+      "i": 943020,
+      "wallet_key": 1904186406959026974,
+      "timestamp": 1775783751,
+      "dollars": 1337.51,
+      "entry_price": 0.772548,
+      "event": 1088,
+      "market": 3595
+    },
+    {
+      "i": 947874,
+      "wallet_key": 5457818191004659185,
+      "timestamp": 1767447767,
+      "dollars": 122.857142,
+      "entry_price": 0.86,
+      "event": 1096,
+      "market": 3622
+    },
+    {
+      "i": 950657,
+      "wallet_key": 6160496743162300786,
+      "timestamp": 1772125070,
+      "dollars": 1557.25092,
+      "entry_price": 0.972,
+      "event": 1096,
+      "market": 3622
+    },
+    {
+      "i": 951109,
+      "wallet_key": 7973308484694055993,
+      "timestamp": 1772443347,
+      "dollars": 216.8544,
+      "entry_price": 0.96,
+      "event": 1096,
+      "market": 3622
+    },
+    {
+      "i": 953497,
+      "wallet_key": 2433872062139946553,
+      "timestamp": 1774593157,
+      "dollars": 114.419708,
+      "entry_price": 0.997,
+      "event": 1096,
+      "market": 3622
+    },
+    {
+      "i": 953702,
+      "wallet_key": 18007655919027411585,
+      "timestamp": 1774765722,
+      "dollars": 1146.55,
+      "entry_price": 0.997,
+      "event": 1096,
+      "market": 3622
+    },
+    {
+      "i": 953884,
+      "wallet_key": 3577509715310021801,
+      "timestamp": 1775229387,
+      "dollars": 119.6362,
+      "entry_price": 0.96793,
+      "event": 1097,
+      "market": 3629
+    },
+    {
+      "i": 958671,
+      "wallet_key": 16354850419676865564,
+      "timestamp": 1776093065,
+      "dollars": 276.9936,
+      "entry_price": 0.92,
+      "event": 1109,
+      "market": 3664
+    },
+    {
+      "i": 964502,
+      "wallet_key": 13050090247165300192,
+      "timestamp": 1767439287,
+      "dollars": 499.999996,
+      "entry_price": 0.856,
+      "event": 1124,
+      "market": 3708
+    },
+    {
+      "i": 968751,
+      "wallet_key": 16298891026986168309,
+      "timestamp": 1774697821,
+      "dollars": 140.27112,
+      "entry_price": 0.995,
+      "event": 1131,
+      "market": 3722
+    },
+    {
+      "i": 969876,
+      "wallet_key": 2545300866470919399,
+      "timestamp": 1770219651,
+      "dollars": 109.319998,
+      "entry_price": 0.987,
+      "event": 1133,
+      "market": 3724
+    },
+    {
+      "i": 970415,
+      "wallet_key": 7483467575319612439,
+      "timestamp": 1771089715,
+      "dollars": 140.629998,
+      "entry_price": 0.986,
+      "event": 1133,
+      "market": 3724
+    },
+    {
+      "i": 974664,
+      "wallet_key": 11399207686982045413,
+      "timestamp": 1774784756,
+      "dollars": 987.012,
+      "entry_price": 0.999,
+      "event": 1133,
+      "market": 3724
+    },
+    {
+      "i": 975798,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1771821400,
+      "dollars": 130.0,
+      "entry_price": 0.65,
+      "event": 1140,
+      "market": 3736
+    },
+    {
+      "i": 978408,
+      "wallet_key": 100419897937919410,
+      "timestamp": 1771409440,
+      "dollars": 5460.0,
+      "entry_price": 0.78,
+      "event": 1142,
+      "market": 3741
+    },
+    {
+      "i": 979867,
+      "wallet_key": 18295542603575250813,
+      "timestamp": 1778263705,
+      "dollars": 1980.0,
+      "entry_price": 0.66,
+      "event": 1142,
+      "market": 3741
+    },
+    {
+      "i": 980828,
+      "wallet_key": 2847936335925348183,
+      "timestamp": 1778353870,
+      "dollars": 10989.0,
+      "entry_price": 0.999,
+      "event": 1142,
+      "market": 3741
+    },
+    {
+      "i": 982577,
+      "wallet_key": 15157857512123774538,
+      "timestamp": 1772348879,
+      "dollars": 292.87508,
+      "entry_price": 0.998347,
+      "event": 1145,
+      "market": 3749
+    },
+    {
+      "i": 983846,
+      "wallet_key": 16461446550740747891,
+      "timestamp": 1774377985,
+      "dollars": 4750.0,
+      "entry_price": 0.95,
+      "event": 1149,
+      "market": 3757
+    },
+    {
+      "i": 984388,
+      "wallet_key": 14248809150915845658,
+      "timestamp": 1775761757,
+      "dollars": 2102.2012,
+      "entry_price": 0.946,
+      "event": 1149,
+      "market": 3757
+    },
+    {
+      "i": 989364,
+      "wallet_key": 10219992145123582676,
+      "timestamp": 1774463857,
+      "dollars": 977.079999,
+      "entry_price": 0.734167,
+      "event": 1150,
+      "market": 3763
+    },
+    {
+      "i": 990020,
+      "wallet_key": 5507249815170387398,
+      "timestamp": 1774866644,
+      "dollars": 121.379998,
+      "entry_price": 0.63,
+      "event": 1150,
+      "market": 3767
+    },
+    {
+      "i": 991856,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1775380621,
+      "dollars": 104.2548,
+      "entry_price": 0.984,
+      "event": 1150,
+      "market": 3763
+    },
+    {
+      "i": 994792,
+      "wallet_key": 7005846398420588814,
+      "timestamp": 1776135449,
+      "dollars": 255.4035,
+      "entry_price": 0.33,
+      "event": 1150,
+      "market": 3768
+    },
+    {
+      "i": 996549,
+      "wallet_key": 13448518923991291996,
+      "timestamp": 1776446448,
+      "dollars": 696.1578,
+      "entry_price": 0.424207,
+      "event": 1150,
+      "market": 3765
+    },
+    {
+      "i": 1005220,
+      "wallet_key": 17143618296236644764,
+      "timestamp": 1774186235,
+      "dollars": 1780.0,
+      "entry_price": 0.89,
+      "event": 1156,
+      "market": 3780
+    },
+    {
+      "i": 1005893,
+      "wallet_key": 9888572038891903977,
+      "timestamp": 1774899519,
+      "dollars": 129.7722,
+      "entry_price": 0.93,
+      "event": 1156,
+      "market": 3780
+    },
+    {
+      "i": 1008632,
+      "wallet_key": 3694452754111162888,
+      "timestamp": 1775669755,
+      "dollars": 974.0,
+      "entry_price": 0.974,
+      "event": 1156,
+      "market": 3780
+    },
+    {
+      "i": 1008849,
+      "wallet_key": 15873788562013224465,
+      "timestamp": 1775730881,
+      "dollars": 122.0,
+      "entry_price": 0.976,
+      "event": 1156,
+      "market": 3780
+    },
+    {
+      "i": 1011582,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1776807914,
+      "dollars": 1099.89,
+      "entry_price": 0.99,
+      "event": 1156,
+      "market": 3780
+    },
+    {
+      "i": 1011714,
+      "wallet_key": 15681318314708437722,
+      "timestamp": 1776871238,
+      "dollars": 141.857142,
+      "entry_price": 0.993,
+      "event": 1156,
+      "market": 3780
+    },
+    {
+      "i": 1020707,
+      "wallet_key": 11732328542480558627,
+      "timestamp": 1776818400,
+      "dollars": 132.0,
+      "entry_price": 0.88,
+      "event": 1159,
+      "market": 3783
+    },
+    {
+      "i": 1020933,
+      "wallet_key": 1892667668312261355,
+      "timestamp": 1776867714,
+      "dollars": 740.299998,
+      "entry_price": 0.91,
+      "event": 1159,
+      "market": 3783
+    },
+    {
+      "i": 1029585,
+      "wallet_key": 6761248246648844879,
+      "timestamp": 1775072915,
+      "dollars": 329.999994,
+      "entry_price": 0.931003,
+      "event": 1173,
+      "market": 3814
+    },
+    {
+      "i": 1030649,
+      "wallet_key": 16461446550740747891,
+      "timestamp": 1775245993,
+      "dollars": 400.0,
+      "entry_price": 0.8,
+      "event": 1175,
+      "market": 3829
+    },
+    {
+      "i": 1031946,
+      "wallet_key": 15026779983426022070,
+      "timestamp": 1777074062,
+      "dollars": 130.548,
+      "entry_price": 0.989,
+      "event": 1175,
+      "market": 3831
+    },
+    {
+      "i": 1033517,
+      "wallet_key": 16263450253916780473,
+      "timestamp": 1778014150,
+      "dollars": 199.95,
+      "entry_price": 0.93,
+      "event": 1178,
+      "market": 3877
+    },
+    {
+      "i": 1034435,
+      "wallet_key": 4859268126590173585,
+      "timestamp": 1776806888,
+      "dollars": 113.675384,
+      "entry_price": 0.74,
+      "event": 1179,
+      "market": 3886
+    },
+    {
+      "i": 1036607,
+      "wallet_key": 1522696593441300331,
+      "timestamp": 1776097087,
+      "dollars": 651.373333,
+      "entry_price": 0.997,
+      "event": 1182,
+      "market": 3905
+    },
+    {
+      "i": 1039054,
+      "wallet_key": 14900980556436975560,
+      "timestamp": 1776256516,
+      "dollars": 299.999998,
+      "entry_price": 0.99,
+      "event": 1188,
+      "market": 3937
+    },
+    {
+      "i": 1040663,
+      "wallet_key": 16559201904237797517,
+      "timestamp": 1775999827,
+      "dollars": 160.82,
+      "entry_price": 0.86,
+      "event": 1189,
+      "market": 3947
+    },
+    {
+      "i": 1041209,
+      "wallet_key": 14122626015994802013,
+      "timestamp": 1776819140,
+      "dollars": 123.158,
+      "entry_price": 0.926,
+      "event": 1189,
+      "market": 3944
+    },
+    {
+      "i": 1041675,
+      "wallet_key": 14931609465993591664,
+      "timestamp": 1775219735,
+      "dollars": 127.44,
+      "entry_price": 0.72,
+      "event": 1190,
+      "market": 3960
+    },
+    {
+      "i": 1041702,
+      "wallet_key": 7548679439600405881,
+      "timestamp": 1775633375,
+      "dollars": 19628.481503,
+      "entry_price": 0.949963,
+      "event": 1190,
+      "market": 3951
+    },
+    {
+      "i": 1041994,
+      "wallet_key": 11345527476270274414,
+      "timestamp": 1776309274,
+      "dollars": 935.0,
+      "entry_price": 0.935,
+      "event": 1191,
+      "market": 3962
+    },
+    {
+      "i": 1044483,
+      "wallet_key": 209402673456294549,
+      "timestamp": 1778325632,
+      "dollars": 4865.13,
+      "entry_price": 0.999,
+      "event": 1191,
+      "market": 3962
+    },
+    {
+      "i": 1045009,
+      "wallet_key": 2847936335925348183,
+      "timestamp": 1778351819,
+      "dollars": 10860.129,
+      "entry_price": 0.999,
+      "event": 1191,
+      "market": 3962
+    },
+    {
+      "i": 1049936,
+      "wallet_key": 2171873010312289849,
+      "timestamp": 1776769628,
+      "dollars": 119.899999,
+      "entry_price": 0.82,
+      "event": 1202,
+      "market": 3978
+    },
+    {
+      "i": 1054724,
+      "wallet_key": 3081646954928317321,
+      "timestamp": 1777027608,
+      "dollars": 110.71917,
+      "entry_price": 0.999,
+      "event": 1202,
+      "market": 3979
+    },
+    {
+      "i": 1054841,
+      "wallet_key": 2847936335925348183,
+      "timestamp": 1777041412,
+      "dollars": 7485.0,
+      "entry_price": 0.998,
+      "event": 1202,
+      "market": 3979
+    },
+    {
+      "i": 1056624,
+      "wallet_key": 17082288101022784056,
+      "timestamp": 1777413652,
+      "dollars": 33233.333332,
+      "entry_price": 0.997,
+      "event": 1202,
+      "market": 3979
+    },
+    {
+      "i": 1066584,
+      "wallet_key": 13519562287901858997,
+      "timestamp": 1778023146,
+      "dollars": 198.288,
+      "entry_price": 0.972,
+      "event": 1215,
+      "market": 4021
+    },
+    {
+      "i": 1070173,
+      "wallet_key": 1582977595446528114,
+      "timestamp": 1778145432,
+      "dollars": 495.0,
+      "entry_price": 0.99,
+      "event": 1218,
+      "market": 4059
+    },
+    {
+      "i": 1070328,
+      "wallet_key": 2449908408452818674,
+      "timestamp": 1778249270,
+      "dollars": 190.8,
+      "entry_price": 0.954,
+      "event": 1218,
+      "market": 4043
+    },
+    {
+      "i": 1071349,
+      "wallet_key": 15319911936543035578,
+      "timestamp": 1778479820,
+      "dollars": 128.229976,
+      "entry_price": 0.994,
+      "event": 1218,
+      "market": 4043
+    },
+    {
+      "i": 1074025,
+      "wallet_key": 4668471445720050752,
+      "timestamp": 1778941816,
+      "dollars": 633.236727,
+      "entry_price": 0.802507,
+      "event": 1227,
+      "market": 4077
+    },
+    {
+      "i": 1074181,
+      "wallet_key": 14803891984955608893,
+      "timestamp": 1779199717,
+      "dollars": 845.55493,
+      "entry_price": 0.229805,
+      "event": 1227,
+      "market": 4079
+    },
+    {
+      "i": 1080063,
+      "wallet_key": 9672738662018376465,
+      "timestamp": 1779390065,
+      "dollars": 107.21,
+      "entry_price": 0.71,
+      "event": 1238,
+      "market": 4113
+    },
+    {
+      "i": 1082350,
+      "wallet_key": 8698494840046181133,
+      "timestamp": 1781281392,
+      "dollars": 250.0,
+      "entry_price": 0.5,
+      "event": 1238,
+      "market": 4113
+    },
+    {
+      "i": 1084241,
+      "wallet_key": 356825504283628482,
+      "timestamp": 1769337082,
+      "dollars": 194.045,
+      "entry_price": 0.985,
+      "event": 1239,
+      "market": 4116
+    },
+    {
+      "i": 1086061,
+      "wallet_key": 674923878889602051,
+      "timestamp": 1775563715,
+      "dollars": 1800.2692,
+      "entry_price": 0.94,
+      "event": 1246,
+      "market": 4143
+    },
+    {
+      "i": 1086337,
+      "wallet_key": 12240038794225697870,
+      "timestamp": 1776414004,
+      "dollars": 439.545454,
+      "entry_price": 0.967,
+      "event": 1246,
+      "market": 4143
+    },
+    {
+      "i": 1088085,
+      "wallet_key": 6104264353941184587,
+      "timestamp": 1776791488,
+      "dollars": 182.21,
+      "entry_price": 0.959,
+      "event": 1246,
+      "market": 4143
+    },
+    {
+      "i": 1088658,
+      "wallet_key": 17614276266694214478,
+      "timestamp": 1776891502,
+      "dollars": 108.932,
+      "entry_price": 0.964,
+      "event": 1246,
+      "market": 4143
+    },
+    {
+      "i": 1089251,
+      "wallet_key": 6762457856868299579,
+      "timestamp": 1776987362,
+      "dollars": 244.035,
+      "entry_price": 0.957,
+      "event": 1246,
+      "market": 4143
+    },
+    {
+      "i": 1090275,
+      "wallet_key": 10811901730126589524,
+      "timestamp": 1777155990,
+      "dollars": 103.896,
+      "entry_price": 0.962,
+      "event": 1246,
+      "market": 4143
+    },
+    {
+      "i": 1091120,
+      "wallet_key": 7499734873676049076,
+      "timestamp": 1777549588,
+      "dollars": 146.515151,
+      "entry_price": 0.967,
+      "event": 1246,
+      "market": 4143
+    },
+    {
+      "i": 1093123,
+      "wallet_key": 8141811313876543099,
+      "timestamp": 1778948928,
+      "dollars": 1255.999998,
+      "entry_price": 0.991,
+      "event": 1246,
+      "market": 4143
+    },
+    {
+      "i": 1096959,
+      "wallet_key": 15561846406609908092,
+      "timestamp": 1779889381,
+      "dollars": 759.839775,
+      "entry_price": 0.998,
+      "event": 1246,
+      "market": 4143
+    },
+    {
+      "i": 1099246,
+      "wallet_key": 3062833820064959155,
+      "timestamp": 1776084103,
+      "dollars": 359.999999,
+      "entry_price": 0.385628,
+      "event": 1247,
+      "market": 4144
+    },
+    {
+      "i": 1101311,
+      "wallet_key": 17996693119509744587,
+      "timestamp": 1778033510,
+      "dollars": 829.9917,
+      "entry_price": 0.83,
+      "event": 1247,
+      "market": 4144
+    },
+    {
+      "i": 1101532,
+      "wallet_key": 2676680151539624253,
+      "timestamp": 1778088900,
+      "dollars": 142.0,
+      "entry_price": 0.71,
+      "event": 1247,
+      "market": 4144
+    },
+    {
+      "i": 1102012,
+      "wallet_key": 7758407778215184750,
+      "timestamp": 1778325594,
+      "dollars": 2245.8,
+      "entry_price": 0.76,
+      "event": 1247,
+      "market": 4144
+    },
+    {
+      "i": 1103383,
+      "wallet_key": 10730686935312233905,
+      "timestamp": 1779195302,
+      "dollars": 2533.3915,
+      "entry_price": 0.955997,
+      "event": 1247,
+      "market": 4144
+    },
+    {
+      "i": 1112311,
+      "wallet_key": 9525768851153564418,
+      "timestamp": 1776547744,
+      "dollars": 118.219995,
+      "entry_price": 0.83,
+      "event": 1249,
+      "market": 4146
+    },
+    {
+      "i": 1112346,
+      "wallet_key": 12329010135733312897,
+      "timestamp": 1776556160,
+      "dollars": 400.0,
+      "entry_price": 0.8,
+      "event": 1249,
+      "market": 4146
+    },
+    {
+      "i": 1112525,
+      "wallet_key": 8700095177077761473,
+      "timestamp": 1776587028,
+      "dollars": 1892.0,
+      "entry_price": 0.86,
+      "event": 1249,
+      "market": 4146
+    },
+    {
+      "i": 1115202,
+      "wallet_key": 16661194861686760276,
+      "timestamp": 1776766320,
+      "dollars": 3100.0,
+      "entry_price": 0.62,
+      "event": 1249,
+      "market": 4155
+    },
+    {
+      "i": 1117453,
+      "wallet_key": 992381131875564820,
+      "timestamp": 1776897664,
+      "dollars": 299.999999,
+      "entry_price": 0.57,
+      "event": 1249,
+      "market": 4155
+    },
+    {
+      "i": 1120068,
+      "wallet_key": 12444813063250512807,
+      "timestamp": 1777195130,
+      "dollars": 828.0,
+      "entry_price": 0.69,
+      "event": 1249,
+      "market": 4155
+    },
+    {
+      "i": 1120950,
+      "wallet_key": 9032136655212101646,
+      "timestamp": 1777353744,
+      "dollars": 123.0,
+      "entry_price": 0.41,
+      "event": 1249,
+      "market": 4159
+    },
+    {
+      "i": 1122109,
+      "wallet_key": 941098686683814409,
+      "timestamp": 1777583518,
+      "dollars": 186.0,
+      "entry_price": 0.93,
+      "event": 1249,
+      "market": 4152
+    },
+    {
+      "i": 1125766,
+      "wallet_key": 6063031793773200155,
+      "timestamp": 1778172837,
+      "dollars": 170.0,
+      "entry_price": 0.85,
+      "event": 1249,
+      "market": 4150
+    },
+    {
+      "i": 1126445,
+      "wallet_key": 13309348821778601513,
+      "timestamp": 1778193008,
+      "dollars": 331.002,
+      "entry_price": 0.84,
+      "event": 1249,
+      "market": 4151
+    },
+    {
+      "i": 1126588,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1778206899,
+      "dollars": 396.0,
+      "entry_price": 0.66,
+      "event": 1249,
+      "market": 4155
+    },
+    {
+      "i": 1131708,
+      "wallet_key": 9908749184178481174,
+      "timestamp": 1778653992,
+      "dollars": 660.0,
+      "entry_price": 0.66,
+      "event": 1249,
+      "market": 4159
+    },
+    {
+      "i": 1139602,
+      "wallet_key": 324845420582598604,
+      "timestamp": 1779538659,
+      "dollars": 207.52,
+      "entry_price": 0.08,
+      "event": 1249,
+      "market": 4154
+    },
+    {
+      "i": 1140651,
+      "wallet_key": 6270772723091080538,
+      "timestamp": 1779560585,
+      "dollars": 226.999998,
+      "entry_price": 0.66,
+      "event": 1249,
+      "market": 4154
+    },
+    {
+      "i": 1142814,
+      "wallet_key": 6687672464712262811,
+      "timestamp": 1779591684,
+      "dollars": 2277.3772,
+      "entry_price": 0.46,
+      "event": 1249,
+      "market": 4154
+    },
+    {
+      "i": 1143547,
+      "wallet_key": 1357497530472401471,
+      "timestamp": 1779612889,
+      "dollars": 1280.0,
+      "entry_price": 0.64,
+      "event": 1249,
+      "market": 4158
+    },
+    {
+      "i": 1144410,
+      "wallet_key": 16661194861686760276,
+      "timestamp": 1779632422,
+      "dollars": 157.288333,
+      "entry_price": 0.76,
+      "event": 1249,
+      "market": 4154
+    },
+    {
+      "i": 1148385,
+      "wallet_key": 1342670885134676560,
+      "timestamp": 1779792218,
+      "dollars": 999.999998,
+      "entry_price": 0.7,
+      "event": 1249,
+      "market": 4155
+    },
+    {
+      "i": 1149219,
+      "wallet_key": 2650596433285128574,
+      "timestamp": 1779821737,
+      "dollars": 615.0276,
+      "entry_price": 0.44,
+      "event": 1249,
+      "market": 4157
+    },
+    {
+      "i": 1149612,
+      "wallet_key": 4598485511774981735,
+      "timestamp": 1779837952,
+      "dollars": 1929.999998,
+      "entry_price": 0.992,
+      "event": 1249,
+      "market": 4154
+    },
+    {
+      "i": 1155496,
+      "wallet_key": 5029527201256058505,
+      "timestamp": 1780170634,
+      "dollars": 359.9883,
+      "entry_price": 0.81,
+      "event": 1249,
+      "market": 4157
+    },
+    {
+      "i": 1157277,
+      "wallet_key": 18123507594732195527,
+      "timestamp": 1780335533,
+      "dollars": 198.4527,
+      "entry_price": 0.93,
+      "event": 1249,
+      "market": 4156
+    },
+    {
+      "i": 1163934,
+      "wallet_key": 15471824677931954182,
+      "timestamp": 1781202477,
+      "dollars": 1064.4,
+      "entry_price": 0.887,
+      "event": 1249,
+      "market": 4157
+    },
+    {
+      "i": 1174312,
+      "wallet_key": 3871893716857775587,
+      "timestamp": 1781514351,
+      "dollars": 1764.0054,
+      "entry_price": 0.93,
+      "event": 1249,
+      "market": 4159
+    },
+    {
+      "i": 1176590,
+      "wallet_key": 11155576574547270614,
+      "timestamp": 1781588301,
+      "dollars": 484.803,
+      "entry_price": 0.99,
+      "event": 1249,
+      "market": 4160
+    },
+    {
+      "i": 1176841,
+      "wallet_key": 8648189614638601845,
+      "timestamp": 1781596726,
+      "dollars": 46338.663778,
+      "entry_price": 0.974246,
+      "event": 1249,
+      "market": 4157
+    },
+    {
+      "i": 1177412,
+      "wallet_key": 11653769339660769649,
+      "timestamp": 1781614525,
+      "dollars": 834.40218,
+      "entry_price": 0.991,
+      "event": 1249,
+      "market": 4157
+    },
+    {
+      "i": 1178421,
+      "wallet_key": 9536124940990438513,
+      "timestamp": 1781654062,
+      "dollars": 2837.142857,
+      "entry_price": 0.993,
+      "event": 1249,
+      "market": 4157
+    },
+    {
+      "i": 1180829,
+      "wallet_key": 9866771687739577697,
+      "timestamp": 1781739160,
+      "dollars": 7992.0,
+      "entry_price": 0.999,
+      "event": 1249,
+      "market": 4157
+    },
+    {
+      "i": 1181705,
+      "wallet_key": 6100002053606889249,
+      "timestamp": 1776332262,
+      "dollars": 819.0,
+      "entry_price": 0.91,
+      "event": 1251,
+      "market": 4170
+    },
+    {
+      "i": 1184075,
+      "wallet_key": 18171830229938430021,
+      "timestamp": 1776693812,
+      "dollars": 534.1468,
+      "entry_price": 0.534147,
+      "event": 1251,
+      "market": 4173
+    },
+    {
+      "i": 1184355,
+      "wallet_key": 8378694221160039560,
+      "timestamp": 1776703860,
+      "dollars": 915.6142,
+      "entry_price": 0.509972,
+      "event": 1251,
+      "market": 4173
+    },
+    {
+      "i": 1185090,
+      "wallet_key": 3253106429271842415,
+      "timestamp": 1776756128,
+      "dollars": 399.999998,
+      "entry_price": 0.77,
+      "event": 1251,
+      "market": 4173
+    },
+    {
+      "i": 1185537,
+      "wallet_key": 5217184028141851080,
+      "timestamp": 1776778340,
+      "dollars": 609.136,
+      "entry_price": 0.8,
+      "event": 1251,
+      "market": 4175
+    },
+    {
+      "i": 1187326,
+      "wallet_key": 5022531867340210132,
+      "timestamp": 1776876192,
+      "dollars": 144.34032,
+      "entry_price": 0.996,
+      "event": 1251,
+      "market": 4174
+    },
+    {
+      "i": 1187639,
+      "wallet_key": 5022531867340210132,
+      "timestamp": 1776912864,
+      "dollars": 569.61981,
+      "entry_price": 0.999,
+      "event": 1251,
+      "market": 4174
+    },
+    {
+      "i": 1191410,
+      "wallet_key": 342029215194605781,
+      "timestamp": 1777109284,
+      "dollars": 263.52,
+      "entry_price": 0.72,
+      "event": 1251,
+      "market": 4182
+    },
+    {
+      "i": 1193251,
+      "wallet_key": 14518210099400915774,
+      "timestamp": 1777212572,
+      "dollars": 498.999829,
+      "entry_price": 0.997,
+      "event": 1251,
+      "market": 4178
+    },
+    {
+      "i": 1194776,
+      "wallet_key": 11486055458850265557,
+      "timestamp": 1777497134,
+      "dollars": 199.999996,
+      "entry_price": 0.92,
+      "event": 1251,
+      "market": 4183
+    },
+    {
+      "i": 1196532,
+      "wallet_key": 6965147253287972225,
+      "timestamp": 1778024468,
+      "dollars": 1599.999999,
+      "entry_price": 0.569911,
+      "event": 1251,
+      "market": 4187
+    },
+    {
+      "i": 1197990,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1778600827,
+      "dollars": 302.74725,
+      "entry_price": 0.975,
+      "event": 1251,
+      "market": 4184
+    },
+    {
+      "i": 1198667,
+      "wallet_key": 11930278150421145375,
+      "timestamp": 1779105271,
+      "dollars": 170.0,
+      "entry_price": 0.85,
+      "event": 1251,
+      "market": 4187
+    },
+    {
+      "i": 1199367,
+      "wallet_key": 7526130074338301052,
+      "timestamp": 1779472309,
+      "dollars": 179.308,
+      "entry_price": 0.4,
+      "event": 1251,
+      "market": 4196
+    },
+    {
+      "i": 1206466,
+      "wallet_key": 16719444942304296712,
+      "timestamp": 1781913245,
+      "dollars": 151.6,
+      "entry_price": 0.758,
+      "event": 1251,
+      "market": 4199
+    },
+    {
+      "i": 1207399,
+      "wallet_key": 13050090247165300192,
+      "timestamp": 1781978944,
+      "dollars": 199.999997,
+      "entry_price": 0.88024,
+      "event": 1251,
+      "market": 4198
+    },
+    {
+      "i": 1208228,
+      "wallet_key": 8278392610421952506,
+      "timestamp": 1776255352,
+      "dollars": 499.999996,
+      "entry_price": 0.893899,
+      "event": 1252,
+      "market": 4203
+    },
+    {
+      "i": 1209087,
+      "wallet_key": 12754273131885277931,
+      "timestamp": 1776439834,
+      "dollars": 447.82153,
+      "entry_price": 0.88894,
+      "event": 1252,
+      "market": 4204
+    },
+    {
+      "i": 1209463,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1776580434,
+      "dollars": 141.555555,
+      "entry_price": 0.91,
+      "event": 1252,
+      "market": 4206
+    },
+    {
+      "i": 1209811,
+      "wallet_key": 11112939908573598014,
+      "timestamp": 1776694316,
+      "dollars": 499.999999,
+      "entry_price": 0.383108,
+      "event": 1252,
+      "market": 4207
+    },
+    {
+      "i": 1210801,
+      "wallet_key": 2465259503572740397,
+      "timestamp": 1777009950,
+      "dollars": 318.999996,
+      "entry_price": 0.86,
+      "event": 1252,
+      "market": 4208
+    },
+    {
+      "i": 1211960,
+      "wallet_key": 1040317526071054071,
+      "timestamp": 1777503334,
+      "dollars": 3373.5659,
+      "entry_price": 0.985,
+      "event": 1252,
+      "market": 4208
+    },
+    {
+      "i": 1212003,
+      "wallet_key": 6887185199192559525,
+      "timestamp": 1777527280,
+      "dollars": 790.0,
+      "entry_price": 0.79,
+      "event": 1252,
+      "market": 4210
+    },
+    {
+      "i": 1213012,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1777912658,
+      "dollars": 102.917073,
+      "entry_price": 0.959,
+      "event": 1252,
+      "market": 4209
+    },
+    {
+      "i": 1213235,
+      "wallet_key": 5436988993880257408,
+      "timestamp": 1778021610,
+      "dollars": 669.6,
+      "entry_price": 0.93,
+      "event": 1252,
+      "market": 4210
+    },
+    {
+      "i": 1219943,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1780419638,
+      "dollars": 399.0,
+      "entry_price": 0.57,
+      "event": 1252,
+      "market": 4218
+    },
+    {
+      "i": 1222220,
+      "wallet_key": 18310772487312383106,
+      "timestamp": 1781438805,
+      "dollars": 4999.999999,
+      "entry_price": 0.491217,
+      "event": 1252,
+      "market": 4219
+    },
+    {
+      "i": 1224610,
+      "wallet_key": 16779698911143076688,
+      "timestamp": 1777093038,
+      "dollars": 100.899999,
+      "entry_price": 0.999,
+      "event": 1253,
+      "market": 4221
+    },
+    {
+      "i": 1225710,
+      "wallet_key": 11814527213031816423,
+      "timestamp": 1778483883,
+      "dollars": 225.999999,
+      "entry_price": 0.361348,
+      "event": 1253,
+      "market": 4223
+    },
+    {
+      "i": 1225783,
+      "wallet_key": 3931676220018989516,
+      "timestamp": 1778595619,
+      "dollars": 217.2646,
+      "entry_price": 0.998,
+      "event": 1253,
+      "market": 4228
+    },
+    {
+      "i": 1228753,
+      "wallet_key": 9065503433215619228,
+      "timestamp": 1781735116,
+      "dollars": 124.25,
+      "entry_price": 0.994,
+      "event": 1253,
+      "market": 4226
+    },
+    {
+      "i": 1229189,
+      "wallet_key": 2449908408452818674,
+      "timestamp": 1781872849,
+      "dollars": 198.2,
+      "entry_price": 0.991,
+      "event": 1253,
+      "market": 4225
+    },
+    {
+      "i": 1236642,
+      "wallet_key": 1704300365909545150,
+      "timestamp": 1779357240,
+      "dollars": 142.002,
+      "entry_price": 0.966,
+      "event": 1262,
+      "market": 4257
+    },
+    {
+      "i": 1243242,
+      "wallet_key": 6232508004036254934,
+      "timestamp": 1780218540,
+      "dollars": 283.39015,
+      "entry_price": 0.979775,
+      "event": 1268,
+      "market": 4294
+    },
+    {
+      "i": 1244071,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1779873498,
+      "dollars": 1659.2537,
+      "entry_price": 0.89,
+      "event": 1269,
+      "market": 4296
+    },
+    {
+      "i": 1244925,
+      "wallet_key": 4754690362736306175,
+      "timestamp": 1779488957,
+      "dollars": 179.4329,
+      "entry_price": 0.89,
+      "event": 1270,
+      "market": 4303
+    },
+    {
+      "i": 1247050,
+      "wallet_key": 12573091537369286551,
+      "timestamp": 1777923648,
+      "dollars": 869.1132,
+      "entry_price": 0.57,
+      "event": 1275,
+      "market": 4322
+    },
+    {
+      "i": 1249057,
+      "wallet_key": 12200533342749623448,
+      "timestamp": 1778186153,
+      "dollars": 229.386666,
+      "entry_price": 0.55,
+      "event": 1275,
+      "market": 4322
+    },
+    {
+      "i": 1251898,
+      "wallet_key": 18126337860532661912,
+      "timestamp": 1778970143,
+      "dollars": 120.523,
+      "entry_price": 0.949,
+      "event": 1275,
+      "market": 4318
+    },
+    {
+      "i": 1254163,
+      "wallet_key": 4719091022497145315,
+      "timestamp": 1779229187,
+      "dollars": 770.95,
+      "entry_price": 0.85,
+      "event": 1275,
+      "market": 4319
+    },
+    {
+      "i": 1254278,
+      "wallet_key": 2220672187678017033,
+      "timestamp": 1779247860,
+      "dollars": 2125.0,
+      "entry_price": 0.85,
+      "event": 1275,
+      "market": 4319
+    },
+    {
+      "i": 1255485,
+      "wallet_key": 12974458654078625373,
+      "timestamp": 1779387811,
+      "dollars": 117.0227,
+      "entry_price": 0.79,
+      "event": 1275,
+      "market": 4321
+    },
+    {
+      "i": 1256004,
+      "wallet_key": 14416018449938127464,
+      "timestamp": 1779475221,
+      "dollars": 120.561166,
+      "entry_price": 0.85,
+      "event": 1275,
+      "market": 4320
+    },
+    {
+      "i": 1257662,
+      "wallet_key": 1290231354139569724,
+      "timestamp": 1779527709,
+      "dollars": 413.96,
+      "entry_price": 0.479,
+      "event": 1275,
+      "market": 4322
+    },
+    {
+      "i": 1257998,
+      "wallet_key": 1307645958062118291,
+      "timestamp": 1779538087,
+      "dollars": 306.4,
+      "entry_price": 0.680889,
+      "event": 1275,
+      "market": 4320
+    },
+    {
+      "i": 1260124,
+      "wallet_key": 1349082906138758870,
+      "timestamp": 1779779417,
+      "dollars": 1046.03023,
+      "entry_price": 0.991,
+      "event": 1275,
+      "market": 4320
+    },
+    {
+      "i": 1261620,
+      "wallet_key": 3225557576839094785,
+      "timestamp": 1780134349,
+      "dollars": 142.142,
+      "entry_price": 0.781,
+      "event": 1275,
+      "market": 4326
+    },
+    {
+      "i": 1264570,
+      "wallet_key": 18171830229938430021,
+      "timestamp": 1780862637,
+      "dollars": 711.3256,
+      "entry_price": 0.67,
+      "event": 1275,
+      "market": 4327
+    },
+    {
+      "i": 1266278,
+      "wallet_key": 2650596433285128574,
+      "timestamp": 1780873318,
+      "dollars": 18387.72935,
+      "entry_price": 0.995,
+      "event": 1275,
+      "market": 4328
+    },
+    {
+      "i": 1267185,
+      "wallet_key": 8952512999291410635,
+      "timestamp": 1780985346,
+      "dollars": 1998.0,
+      "entry_price": 0.999,
+      "event": 1275,
+      "market": 4327
+    },
+    {
+      "i": 1270090,
+      "wallet_key": 8530152411671649015,
+      "timestamp": 1779901907,
+      "dollars": 244.785,
+      "entry_price": 0.48957,
+      "event": 1281,
+      "market": 4361
+    },
+    {
+      "i": 1271256,
+      "wallet_key": 15624439133602204499,
+      "timestamp": 1779693077,
+      "dollars": 649.2024,
+      "entry_price": 0.66,
+      "event": 1284,
+      "market": 4371
+    },
+    {
+      "i": 1276060,
+      "wallet_key": 13460415724703613662,
+      "timestamp": 1780168507,
+      "dollars": 916.9191,
+      "entry_price": 0.87,
+      "event": 1284,
+      "market": 4371
+    },
+    {
+      "i": 1277392,
+      "wallet_key": 160022306387575571,
+      "timestamp": 1780473308,
+      "dollars": 350.0,
+      "entry_price": 0.7,
+      "event": 1284,
+      "market": 4381
+    },
+    {
+      "i": 1278120,
+      "wallet_key": 6225944605232815859,
+      "timestamp": 1780740936,
+      "dollars": 191.5022,
+      "entry_price": 0.59,
+      "event": 1284,
+      "market": 4379
+    },
+    {
+      "i": 1278828,
+      "wallet_key": 12161477625668943462,
+      "timestamp": 1780928665,
+      "dollars": 285.583146,
+      "entry_price": 0.911,
+      "event": 1284,
+      "market": 4375
+    },
+    {
+      "i": 1279614,
+      "wallet_key": 14414679615997632014,
+      "timestamp": 1781067076,
+      "dollars": 138.18,
+      "entry_price": 0.42,
+      "event": 1284,
+      "market": 4379
+    },
+    {
+      "i": 1280687,
+      "wallet_key": 1598619536039684196,
+      "timestamp": 1781209720,
+      "dollars": 1906.799961,
+      "entry_price": 0.136277,
+      "event": 1284,
+      "market": 4384
+    },
+    {
+      "i": 1281098,
+      "wallet_key": 18171830229938430021,
+      "timestamp": 1781228970,
+      "dollars": 140.68668,
+      "entry_price": 0.236,
+      "event": 1284,
+      "market": 4384
+    },
+    {
+      "i": 1281289,
+      "wallet_key": 9986750451748558973,
+      "timestamp": 1781240767,
+      "dollars": 329.9934,
+      "entry_price": 0.66,
+      "event": 1284,
+      "market": 4380
+    },
+    {
+      "i": 1282597,
+      "wallet_key": 9986750451748558973,
+      "timestamp": 1781335770,
+      "dollars": 1918.3248,
+      "entry_price": 0.72,
+      "event": 1284,
+      "market": 4379
+    },
+    {
+      "i": 1284711,
+      "wallet_key": 17188583811583166998,
+      "timestamp": 1781437245,
+      "dollars": 199.999998,
+      "entry_price": 0.88,
+      "event": 1284,
+      "market": 4382
+    },
+    {
+      "i": 1284851,
+      "wallet_key": 9986750451748558973,
+      "timestamp": 1781445093,
+      "dollars": 293.26,
+      "entry_price": 0.946,
+      "event": 1284,
+      "market": 4385
+    },
+    {
+      "i": 1286527,
+      "wallet_key": 6607025082481607044,
+      "timestamp": 1781550685,
+      "dollars": 920.49832,
+      "entry_price": 0.98,
+      "event": 1284,
+      "market": 4385
+    },
+    {
+      "i": 1287276,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1779956369,
+      "dollars": 10054.6616,
+      "entry_price": 0.92,
+      "event": 1285,
+      "market": 4386
+    },
+    {
+      "i": 1288195,
+      "wallet_key": 15874916499310620612,
+      "timestamp": 1781206798,
+      "dollars": 1276.714285,
+      "entry_price": 0.993,
+      "event": 1285,
+      "market": 4386
+    },
+    {
+      "i": 1289969,
+      "wallet_key": 3920681165271828975,
+      "timestamp": 1780531162,
+      "dollars": 149.999999,
+      "entry_price": 0.45,
+      "event": 1287,
+      "market": 4390
+    },
+    {
+      "i": 1290348,
+      "wallet_key": 17082288101022784056,
+      "timestamp": 1780574262,
+      "dollars": 199.6,
+      "entry_price": 0.998,
+      "event": 1287,
+      "market": 4390
+    },
+    {
+      "i": 1291451,
+      "wallet_key": 14218116834243227574,
+      "timestamp": 1782243103,
+      "dollars": 114.012,
+      "entry_price": 0.780904,
+      "event": 1289,
+      "market": 4392
+    },
+    {
+      "i": 1291501,
+      "wallet_key": 11114782740957261551,
+      "timestamp": 1782254872,
+      "dollars": 574.17525,
+      "entry_price": 0.999,
+      "event": 1289,
+      "market": 4392
+    },
+    {
+      "i": 1294952,
+      "wallet_key": 8952512999291410635,
+      "timestamp": 1781710639,
+      "dollars": 28434.02798,
+      "entry_price": 0.998,
+      "event": 1298,
+      "market": 4425
+    },
+    {
+      "i": 1301208,
+      "wallet_key": 16189969534640277005,
+      "timestamp": 1781080017,
+      "dollars": 210.999859,
+      "entry_price": 0.994,
+      "event": 1311,
+      "market": 4457
+    },
+    {
+      "i": 1301436,
+      "wallet_key": 17082288101022784056,
+      "timestamp": 1782578660,
+      "dollars": 128.4426,
+      "entry_price": 0.998,
+      "event": 1311,
+      "market": 4457
+    },
+    {
+      "i": 1302337,
+      "wallet_key": 16053782286953017219,
+      "timestamp": 1771156931,
+      "dollars": 125.06962,
+      "entry_price": 0.962,
+      "event": 1313,
+      "market": 4459
+    },
+    {
+      "i": 1304582,
+      "wallet_key": 1039329787697819740,
+      "timestamp": 1776010797,
+      "dollars": 161.489,
+      "entry_price": 0.967,
+      "event": 1313,
+      "market": 4459
+    },
+    {
+      "i": 1305357,
+      "wallet_key": 8809592900391040837,
+      "timestamp": 1776280584,
+      "dollars": 1104.83,
+      "entry_price": 0.97,
+      "event": 1313,
+      "market": 4459
+    },
+    {
+      "i": 1305577,
+      "wallet_key": 10717968986946928978,
+      "timestamp": 1776423126,
+      "dollars": 299.99045,
+      "entry_price": 0.971,
+      "event": 1313,
+      "market": 4459
+    },
+    {
+      "i": 1305791,
+      "wallet_key": 9558081249645544272,
+      "timestamp": 1776572638,
+      "dollars": 109.475,
+      "entry_price": 0.025,
+      "event": 1313,
+      "market": 4459
+    },
+    {
+      "i": 1307726,
+      "wallet_key": 16799271002841769436,
+      "timestamp": 1780292194,
+      "dollars": 146.279998,
+      "entry_price": 0.992,
+      "event": 1313,
+      "market": 4459
+    },
+    {
+      "i": 1307986,
+      "wallet_key": 16579973064875356705,
+      "timestamp": 1780368856,
+      "dollars": 109.12,
+      "entry_price": 0.992,
+      "event": 1313,
+      "market": 4459
+    },
+    {
+      "i": 1312156,
+      "wallet_key": 5791827145028536931,
+      "timestamp": 1769323864,
+      "dollars": 499.999998,
+      "entry_price": 0.737797,
+      "event": 1316,
+      "market": 4462
+    },
+    {
+      "i": 1314439,
+      "wallet_key": 7676603185785660100,
+      "timestamp": 1772727757,
+      "dollars": 402.0632,
+      "entry_price": 0.61,
+      "event": 1316,
+      "market": 4462
+    },
+    {
+      "i": 1314823,
+      "wallet_key": 15570124690321949544,
+      "timestamp": 1772879437,
+      "dollars": 432.474705,
+      "entry_price": 0.66,
+      "event": 1316,
+      "market": 4462
+    },
+    {
+      "i": 1316625,
+      "wallet_key": 3186622945729862709,
+      "timestamp": 1774245943,
+      "dollars": 284.615384,
+      "entry_price": 0.74,
+      "event": 1316,
+      "market": 4462
+    },
+    {
+      "i": 1318354,
+      "wallet_key": 3700394266419567,
+      "timestamp": 1775888699,
+      "dollars": 817.18,
+      "entry_price": 0.91,
+      "event": 1316,
+      "market": 4462
+    },
+    {
+      "i": 1319935,
+      "wallet_key": 14875880887107721387,
+      "timestamp": 1778621944,
+      "dollars": 245.1665,
+      "entry_price": 0.95,
+      "event": 1316,
+      "market": 4462
+    },
+    {
+      "i": 1320358,
+      "wallet_key": 14304232398121666498,
+      "timestamp": 1779487163,
+      "dollars": 225.7632,
+      "entry_price": 0.96,
+      "event": 1316,
+      "market": 4462
+    },
+    {
+      "i": 1320555,
+      "wallet_key": 17318656495761377458,
+      "timestamp": 1779556274,
+      "dollars": 180.336,
+      "entry_price": 0.96,
+      "event": 1316,
+      "market": 4462
+    },
+    {
+      "i": 1320714,
+      "wallet_key": 14419721208095264220,
+      "timestamp": 1779608559,
+      "dollars": 133.99555,
+      "entry_price": 0.977,
+      "event": 1316,
+      "market": 4462
+    },
+    {
+      "i": 1320944,
+      "wallet_key": 16479811735447849413,
+      "timestamp": 1779868629,
+      "dollars": 126.67487,
+      "entry_price": 0.973,
+      "event": 1316,
+      "market": 4462
+    },
+    {
+      "i": 1325524,
+      "wallet_key": 999266083199187685,
+      "timestamp": 1770935319,
+      "dollars": 2177.97166,
+      "entry_price": 0.943,
+      "event": 1317,
+      "market": 4463
+    },
+    {
+      "i": 1326634,
+      "wallet_key": 6298366339114933133,
+      "timestamp": 1779744069,
+      "dollars": 509.6,
+      "entry_price": 0.98,
+      "event": 1317,
+      "market": 4463
+    },
+    {
+      "i": 1327217,
+      "wallet_key": 2077311182185364443,
+      "timestamp": 1781692993,
+      "dollars": 1026.15456,
+      "entry_price": 0.992,
+      "event": 1317,
+      "market": 4463
+    },
+    {
+      "i": 1335963,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1775164181,
+      "dollars": 197.0,
+      "entry_price": 0.985,
+      "event": 1328,
+      "market": 4485
+    },
+    {
+      "i": 1340429,
+      "wallet_key": 5997957345649026738,
+      "timestamp": 1768157098,
+      "dollars": 348.44,
+      "entry_price": 0.62,
+      "event": 1333,
+      "market": 4500
+    },
+    {
+      "i": 1341510,
+      "wallet_key": 7099605828672288534,
+      "timestamp": 1779488173,
+      "dollars": 144.844266,
+      "entry_price": 0.64,
+      "event": 1333,
+      "market": 4500
+    },
+    {
+      "i": 1348510,
+      "wallet_key": 12486274575707180801,
+      "timestamp": 1783132339,
+      "dollars": 388.74,
+      "entry_price": 0.93,
+      "event": 1346,
+      "market": 4533
+    },
+    {
+      "i": 1350194,
+      "wallet_key": 14433894379979075360,
+      "timestamp": 1781584330,
+      "dollars": 3693.5,
+      "entry_price": 0.332418,
+      "event": 1347,
+      "market": 4534
+    },
+    {
+      "i": 1353725,
+      "wallet_key": 10615298175685423431,
+      "timestamp": 1781152828,
+      "dollars": 1098.994,
+      "entry_price": 0.983,
+      "event": 1348,
+      "market": 4535
+    },
+    {
+      "i": 1355767,
+      "wallet_key": 4244656308255941079,
+      "timestamp": 1782561404,
+      "dollars": 2502.47,
+      "entry_price": 0.997,
+      "event": 1351,
+      "market": 4547
+    },
+    {
+      "i": 1356075,
+      "wallet_key": 9830759883466967336,
+      "timestamp": 1782579244,
+      "dollars": 5189.6,
+      "entry_price": 0.998,
+      "event": 1351,
+      "market": 4546
+    },
+    {
+      "i": 1356213,
+      "wallet_key": 9419356108215681168,
+      "timestamp": 1782584572,
+      "dollars": 5189.6,
+      "entry_price": 0.998,
+      "event": 1351,
+      "market": 4546
+    },
+    {
+      "i": 1358193,
+      "wallet_key": 1223972236268672656,
+      "timestamp": 1777989140,
+      "dollars": 910.0,
+      "entry_price": 0.91,
+      "event": 1362,
+      "market": 4576
+    },
+    {
+      "i": 1359582,
+      "wallet_key": 12754273131885277931,
+      "timestamp": 1773659081,
+      "dollars": 110.243043,
+      "entry_price": 0.908,
+      "event": 1365,
+      "market": 4583
+    },
+    {
+      "i": 1361511,
+      "wallet_key": 13675369331176997790,
+      "timestamp": 1778478715,
+      "dollars": 225.6,
+      "entry_price": 0.012,
+      "event": 1373,
+      "market": 4607
+    },
+    {
+      "i": 1361980,
+      "wallet_key": 13794545599173514253,
+      "timestamp": 1779926685,
+      "dollars": 132.975,
+      "entry_price": 0.985,
+      "event": 1373,
+      "market": 4607
+    },
+    {
+      "i": 1364132,
+      "wallet_key": 4516643788456059082,
+      "timestamp": 1783175516,
+      "dollars": 983.471666,
+      "entry_price": 0.988,
+      "event": 1382,
+      "market": 4624
+    },
+    {
+      "i": 1364197,
+      "wallet_key": 9670285883261868328,
+      "timestamp": 1776433344,
+      "dollars": 128.4832,
+      "entry_price": 0.877857,
+      "event": 1383,
+      "market": 4627
+    },
+    {
+      "i": 1365831,
+      "wallet_key": 648507049093985959,
+      "timestamp": 1778845804,
+      "dollars": 149.997,
+      "entry_price": 0.3,
+      "event": 1383,
+      "market": 4627
+    },
+    {
+      "i": 1366513,
+      "wallet_key": 5547654043808696924,
+      "timestamp": 1779565754,
+      "dollars": 537.8022,
+      "entry_price": 0.54,
+      "event": 1383,
+      "market": 4627
+    },
+    {
+      "i": 1366623,
+      "wallet_key": 14710481490492998808,
+      "timestamp": 1779579695,
+      "dollars": 110.959523,
+      "entry_price": 0.58,
+      "event": 1383,
+      "market": 4627
+    },
+    {
+      "i": 1368208,
+      "wallet_key": 3696089831268946567,
+      "timestamp": 1780518141,
+      "dollars": 9240.2489,
+      "entry_price": 0.83,
+      "event": 1383,
+      "market": 4627
+    },
+    {
+      "i": 1368626,
+      "wallet_key": 868674714790877245,
+      "timestamp": 1780956276,
+      "dollars": 1500.219,
+      "entry_price": 0.9,
+      "event": 1383,
+      "market": 4627
+    },
+    {
+      "i": 1374242,
+      "wallet_key": 3589490657153780991,
+      "timestamp": 1777208786,
+      "dollars": 100.10658,
+      "entry_price": 0.989,
+      "event": 1385,
+      "market": 4629
+    },
+    {
+      "i": 1378060,
+      "wallet_key": 3490418538732545843,
+      "timestamp": 1779184984,
+      "dollars": 680.2,
+      "entry_price": 0.95,
+      "event": 1397,
+      "market": 4661
+    },
+    {
+      "i": 1380145,
+      "wallet_key": 2116759638941287833,
+      "timestamp": 1781327140,
+      "dollars": 299.999999,
+      "entry_price": 0.539012,
+      "event": 1402,
+      "market": 4669
+    },
+    {
+      "i": 1380293,
+      "wallet_key": 13784709371340150530,
+      "timestamp": 1781454271,
+      "dollars": 257.439,
+      "entry_price": 0.69,
+      "event": 1402,
+      "market": 4668
+    },
+    {
+      "i": 1381311,
+      "wallet_key": 15971189995893791677,
+      "timestamp": 1781706316,
+      "dollars": 522.0,
+      "entry_price": 0.87,
+      "event": 1402,
+      "market": 4669
+    },
+    {
+      "i": 1384821,
+      "wallet_key": 848553243847076391,
+      "timestamp": 1773657475,
+      "dollars": 759.276,
+      "entry_price": 0.966,
+      "event": 1404,
+      "market": 4700
+    },
+    {
+      "i": 1387345,
+      "wallet_key": 15106825927163828324,
+      "timestamp": 1782158227,
+      "dollars": 119.16072,
+      "entry_price": 0.999,
+      "event": 1404,
+      "market": 4695
+    },
+    {
+      "i": 1388021,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1781503065,
+      "dollars": 290.8756,
+      "entry_price": 0.923649,
+      "event": 1406,
+      "market": 4721
+    },
+    {
+      "i": 1389511,
+      "wallet_key": 16075586401021830351,
+      "timestamp": 1781965970,
+      "dollars": 680.13,
+      "entry_price": 0.99,
+      "event": 1411,
+      "market": 4749
+    },
+    {
+      "i": 1390313,
+      "wallet_key": 13024514284122809652,
+      "timestamp": 1781248618,
+      "dollars": 394.4704,
+      "entry_price": 0.76,
+      "event": 1413,
+      "market": 4758
+    },
+    {
+      "i": 1393055,
+      "wallet_key": 13448518923991291996,
+      "timestamp": 1761040192,
+      "dollars": 900.0,
+      "entry_price": 0.9,
+      "event": 1414,
+      "market": 4759
+    },
+    {
+      "i": 1394753,
+      "wallet_key": 1127710254563190350,
+      "timestamp": 1781127610,
+      "dollars": 412.2544,
+      "entry_price": 0.38,
+      "event": 1416,
+      "market": 4768
+    },
+    {
+      "i": 1396405,
+      "wallet_key": 868674714790877245,
+      "timestamp": 1781838664,
+      "dollars": 1144.97487,
+      "entry_price": 0.69,
+      "event": 1417,
+      "market": 4769
+    },
+    {
+      "i": 1397199,
+      "wallet_key": 1390033074316409600,
+      "timestamp": 1782436742,
+      "dollars": 5609.0,
+      "entry_price": 0.71,
+      "event": 1417,
+      "market": 4769
+    },
+    {
+      "i": 1400574,
+      "wallet_key": 12989333188000144673,
+      "timestamp": 1782549161,
+      "dollars": 182.4606,
+      "entry_price": 0.81,
+      "event": 1423,
+      "market": 4810
+    },
+    {
+      "i": 1402291,
+      "wallet_key": 7788686203698558591,
+      "timestamp": 1784935642,
+      "dollars": 123.369,
+      "entry_price": 0.82,
+      "event": 1435,
+      "market": 4855
+    },
+    {
+      "i": 1403308,
+      "wallet_key": 11789377702092772873,
+      "timestamp": 1784552703,
+      "dollars": 404.9919,
+      "entry_price": 0.81,
+      "event": 1438,
+      "market": 4866
+    },
+    {
+      "i": 1404300,
+      "wallet_key": 1309625328858998246,
+      "timestamp": 1785036532,
+      "dollars": 136.0,
+      "entry_price": 0.68,
+      "event": 1439,
+      "market": 4871
+    },
+    {
+      "i": 1405917,
+      "wallet_key": 17529420888796820950,
+      "timestamp": 1781328072,
+      "dollars": 150.195,
+      "entry_price": 0.969,
+      "event": 1440,
+      "market": 4876
+    },
+    {
+      "i": 1407813,
+      "wallet_key": 11743092590200005188,
+      "timestamp": 1778977402,
+      "dollars": 165.87,
+      "entry_price": 0.97,
+      "event": 1447,
+      "market": 4889
+    },
+    {
+      "i": 1408502,
+      "wallet_key": 10102829557871083436,
+      "timestamp": 1780884826,
+      "dollars": 114.144,
+      "entry_price": 0.984,
+      "event": 1447,
+      "market": 4889
+    },
+    {
+      "i": 1408978,
+      "wallet_key": 6519861136340641145,
+      "timestamp": 1782738085,
+      "dollars": 1696.50272,
+      "entry_price": 0.976,
+      "event": 1448,
+      "market": 4891
+    },
+    {
+      "i": 1413029,
+      "wallet_key": 299767184378492949,
+      "timestamp": 1784856306,
+      "dollars": 428.26,
+      "entry_price": 0.931,
+      "event": 1458,
+      "market": 4923
+    },
+    {
+      "i": 1418722,
+      "wallet_key": 8882160078944626736,
+      "timestamp": 1773513893,
+      "dollars": 351.774489,
+      "entry_price": 0.937,
+      "event": 1464,
+      "market": 4956
+    },
+    {
+      "i": 1424002,
+      "wallet_key": 14222696201262602440,
+      "timestamp": 1773693083,
+      "dollars": 116.2,
+      "entry_price": 0.83,
+      "event": 1464,
+      "market": 4959
+    },
+    {
+      "i": 1424399,
+      "wallet_key": 807055224586915877,
+      "timestamp": 1773700593,
+      "dollars": 143.12862,
+      "entry_price": 0.954,
+      "event": 1464,
+      "market": 4956
+    },
+    {
+      "i": 1435514,
+      "wallet_key": 15326443910640931455,
+      "timestamp": 1774971535,
+      "dollars": 953.552,
+      "entry_price": 0.976,
+      "event": 1464,
+      "market": 4957
+    },
+    {
+      "i": 1436383,
+      "wallet_key": 17082288101022784056,
+      "timestamp": 1775232453,
+      "dollars": 999.0,
+      "entry_price": 0.999,
+      "event": 1464,
+      "market": 4956
+    },
+    {
+      "i": 1447225,
+      "wallet_key": 4218363521321893573,
+      "timestamp": 1779593157,
+      "dollars": 1650.516169,
+      "entry_price": 0.67,
+      "event": 1468,
+      "market": 4973
+    },
+    {
+      "i": 1454754,
+      "wallet_key": 4886323702628591603,
+      "timestamp": 1769461457,
+      "dollars": 1099.8207,
+      "entry_price": 0.57,
+      "event": 1471,
+      "market": 4982
+    },
+    {
+      "i": 1457068,
+      "wallet_key": 17082288101022784056,
+      "timestamp": 1783452127,
+      "dollars": 955.66072,
+      "entry_price": 0.98,
+      "event": 1473,
+      "market": 4988
+    },
+    {
+      "i": 1459552,
+      "wallet_key": 2844455792668216440,
+      "timestamp": 1786938081,
+      "dollars": 1228.068,
+      "entry_price": 0.996,
+      "event": 1473,
+      "market": 4993
+    },
+    {
+      "i": 1462122,
+      "wallet_key": 15874916499310620612,
+      "timestamp": 1783443998,
+      "dollars": 1334.121,
+      "entry_price": 0.98897,
+      "event": 1477,
+      "market": 5037
+    },
+    {
+      "i": 1463571,
+      "wallet_key": 8952512999291410635,
+      "timestamp": 1785694763,
+      "dollars": 217.727688,
+      "entry_price": 0.563,
+      "event": 1480,
+      "market": 5077
+    },
+    {
+      "i": 1463983,
+      "wallet_key": 3919821498902835389,
+      "timestamp": 1785816036,
+      "dollars": 11022.832,
+      "entry_price": 0.997,
+      "event": 1480,
+      "market": 5077
+    },
+    {
+      "i": 1465664,
+      "wallet_key": 9507388867537865685,
+      "timestamp": 1783843687,
+      "dollars": 199.999999,
+      "entry_price": 0.444075,
+      "event": 1486,
+      "market": 5102
+    },
+    {
+      "i": 1466480,
+      "wallet_key": 10688066152828893081,
+      "timestamp": 1784451216,
+      "dollars": 183.559998,
+      "entry_price": 0.93,
+      "event": 1486,
+      "market": 5104
+    },
+    {
+      "i": 1466838,
+      "wallet_key": 10946799608044894193,
+      "timestamp": 1785054180,
+      "dollars": 1143.317,
+      "entry_price": 0.805062,
+      "event": 1486,
+      "market": 5114
+    },
+    {
+      "i": 1470881,
+      "wallet_key": 14652677391327587786,
+      "timestamp": 1785618227,
+      "dollars": 443.16,
+      "entry_price": 0.9,
+      "event": 1490,
+      "market": 5136
+    },
+    {
+      "i": 1473855,
+      "wallet_key": 12738528387457630863,
+      "timestamp": 1785856814,
+      "dollars": 219.78,
+      "entry_price": 0.999,
+      "event": 1497,
+      "market": 5156
+    },
+    {
+      "i": 1474893,
+      "wallet_key": 5700812631905080434,
+      "timestamp": 1787426236,
+      "dollars": 112.5852,
+      "entry_price": 0.84,
+      "event": 1523,
+      "market": 5230
+    },
+    {
+      "i": 1478089,
+      "wallet_key": 9032136655212101646,
+      "timestamp": 1789880061,
+      "dollars": 100.0,
+      "entry_price": 0.76,
+      "event": 1545,
+      "market": 5300
+    },
+    {
+      "i": 1481377,
+      "wallet_key": 2023381971569225234,
+      "timestamp": 1789055955,
+      "dollars": 199.999994,
+      "entry_price": 0.935032,
+      "event": 1561,
+      "market": 5345
+    },
+    {
+      "i": 1481796,
+      "wallet_key": 6114711569786189130,
+      "timestamp": 1789792465,
+      "dollars": 199.999991,
+      "entry_price": 0.943586,
+      "event": 1561,
+      "market": 5346
+    },
+    {
+      "i": 1486052,
+      "wallet_key": 4516643788456059082,
+      "timestamp": 1786795041,
+      "dollars": 4686.67877,
+      "entry_price": 0.977,
+      "event": 1563,
+      "market": 5358
+    },
+    {
+      "i": 1486298,
+      "wallet_key": 2449908408452818674,
+      "timestamp": 1773933039,
+      "dollars": 138.069,
+      "entry_price": 0.69,
+      "event": 1564,
+      "market": 5361
+    },
+    {
+      "i": 1491171,
+      "wallet_key": 16316695254612579575,
+      "timestamp": 1779593373,
+      "dollars": 119.016,
+      "entry_price": 0.684,
+      "event": 1565,
+      "market": 5367
+    },
+    {
+      "i": 1502448,
+      "wallet_key": 16816003871337424775,
+      "timestamp": 1782229426,
+      "dollars": 531.60166,
+      "entry_price": 0.973469,
+      "event": 1566,
+      "market": 5382
+    },
+    {
+      "i": 1503483,
+      "wallet_key": 9195837095867192406,
+      "timestamp": 1783597828,
+      "dollars": 2065.999998,
+      "entry_price": 0.956079,
+      "event": 1566,
+      "market": 5384
+    },
+    {
+      "i": 1504326,
+      "wallet_key": 9855161991972147821,
+      "timestamp": 1784656206,
+      "dollars": 393.999998,
+      "entry_price": 0.679763,
+      "event": 1566,
+      "market": 5387
+    },
+    {
+      "i": 1506019,
+      "wallet_key": 13932874163398239707,
+      "timestamp": 1786820634,
+      "dollars": 196.69008,
+      "entry_price": 0.996,
+      "event": 1566,
+      "market": 5387
+    },
+    {
+      "i": 1508607,
+      "wallet_key": 17354859492564434981,
+      "timestamp": 1758827441,
+      "dollars": 4755.9625,
+      "entry_price": 0.85,
+      "event": 1568,
+      "market": 5393
+    },
+    {
+      "i": 1510582,
+      "wallet_key": 1309625328858998246,
+      "timestamp": 1787808426,
+      "dollars": 145.55456,
+      "entry_price": 0.934,
+      "event": 1568,
+      "market": 5396
+    },
+    {
+      "i": 1511812,
+      "wallet_key": 11446740414108872249,
+      "timestamp": 1782678385,
+      "dollars": 112.5,
+      "entry_price": 0.9,
+      "event": 1578,
+      "market": 5428
+    },
+    {
+      "i": 1513072,
+      "wallet_key": 10792082661563844134,
+      "timestamp": 1782696913,
+      "dollars": 199.999998,
+      "entry_price": 0.81,
+      "event": 1579,
+      "market": 5431
+    },
+    {
+      "i": 1513936,
+      "wallet_key": 12789456611728683155,
+      "timestamp": 1782892043,
+      "dollars": 138.33,
+      "entry_price": 0.87,
+      "event": 1579,
+      "market": 5431
+    },
+    {
+      "i": 1515735,
+      "wallet_key": 11155576574547270614,
+      "timestamp": 1783904081,
+      "dollars": 188.6,
+      "entry_price": 0.92,
+      "event": 1579,
+      "market": 5433
+    },
+    {
+      "i": 1518040,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1789814612,
+      "dollars": 195.194,
+      "entry_price": 0.85,
+      "event": 1579,
+      "market": 5438
+    },
+    {
+      "i": 1518219,
+      "wallet_key": 11163107688369720097,
+      "timestamp": 1790096248,
+      "dollars": 272.723,
+      "entry_price": 0.698412,
+      "event": 1579,
+      "market": 5438
+    },
+    {
+      "i": 1518378,
+      "wallet_key": 11486055458850265557,
+      "timestamp": 1790102851,
+      "dollars": 239.999993,
+      "entry_price": 0.896266,
+      "event": 1579,
+      "market": 5438
+    },
+    {
+      "i": 1519812,
+      "wallet_key": 5845562876605568547,
+      "timestamp": 1784628873,
+      "dollars": 735.284,
+      "entry_price": 0.983,
+      "event": 1580,
+      "market": 5456
+    },
+    {
+      "i": 1520814,
+      "wallet_key": 2449908408452818674,
+      "timestamp": 1787628970,
+      "dollars": 396.793,
+      "entry_price": 0.947,
+      "event": 1580,
+      "market": 5441
+    },
+    {
+      "i": 1520855,
+      "wallet_key": 4676100553234442770,
+      "timestamp": 1787685112,
+      "dollars": 106.4,
+      "entry_price": 0.76,
+      "event": 1580,
+      "market": 5439
+    },
+    {
+      "i": 1522433,
+      "wallet_key": 13784709371340150530,
+      "timestamp": 1782982378,
+      "dollars": 943.7026,
+      "entry_price": 0.89,
+      "event": 1583,
+      "market": 5480
+    },
+    {
+      "i": 1522547,
+      "wallet_key": 13932874163398239707,
+      "timestamp": 1783069775,
+      "dollars": 18200.0,
+      "entry_price": 0.91,
+      "event": 1583,
+      "market": 5480
+    },
+    {
+      "i": 1528844,
+      "wallet_key": 8440813314304102189,
+      "timestamp": 1785895440,
+      "dollars": 292.941176,
+      "entry_price": 0.83,
+      "event": 1585,
+      "market": 5493
+    },
+    {
+      "i": 1529038,
+      "wallet_key": 15659278926875132422,
+      "timestamp": 1785969120,
+      "dollars": 394.0,
+      "entry_price": 0.985,
+      "event": 1585,
+      "market": 5492
+    },
+    {
+      "i": 1531542,
+      "wallet_key": 15287097009132298696,
+      "timestamp": 1784472223,
+      "dollars": 213.157894,
+      "entry_price": 0.81,
+      "event": 1589,
+      "market": 5506
+    },
+    {
+      "i": 1531891,
+      "wallet_key": 17473375431351408062,
+      "timestamp": 1784634613,
+      "dollars": 161.6606,
+      "entry_price": 0.53,
+      "event": 1589,
+      "market": 5522
+    },
+    {
+      "i": 1533699,
+      "wallet_key": 16522923947561213907,
+      "timestamp": 1784916504,
+      "dollars": 162.0,
+      "entry_price": 0.81,
+      "event": 1589,
+      "market": 5509
+    },
+    {
+      "i": 1536385,
+      "wallet_key": 15659278926875132422,
+      "timestamp": 1785532196,
+      "dollars": 134.0,
+      "entry_price": 0.67,
+      "event": 1589,
+      "market": 5517
+    },
+    {
+      "i": 1536526,
+      "wallet_key": 15061322863678227468,
+      "timestamp": 1785537494,
+      "dollars": 23807.6032,
+      "entry_price": 0.992,
+      "event": 1589,
+      "market": 5515
+    },
+    {
+      "i": 1536903,
+      "wallet_key": 4036316447313970227,
+      "timestamp": 1785578903,
+      "dollars": 697.0,
+      "entry_price": 0.82,
+      "event": 1589,
+      "market": 5517
+    },
+    {
+      "i": 1536933,
+      "wallet_key": 15065753762265752871,
+      "timestamp": 1785580986,
+      "dollars": 910.0,
+      "entry_price": 0.91,
+      "event": 1589,
+      "market": 5516
+    },
+    {
+      "i": 1537680,
+      "wallet_key": 16299817421057826220,
+      "timestamp": 1785615425,
+      "dollars": 3285.2672,
+      "entry_price": 0.319386,
+      "event": 1589,
+      "market": 5517
+    },
+    {
+      "i": 1539256,
+      "wallet_key": 13805253647172045813,
+      "timestamp": 1785848154,
+      "dollars": 1543.482,
+      "entry_price": 0.9,
+      "event": 1589,
+      "market": 5520
+    },
+    {
+      "i": 1539527,
+      "wallet_key": 6965147253287972225,
+      "timestamp": 1785961512,
+      "dollars": 176.787,
+      "entry_price": 0.78,
+      "event": 1589,
+      "market": 5522
+    },
+    {
+      "i": 1540821,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1788104889,
+      "dollars": 470.73165,
+      "entry_price": 0.993,
+      "event": 1589,
+      "market": 5522
+    },
+    {
+      "i": 1543133,
+      "wallet_key": 13932511866079746661,
+      "timestamp": 1775247145,
+      "dollars": 180.621,
+      "entry_price": 0.987,
+      "event": 1595,
+      "market": 5537
+    },
+    {
+      "i": 1553100,
+      "wallet_key": 3738685632739095351,
+      "timestamp": 1789495231,
+      "dollars": 598.8,
+      "entry_price": 0.998,
+      "event": 1657,
+      "market": 5885
+    },
+    {
+      "i": 1555603,
+      "wallet_key": 10822492543003591403,
+      "timestamp": 1768903916,
+      "dollars": 609.369996,
+      "entry_price": 0.900112,
+      "event": 1696,
+      "market": 5962
+    },
+    {
+      "i": 1557603,
+      "wallet_key": 11975036060324857142,
+      "timestamp": 1776764132,
+      "dollars": 798.29216,
+      "entry_price": 0.992,
+      "event": 1697,
+      "market": 5972
+    },
+    {
+      "i": 1557696,
+      "wallet_key": 12720514618436769951,
+      "timestamp": 1778812192,
+      "dollars": 459.151,
+      "entry_price": 0.979,
+      "event": 1697,
+      "market": 5973
+    },
+    {
+      "i": 1558155,
+      "wallet_key": 13815475141416325125,
+      "timestamp": 1775270531,
+      "dollars": 4999.999998,
+      "entry_price": 0.915762,
+      "event": 1699,
+      "market": 5979
+    },
+    {
+      "i": 1561661,
+      "wallet_key": 16551208644106737874,
+      "timestamp": 1778280232,
+      "dollars": 150.024,
+      "entry_price": 0.987,
+      "event": 1707,
+      "market": 6019
+    },
+    {
+      "i": 1563722,
+      "wallet_key": 3285906564112083875,
+      "timestamp": 1773530853,
+      "dollars": 4990.0,
+      "entry_price": 0.998,
+      "event": 1708,
+      "market": 6021
+    },
+    {
+      "i": 1564044,
+      "wallet_key": 14433894379979075360,
+      "timestamp": 1773612395,
+      "dollars": 2998.99,
+      "entry_price": 0.998,
+      "event": 1708,
+      "market": 6021
+    },
+    {
+      "i": 1565433,
+      "wallet_key": 14295144352244974491,
+      "timestamp": 1774946617,
+      "dollars": 129.999998,
+      "entry_price": 0.86,
+      "event": 1708,
+      "market": 6023
+    },
+    {
+      "i": 1568618,
+      "wallet_key": 2589427384720297925,
+      "timestamp": 1779721921,
+      "dollars": 130.516,
+      "entry_price": 0.974,
+      "event": 1708,
+      "market": 6024
+    },
+    {
+      "i": 1573270,
+      "wallet_key": 11028122591737128856,
+      "timestamp": 1781904457,
+      "dollars": 104.34,
+      "entry_price": 0.94,
+      "event": 1709,
+      "market": 6038
+    },
+    {
+      "i": 1574190,
+      "wallet_key": 14044913840614754420,
+      "timestamp": 1782943168,
+      "dollars": 1433.7,
+      "entry_price": 0.81,
+      "event": 1709,
+      "market": 6039
+    },
+    {
+      "i": 1574460,
+      "wallet_key": 8397737345772249874,
+      "timestamp": 1783207148,
+      "dollars": 201.0,
+      "entry_price": 0.67,
+      "event": 1709,
+      "market": 6042
+    },
+    {
+      "i": 1575054,
+      "wallet_key": 16719444942304296712,
+      "timestamp": 1783978048,
+      "dollars": 122.75,
+      "entry_price": 0.982,
+      "event": 1709,
+      "market": 6039
+    },
+    {
+      "i": 1575926,
+      "wallet_key": 13844425752149448375,
+      "timestamp": 1773667261,
+      "dollars": 4350.0,
+      "entry_price": 0.87,
+      "event": 1711,
+      "market": 6047
+    },
+    {
+      "i": 1576271,
+      "wallet_key": 4874819001915690638,
+      "timestamp": 1773926535,
+      "dollars": 476.395462,
+      "entry_price": 0.68,
+      "event": 1711,
+      "market": 6049
+    },
+    {
+      "i": 1576804,
+      "wallet_key": 1120732057917962465,
+      "timestamp": 1774164921,
+      "dollars": 5999.999999,
+      "entry_price": 0.340452,
+      "event": 1711,
+      "market": 6049
+    },
+    {
+      "i": 1578223,
+      "wallet_key": 3154746498227905940,
+      "timestamp": 1774626407,
+      "dollars": 331.266,
+      "entry_price": 0.93,
+      "event": 1711,
+      "market": 6047
+    },
+    {
+      "i": 1578678,
+      "wallet_key": 5436988993880257408,
+      "timestamp": 1774825940,
+      "dollars": 585.2595,
+      "entry_price": 0.973,
+      "event": 1711,
+      "market": 6047
+    },
+    {
+      "i": 1580146,
+      "wallet_key": 16661194861686760276,
+      "timestamp": 1775401701,
+      "dollars": 405.0,
+      "entry_price": 0.81,
+      "event": 1711,
+      "market": 6049
+    },
+    {
+      "i": 1580966,
+      "wallet_key": 13460415724703613662,
+      "timestamp": 1775595629,
+      "dollars": 1851.1185,
+      "entry_price": 0.93,
+      "event": 1711,
+      "market": 6048
+    },
+    {
+      "i": 1586047,
+      "wallet_key": 10829075439376761814,
+      "timestamp": 1776968928,
+      "dollars": 218.992857,
+      "entry_price": 0.86,
+      "event": 1711,
+      "market": 6050
+    },
+    {
+      "i": 1587419,
+      "wallet_key": 14459817780852727799,
+      "timestamp": 1777915304,
+      "dollars": 2153.4992,
+      "entry_price": 0.92,
+      "event": 1711,
+      "market": 6050
+    },
+    {
+      "i": 1587756,
+      "wallet_key": 9026345162696783191,
+      "timestamp": 1778436343,
+      "dollars": 105.6,
+      "entry_price": 0.96,
+      "event": 1711,
+      "market": 6050
+    },
+    {
+      "i": 1590630,
+      "wallet_key": 4295754055487136860,
+      "timestamp": 1780804270,
+      "dollars": 110.44523,
+      "entry_price": 0.973,
+      "event": 1711,
+      "market": 6052
+    },
+    {
+      "i": 1591052,
+      "wallet_key": 8124852207116905177,
+      "timestamp": 1781184478,
+      "dollars": 363.36276,
+      "entry_price": 0.918,
+      "event": 1711,
+      "market": 6052
+    },
+    {
+      "i": 1591096,
+      "wallet_key": 4364421860562270512,
+      "timestamp": 1781187699,
+      "dollars": 277.83274,
+      "entry_price": 0.926109,
+      "event": 1711,
+      "market": 6052
+    },
+    {
+      "i": 1592970,
+      "wallet_key": 863424533463058113,
+      "timestamp": 1783519675,
+      "dollars": 119.73,
+      "entry_price": 0.921,
+      "event": 1711,
+      "market": 6054
+    },
+    {
+      "i": 1595169,
+      "wallet_key": 2449908408452818674,
+      "timestamp": 1785897120,
+      "dollars": 362.52,
+      "entry_price": 0.954,
+      "event": 1711,
+      "market": 6055
+    },
+    {
+      "i": 1597329,
+      "wallet_key": 13626839043510710955,
+      "timestamp": 1788328738,
+      "dollars": 269.103,
+      "entry_price": 0.993,
+      "event": 1712,
+      "market": 6056
+    },
+    {
+      "i": 1600556,
+      "wallet_key": 16599025784956258262,
+      "timestamp": 1776526778,
+      "dollars": 1560.0,
+      "entry_price": 0.78,
+      "event": 1714,
+      "market": 6061
+    },
+    {
+      "i": 1601017,
+      "wallet_key": 5127066756754656288,
+      "timestamp": 1776868922,
+      "dollars": 999.999976,
+      "entry_price": 0.986534,
+      "event": 1714,
+      "market": 6060
+    },
+    {
+      "i": 1608067,
+      "wallet_key": 6709620439125319669,
+      "timestamp": 1778217735,
+      "dollars": 441.35,
+      "entry_price": 0.97,
+      "event": 1720,
+      "market": 6093
+    },
+    {
+      "i": 1612821,
+      "wallet_key": 13114066254194984282,
+      "timestamp": 1782184055,
+      "dollars": 406.725,
+      "entry_price": 0.935,
+      "event": 1724,
+      "market": 6106
+    },
+    {
+      "i": 1615993,
+      "wallet_key": 3317869608520037257,
+      "timestamp": 1783232546,
+      "dollars": 328.901428,
+      "entry_price": 0.986,
+      "event": 1736,
+      "market": 6132
+    },
+    {
+      "i": 1619832,
+      "wallet_key": 5713734325784794091,
+      "timestamp": 1783736023,
+      "dollars": 453.55,
+      "entry_price": 0.965,
+      "event": 1739,
+      "market": 6142
+    },
+    {
+      "i": 1624341,
+      "wallet_key": 477982107303686023,
+      "timestamp": 1786090263,
+      "dollars": 299.999998,
+      "entry_price": 0.878,
+      "event": 1746,
+      "market": 6156
+    },
+    {
+      "i": 1627211,
+      "wallet_key": 11977071015383068824,
+      "timestamp": 1786486423,
+      "dollars": 216.499284,
+      "entry_price": 0.999,
+      "event": 1746,
+      "market": 6160
+    },
+    {
+      "i": 1628849,
+      "wallet_key": 1309625328858998246,
+      "timestamp": 1787077540,
+      "dollars": 307.7,
+      "entry_price": 0.34,
+      "event": 1746,
+      "market": 6170
+    },
+    {
+      "i": 1629116,
+      "wallet_key": 17580404557380005555,
+      "timestamp": 1787215809,
+      "dollars": 127.4,
+      "entry_price": 0.91,
+      "event": 1746,
+      "market": 6167
+    },
+    {
+      "i": 1632623,
+      "wallet_key": 7614073655894490682,
+      "timestamp": 1789712337,
+      "dollars": 470.3902,
+      "entry_price": 0.98,
+      "event": 1746,
+      "market": 6169
+    },
+    {
+      "i": 1634779,
+      "wallet_key": 1613661300093634850,
+      "timestamp": 1787847783,
+      "dollars": 729.959655,
+      "entry_price": 0.998,
+      "event": 1754,
+      "market": 6196
+    },
+    {
+      "i": 1636215,
+      "wallet_key": 17433301142044294265,
+      "timestamp": 1785893166,
+      "dollars": 108.911,
+      "entry_price": 0.22,
+      "event": 1757,
+      "market": 6210
+    },
+    {
+      "i": 1638171,
+      "wallet_key": 11617557136980839277,
+      "timestamp": 1787164195,
+      "dollars": 108.2034,
+      "entry_price": 0.94,
+      "event": 1763,
+      "market": 6224
+    }
+  ],
+  "counts": {
+    "n_pos": 78,
+    "n_neg": 780,
+    "positives_by_wallet": {
+      "ricosuave666/Rundeep": 52,
+      "Fresh-Iran-0xEFD0": 26
+    }
+  },
+  "signed_off": false,
+  "sign_off_note": "Set signed_off=true in this file after human review of protocol + counts."
+}

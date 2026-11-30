@@ -1,0 +1,192 @@
+{
+  "freeze_file": "C:\\Users\\zisha\\PolyMkt-Anamoly-Detector\\analysis\\insider-logit-test-set.json",
+  "signed_off": false,
+  "leakage_controls": {
+    "n_rows_total": 1641787,
+    "n_test_rows": 858,
+    "n_test_wallets": 611,
+    "n_test_pos_events": 9,
+    "n_test_pos_markets": 22,
+    "blocked_by_test_row": 858,
+    "blocked_by_test_wallet": 494675,
+    "blocked_by_test_pos_event": 207091,
+    "blocked_by_test_pos_market": 61778,
+    "eligible_train_rows": 1004042,
+    "eligible_train_pos": 61,
+    "eligible_train_neg": 1003981,
+    "rules": [
+      "exclude frozen test rows",
+      "exclude any wallet that appears in the frozen test set",
+      "exclude any event that contains a test-positive purchase",
+      "exclude any market that contains a test-positive purchase",
+      "exclude held-out positive wallets entirely",
+      "SMOTE and scalers fit on train only",
+      "threshold tuned on stratified 20% train holdout only"
+    ]
+  },
+  "imbalance": {
+    "negative_pool_per_positive_before_smote": 50,
+    "raw_train_pos": 61,
+    "raw_train_neg": 3050,
+    "test_pos": 78,
+    "test_neg": 780,
+    "train_positives_by_wallet": {
+      "Bubblemaps-linked": 37,
+      "nothingeverhappens911": 13,
+      "Skoobidoobnj": 11
+    },
+    "test_positives_by_wallet": {
+      "ricosuave666/Rundeep": 52,
+      "Fresh-Iran-0xEFD0": 26
+    }
+  },
+  "models": {
+    "logistic": {
+      "balancer": "SMOTE(k_neighbors=5)",
+      "train_raw_at_0.5": {
+        "accuracy": 0.9556,
+        "balanced_accuracy": 0.9533,
+        "precision": 0.3005,
+        "recall": 0.9508,
+        "f1": 0.4567,
+        "roc_auc": 0.9848,
+        "threshold": 0.5,
+        "tp": 58,
+        "fp": 135,
+        "tn": 2915,
+        "fn": 3,
+        "n_pos": 61,
+        "n_neg": 3050
+      },
+      "test_at_0.5": {
+        "accuracy": 0.8811,
+        "balanced_accuracy": 0.525,
+        "precision": 0.1842,
+        "recall": 0.0897,
+        "f1": 0.1207,
+        "roc_auc": 0.4759,
+        "threshold": 0.5,
+        "tp": 7,
+        "fp": 31,
+        "tn": 749,
+        "fn": 71,
+        "n_pos": 78,
+        "n_neg": 780
+      },
+      "threshold_max_balanced_acc_on_train_val": 0.225,
+      "test_at_tuned_threshold": {
+        "accuracy": 0.8438,
+        "balanced_accuracy": 0.516,
+        "precision": 0.1216,
+        "recall": 0.1154,
+        "f1": 0.1184,
+        "roc_auc": 0.4759,
+        "threshold": 0.22499999999999998,
+        "tp": 9,
+        "fp": 65,
+        "tn": 715,
+        "fn": 69,
+        "n_pos": 78,
+        "n_neg": 780
+      }
+    },
+    "random_forest": {
+      "balancer": "SMOTE(k_neighbors=5)",
+      "train_raw_at_0.5": {
+        "accuracy": 0.9926,
+        "balanced_accuracy": 0.9962,
+        "precision": 0.7262,
+        "recall": 1.0,
+        "f1": 0.8414,
+        "roc_auc": 0.9997,
+        "threshold": 0.5,
+        "tp": 61,
+        "fp": 23,
+        "tn": 3027,
+        "fn": 0,
+        "n_pos": 61,
+        "n_neg": 3050
+      },
+      "test_at_0.5": {
+        "accuracy": 0.9068,
+        "balanced_accuracy": 0.4987,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.777,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 2,
+        "tn": 778,
+        "fn": 78,
+        "n_pos": 78,
+        "n_neg": 780
+      },
+      "threshold_max_balanced_acc_on_train_val": 0.075,
+      "test_at_tuned_threshold": {
+        "accuracy": 0.8462,
+        "balanced_accuracy": 0.5173,
+        "precision": 0.125,
+        "recall": 0.1154,
+        "f1": 0.12,
+        "roc_auc": 0.777,
+        "threshold": 0.075,
+        "tp": 9,
+        "fp": 63,
+        "tn": 717,
+        "fn": 69,
+        "n_pos": 78,
+        "n_neg": 780
+      }
+    },
+    "xgboost": {
+      "balancer": "SMOTE(k_neighbors=5)",
+      "train_raw_at_0.5": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "threshold": 0.5,
+        "tp": 61,
+        "fp": 0,
+        "tn": 3050,
+        "fn": 0,
+        "n_pos": 61,
+        "n_neg": 3050
+      },
+      "test_at_0.5": {
+        "accuracy": 0.9079,
+        "balanced_accuracy": 0.4994,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.5334,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 1,
+        "tn": 779,
+        "fn": 78,
+        "n_pos": 78,
+        "n_neg": 780
+      },
+      "threshold_max_balanced_acc_on_train_val": 0.05,
+      "test_at_tuned_threshold": {
+        "accuracy": 0.8998,
+        "balanced_accuracy": 0.4949,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.5334,
+        "threshold": 0.05,
+        "tp": 0,
+        "fp": 8,
+        "tn": 772,
+        "fn": 78,
+        "n_pos": 78,
+        "n_neg": 780
+      }
+    }
+  }
+}
