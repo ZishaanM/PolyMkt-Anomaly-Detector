@@ -1,0 +1,7 @@
+trade_id,wallet,market_id,timestamp,side,outcome,quantity,price,fee
+t1,alice,m1,2026-01-01T00:00:00+00:00,buy,yes,2,0.40,0.01
+t2,bob,m1,2026-01-01T01:00:00+00:00,buy,yes,2,0.70,0.01
+t3,alice,m2,2026-01-02T00:00:00+00:00,buy,yes,1,0.30,0.01
+t4,bob,m2,2026-01-02T01:00:00+00:00,buy,yes,1,0.45,0.01
+t5,alice,m3,2026-01-03T00:00:00+00:00,buy,yes,1,0.55,0.01
+t6,bob,m3,2026-01-03T01:00:00+00:00,buy,yes,1,0.80,0.01

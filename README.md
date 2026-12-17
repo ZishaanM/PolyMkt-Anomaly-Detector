@@ -129,6 +129,14 @@ python -m market_lab dashboard --database research.sqlite3 --log logs\trades.jso
 
 Open [http://127.0.0.1:8765](http://127.0.0.1:8765) in a browser. It shows the ranked traders, total resolved positions, volume and profit-per-volume context, recorded trade notifications, and paper return per dollar risked. The dashboard reads the entire database each time; it does not calculate “since last dashboard visit.” Its coverage panel shows the oldest and newest imported trade timestamps and how many imported markets have official resolutions. Use **Refresh data** after running another batch command. The dashboard does not poll venues, place orders, or require cloud deployment.
 
+The saved experiment results have a separate page. From the repo root:
+
+```powershell
+python -m market_lab present
+```
+
+Open [http://127.0.0.1:8766](http://127.0.0.1:8766). It reads `analysis/*.json` only. It does not open market databases or fit a new model.
+
 ## Normalized input
 
 Trades require `trade_id`, `wallet`, `market_id`, `timestamp`, `side`, `outcome`, `quantity`, and `price`; `fee` is optional. Markets require `market_id`, `question`, `outcome`, `resolution`, and `resolved_at`. Timestamps must be ISO-8601. `resolution` is `1` for YES and `0` for NO.
@@ -137,25 +145,31 @@ The `ingest` command stores this normalized data idempotently in SQLite. The `ho
 
 ## Data
 
-GitHub will not accept ~30 GB of geopolitics markets as normal git objects (push fails with HTTP 500 / connection resets). **Geopolitics sealed markets** are published as a **GitHub Release** instead (`geopolitics-data-v1`), split into &lt;2 GB tar volumes. Oversized individual DBs inside that bundle are further split into `*.sqlite3.partNNN` chunks.
+A clone has the code, the analysis reports, the two demo CSVs, and `data/events/`. The event files are one row per sealed market: Gamma parent, title, market id, start, and scheduled end. That index is about 33 MB. The demo CSVs are what the quick start reads.
 
-After cloning the code repo:
+The sealed databases are one SQLite file per market, and they are not in git. On the machine that fetched them they come to about 92 GB:
+
+- geopolitics, 35 GB
+- weather, 24 GB
+- finance, 13 GB
+- economy, 11 GB
+- elections, 9 GB
+
+GitHub rejects a file over 100 MB, and a repository of this size will not clone. Geopolitics is release `geopolitics-data-v1` (18 assets, about 29 GB packed, each under 2 GB). Databases inside that bundle that were themselves over 100 MB are split into `*.sqlite3.partNNN` and reassembled after download. `gh` has to be authenticated.
 
 ```powershell
-# requires GitHub CLI (gh) authenticated
 python scripts/download_geopolitics_release.py
-# downloads release assets, extracts into data/geopolitics, then assembles part files
 ```
 
-Or manually:
+Or by hand: `gh release download geopolitics-data-v1 --repo ZishaanM/PolyMkt-Anomaly-Detector --dir dist/geopolitics-download`, extract each `geopolitics-data.tar.*` at the repo root, then `python scripts/assemble_geopolitics_parts.py`.
 
-```powershell
-gh release download geopolitics-data-v1 --repo ZishaanM/PolyMkt-Anomaly-Detector --dir dist/geopolitics-download
-# extract each geopolitics-data.tar.* at the repo root, then:
-python scripts/assemble_geopolitics_parts.py
-```
+Weather, finance, economy, and elections are the same kind of bundle, about 57 GB more. They belong in their own releases, packed the same way, not in the git history. `scripts/pack_geopolitics_release.py` is the packer; the paths in it are geopolitics-only today.
 
-Other categories, raw captures, and `analysis/features/` stay local/gitignored. Rebuild or extend with:
+`data/raw` is about 94 GB of saved API pages. `fetch-category` already folds those pages into the sealed databases, so publishing raw as well would store the trades twice. It stays on the fetching machine. So does `analysis/features/` (about 2.2 GB, rebuilt by `anomaly-trades`) and `data/shadow/`.
+
+Git LFS is a poor shelf for this. The free allowance is 1 GB of files and 1 GB of downloads a month, and every fresh clone spends the download allowance again. A release is fetched on purpose.
+
+Rebuild or extend a category with:
 
 ```powershell
 $env:PYTHONPATH="src"
@@ -163,7 +177,7 @@ python -m market_lab fetch-category --category geopolitics --resolved-after 2025
 python -m market_lab anomaly-trades --category geopolitics --database data --minimum-dollars 100 --max-entry-price 0.95
 ```
 
-Maintainers: `python scripts/split_geopolitics_for_github.py` then `python scripts/pack_geopolitics_release.py`, then upload `dist/geopolitics-release/*` to the release.
+Maintainers: `python scripts/split_geopolitics_for_github.py`, then `python scripts/pack_geopolitics_release.py`, then upload `dist/geopolitics-release/*` to the release. The packed tarballs stay out of git.
 
 ## Safety boundary
 

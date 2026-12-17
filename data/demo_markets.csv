@@ -1,0 +1,4 @@
+market_id,question,outcome,resolution,resolved_at
+m1,Will event A happen?,yes,1,2026-01-10T00:00:00+00:00
+m2,Will event B happen?,yes,0,2026-01-11T00:00:00+00:00
+m3,Will event C happen?,yes,1,2026-01-12T00:00:00+00:00

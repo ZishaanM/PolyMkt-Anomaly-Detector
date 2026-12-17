@@ -1,11 +1,13 @@
-"""Split geopolitics market DBs over the GitHub 100MB limit into ~95MB parts.
+"""Split geopolitics market DBs over GitHub's 100MB file limit into ~95MB parts.
 
-Leaves small .sqlite3 files intact. For each oversized DB:
+The parts go into the release tarball from pack_geopolitics_release.py.
+For each oversized DB:
   foo.sqlite3 -> foo.sqlite3.part000, foo.sqlite3.part001, ...
-and removes the original foo.sqlite3 (reassemble with assemble_geopolitics_parts.py).
+and the original foo.sqlite3 is removed (reassemble with assemble_geopolitics_parts.py).
 
-Also writes data/geopolitics/markets/.gitignore listing those DB names so a
-local reassemble does not get re-committed.
+Also writes data/geopolitics/markets/.gitignore naming those databases, so a
+reassembled file sitting next to its part files is not added by mistake.
+Market databases are not committed; see the Data section of the README.
 """
 
 from __future__ import annotations
