@@ -20,6 +20,7 @@ from .paper import create_paper_ledger_trade, settle_paper_trade, simulate_delay
 from .quality import audit_data
 from .sources import JsonClient, PolymarketSource, RawCapture
 from .storage import Repository
+from .present import serve_presentation
 from .web import serve
 
 
@@ -710,6 +711,10 @@ def main() -> None:
     dashboard_command.add_argument("--host", default="127.0.0.1")
     dashboard_command.add_argument("--port", type=int, default=8765)
     dashboard_command.set_defaults(func=lambda args: serve(str(args.database), str(args.log), args.host, args.port))
+    present_command = subparsers.add_parser("present", help="Open the local experiment demo in a browser")
+    present_command.add_argument("--host", default="127.0.0.1")
+    present_command.add_argument("--port", type=int, default=8766)
+    present_command.set_defaults(func=lambda args: serve_presentation(args.host, args.port))
     anomaly_command = subparsers.add_parser(
         "anomaly-trades",
         help="Rank unusual purchases with an Isolation Forest, a Gaussian mixture, a statistics-only score, and a majority vote",

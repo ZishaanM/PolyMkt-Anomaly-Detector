@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anomaly Detector · experiment demo</title>
+<link rel="stylesheet" href="styles.css?v=9">
+</head>
+<body>
+<div class="topbar">
+  <a class="brand" href="#top"><span class="mark"></span>Anomaly Detector</a>
+  <nav id="nav">
+    <a href="#data">Data</a>
+    <a href="#named"><i>1</i>Named wallets</a>
+    <a href="#unusual"><i>2</i>Unusual purchases</a>
+    <a href="#lead"><i>3</i>Volume &amp; price</a>
+    <a href="#limits">Takeaways</a>
+  </nav>
+  <button type="button" id="walk">Walk through</button>
+</div>
+<p class="status" id="status">Loading the saved result files…</p>
+
+<main>
+<header class="hero slide" id="top" data-label="Opening">
+  <div class="eyebrow">Polymarket · resolved markets · saved results only</div>
+  <h1>Catching <em>anomalies</em> in prediction markets</h1>
+  <p class="lede">Three experiments. Every number comes from a saved result file. Weak results stay weak.</p>
+  <div class="markets">
+    <a class="market" href="#named">
+      <span class="tag">Experiment 1</span>
+      <h3>Can a model recognize named wallets?</h3>
+      <div class="outcomes">
+        <div class="outcome up"><span>Wallets it trained on</span><b id="card-train">—</b><small>ROC-AUC</small></div>
+        <div class="outcome down"><span>Wallets it never saw</span><b id="card-test">—</b><small>ROC-AUC · chance 0.5</small></div>
+      </div>
+      <p class="verdict"><span class="pill down">Weak on unseen wallets</span></p>
+    </a>
+    <a class="market" href="#unusual">
+      <span class="tag">Experiment 2</span>
+      <h3>Do unusual-purchase scores surface them?</h3>
+      <div class="outcomes">
+        <div class="outcome up"><span>Ranking, consensus</span><b id="card-auc">—</b><small>ROC-AUC · chance 0.5</small></div>
+        <div class="outcome down"><span>Named in top 1,000</span><b id="card-hits">—</b><small>of 1,000 consensus flags</small></div>
+      </div>
+      <p class="verdict"><span class="pill mid">Some signal, poor precision</span></p>
+    </a>
+    <a class="market" href="#lead">
+      <span class="tag">Experiment 3</span>
+      <h3>Do flags come before a surge or a price jump?</h3>
+      <div class="outcomes">
+        <div class="outcome" id="card-price-box"><span>Lead a price jump</span><b id="card-price">—</b><small>categories</small></div>
+        <div class="outcome" id="card-volume-box"><span>Lead a volume surge</span><b id="card-volume">—</b><small>categories</small></div>
+      </div>
+      <p class="verdict"><span class="pill mid">Mixed</span><span class="fine">consensus flags · p &lt; 0.05</span></p>
+    </a>
+  </div>
+  <p class="hint">Walk through shows one result per screen. Arrow keys move.</p>
+</header>
+
+<section class="slide" id="data" data-label="The data">
+  <div class="sec-head">
+    <span class="badge">D</span>
+    <div><h2>The data</h2><p class="sub">Every fill in resolved markets, losers included.</p></div>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><b id="market-count">—</b><span>markets</span></div>
+    <div class="kpi"><b id="fill-count">—</b><span>buy fills</span></div>
+    <div class="kpi"><b id="scored-count">—</b><span>purchases scored</span></div>
+    <div class="kpi flag"><b id="flag-count">—</b><span>consensus flags</span></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h4>Scored purchases by category</h4><div class="chart" id="corpus-chart"></div></div>
+    <div class="card">
+      <h4>Rules</h4>
+      <dl class="spec one">
+        <div><dt>Sampling</dt><dd>By resolved market, not by winning wallet</dd></div>
+        <div><dt>Scored if</dt><dd>Cost ≥ $500, or ≥ $100 with a ≥ $5,000 payout</dd></div>
+        <div><dt>Left out</dt><dd>First 24 hours of each event</dd></div>
+        <div><dt>Time</dt><dd>Fills to the second · detectors use 15-minute bins</dd></div>
+        <div><dt>Coverage</dt><dd>Economy and weather are partial pulls</dd></div>
+        <div><dt>Price gate</dt><dd>Buys at ≥ 95¢ dropped in the later named-wallet rerun only</dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="card"><div class="wrap"><table id="corpus"></table></div></div>
+  <p class="src">analysis/trade-anomalies-&lt;category&gt;-summary.json</p>
+</section>
+
+<section id="named">
+  <div class="slide" data-label="Named wallets">
+    <div class="sec-head">
+      <span class="badge">1</span>
+      <div><h2>Can a logistic model recognize named wallets?</h2><p class="sub">Train on some named wallets. Test on two it never saw.</p></div>
+      <span class="pill down">Weak on unseen wallets</span>
+    </div>
+    <dl class="spec three">
+      <div><dt>Labels</dt><dd>Purchases by a short list of public wallets. Hand-picked, not a legal finding.</dd></div>
+      <div><dt>Model</dt><dd>Robust scaler + logistic regression</dd></div>
+      <div><dt>Inputs</dt><dd>Known at the fill: size, price, time to end, recent volume and price, wallet history</dd></div>
+      <div><dt>Never inputs</dt><dd>Who won · any surge after the fill</dd></div>
+      <div><dt>Frozen test</dt><dd>ricosuave666/Rundeep · Fresh-Iran-0xEFD0</dd></div>
+      <div><dt>Status</dt><dd>Holdout <b id="signed">not signed off</b></dd></div>
+    </dl>
+    <div class="kpis">
+      <div class="kpi"><b id="holdout-train-auc">—</b><span>train ROC-AUC</span></div>
+      <div class="kpi flag"><b id="holdout-test-auc">—</b><span>test ROC-AUC · chance 0.5</span></div>
+      <div class="kpi"><b id="holdout-recall">—</b><span>held-out purchases caught at 0.5</span></div>
+      <div class="kpi"><b id="fisher-p">—</b><span>one-sided Fisher p, hits vs chance</span></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h4>Seen vs unseen wallets</h4><div class="chart" id="holdout-chart"></div></div>
+      <div class="card">
+        <h4>At the 0.5 cutoff</h4>
+        <div class="dots" id="caught-dots"></div>
+        <p class="cap" id="caught-cap"></p>
+        <div class="dots" id="alarm-dots"></div>
+        <p class="cap" id="alarm-cap"></p>
+        <ul class="points">
+          <li>Balanced accuracy <b id="holdout-train-ba">—</b> train → <b id="holdout-test-ba">—</b> test</li>
+          <li>Raw accuracy <b id="holdout-acc">—</b> is high because most rows are negatives</li>
+          <li>Mean score <b id="score-pos">—</b> held-out vs <b id="score-neg">—</b> others</li>
+        </ul>
+      </div>
+    </div>
+    <p class="src">analysis/insider-logit-holdout-result.json</p>
+  </div>
+
+  <div class="slide" data-label="Three models">
+    <div class="sub-head"><h3>Same frozen rows, three models</h3><p class="sub">SMOTE refit. Test wallets, their events, and their markets removed from training.</p></div>
+    <div class="grid2">
+      <div class="card"><h4>ROC-AUC, train vs test</h4><div class="chart" id="compare-chart"></div></div>
+      <div class="card">
+        <h4>Read it as</h4>
+        <ul class="points" id="compare-points"></ul>
+        <p class="note">Tuned cutoff is picked on training rows only.</p>
+      </div>
+    </div>
+    <div class="card"><div class="wrap"><table id="compare"></table></div></div>
+    <p class="src">analysis/insider-model-compare.json</p>
+  </div>
+
+  <div class="slide" data-label="Regularization">
+    <div class="sub-head"><h3>Regularization and extra features</h3><p class="sub">Picked on the other named wallets. The frozen test was not used to choose.</p></div>
+    <p class="note">Different test rows. The price gate removed <b id="dropped-pos">—</b> positives and <b id="dropped-neg">—</b> negatives, leaving <b id="improve-n-pos">—</b> / <b id="improve-n-neg">—</b>. Not comparable with the 0.587 above.</p>
+    <div class="grid2">
+      <div class="card"><h4>Validation vs frozen test</h4><div class="chart" id="improve-chart"></div></div>
+      <div class="card">
+        <h4>Read it as</h4>
+        <ul class="points">
+          <li>Feature search kept <b id="feature-pick">—</b></li>
+          <li>Best frozen-test ROC-AUC: <b id="improve-best">—</b></li>
+          <li>Hits at 0.5: <b id="improve-hits">—</b> for every setting</li>
+          <li>Validation stays high where the frozen test fails. It does not predict a new wallet.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card"><div class="wrap"><table id="improve"></table></div></div>
+    <p class="src">analysis/insider-logit-improve.json</p>
+  </div>
+
+  <div class="slide" data-label="False alarms">
+    <div class="sub-head"><h3>What the false alarms were</h3><p class="sub">Regularized model, 0.5 cutoff. Purchases flagged that are not from a named wallet.</p></div>
+    <div class="kpis">
+      <div class="kpi flag"><b id="fp-count">—</b><span>false alarms</span></div>
+      <div class="kpi"><b id="fp-wallets">—</b><span>wallets</span></div>
+      <div class="kpi"><b id="fp-cheap">—</b><span>driven mostly by a cheap price</span></div>
+      <div class="kpi"><b id="fp-wins">—</b><span>later won · hindsight</span></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h4>How long a shot, by group</h4><div class="chart" id="longshot-chart"></div></div>
+      <div class="card">
+        <h4>Read it as</h4>
+        <ul class="points">
+          <li>Caught purchases and false alarms are about equally long shots</li>
+          <li>Missed purchases are priced like ordinary ones</li>
+          <li>The model is responding to a cheap contract</li>
+          <li>Mean log prior trades: <span id="prior-trades">—</span></li>
+          <li>A win is hindsight. It does not make a wallet a named wallet.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card"><div class="wrap tall"><table id="fp"></table></div></div>
+    <p class="src">analysis/insider-logit-fp-why.json</p>
+  </div>
+
+  <div class="slide" data-label="Coefficients">
+    <div class="sub-head"><h3>What the model weighs</h3><p class="sub">Coefficients of the original C = 1 holdout fit, on scaled features.</p></div>
+    <div class="card"><div class="chart" id="coef-chart"></div></div>
+    <p class="note">longshotness = −log(entry price). A cheaper contract scores higher.</p>
+    <p class="src">analysis/insider-logit-holdout-result.json</p>
+  </div>
+</section>
+
+<section id="unusual">
+  <div class="slide" data-label="Unusual purchases">
+    <div class="sec-head">
+      <span class="badge">2</span>
+      <div><h2>Do unsupervised scores find the same wallets?</h2><p class="sub">No labels. Do the named purchases rank near the top anyway?</p></div>
+      <span class="pill mid">Some signal, poor precision</span>
+    </div>
+    <dl class="spec">
+      <div><dt>Scores</dt><dd>Isolation Forest · Gaussian mixture · percentile score · majority vote</dd></div>
+      <div><dt>Flag rule</dt><dd>Top 1% each · consensus = 2 of 3</dd></div>
+      <div><dt>Rows</dt><dd><b id="gold-n">—</b> purchases · <b id="gold-pos">—</b> from named wallets (<b id="gold-rate">—</b>)</dd></div>
+      <div><dt>Careful</dt><dd>Not the same rows as the category summaries or the 1,641,787-row logistic report</dd></div>
+    </dl>
+    <div class="grid2">
+      <div class="card"><h4>Ranking skill, ROC-AUC</h4><div class="chart" id="gold-chart"></div></div>
+      <div class="card">
+        <h4>Read it as</h4>
+        <ul class="points">
+          <li>Above 0.5: the scores carry some signal</li>
+          <li>The top of every list is almost entirely other purchases</li>
+          <li>A rare label lets both be true at once</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card">
+      <h4>Named purchases in each score's top 1,000 flags</h4>
+      <div id="gold-strips"></div>
+      <p class="cap">Each dot is one flagged purchase. Lit dots are counts, not rank positions.</p>
+    </div>
+    <div class="card"><div class="wrap"><table id="gold-rank"></table></div></div>
+    <p class="src">analysis/insider-stats-ranking-metrics.json</p>
+  </div>
+
+  <div class="slide" data-label="Held-out events">
+    <div class="sub-head"><h3>Flag rate on held-out events</h3><p class="sub">One fifth of events held out of the fit. A top-1% rule should still flag about 1%.</p></div>
+    <div class="grid2">
+      <div class="card"><h4>Share of held-out trades flagged</h4><div class="chart" id="rates-chart"></div></div>
+      <div class="card"><div class="wrap"><table id="holdout-rates"></table></div></div>
+    </div>
+    <p class="src">validation.event_holdout in each category summary</p>
+  </div>
+
+  <div class="slide" data-label="Underdog book">
+    <div class="sub-head"><h3>Underdog book, after the fact</h3><p class="sub">Did flagged underdogs win more often than their prices implied?</p></div>
+    <div class="grid2">
+      <div class="card"><h4>Consensus flags: wins vs wins implied by price</h4><div class="chart" id="underdog-chart"></div></div>
+      <div class="card">
+        <h4>Read it as</h4>
+        <ul class="points">
+          <li>Hindsight only. Not a model input.</li>
+          <li>Implied wins = sum of entry prices</li>
+          <li>A bar above its grey neighbour won more than the price implied</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card"><div class="wrap"><table id="underdog"></table></div></div>
+    <p class="src">underdog_record in each category summary</p>
+  </div>
+</section>
+
+<section class="slide" id="lead" data-label="Volume and price">
+  <div class="sec-head">
+    <span class="badge">3</span>
+    <div><h2>Do flags come before a surge or a price jump?</h2><p class="sub">Flagged purchases against matched purchases, next 24 hours.</p></div>
+    <span class="pill mid">Mixed</span>
+  </div>
+  <dl class="spec">
+    <div><dt>Outcome</dt><dd>The later surge or jump. Never an input.</dd></div>
+    <div><dt>Matched on</dt><dd>Same event · same dollar-size band · same hours-to-end band</dd></div>
+    <div><dt>Test</dt><dd>2,000 draws · small p = flags lead more often than matches</dd></div>
+    <div><dt>Careful</dt><dd>60 tests on this screen, no multiple-comparison correction</dd></div>
+  </dl>
+  <div class="grid2">
+    <div class="card">
+      <h4>Categories where flags lead, of <span id="lead-n">5</span></h4>
+      <div class="wrap"><table id="lead-matrix"></table></div>
+      <p class="cap">Counted at p &lt; 0.05.</p>
+    </div>
+    <div class="card">
+      <div class="controls" id="lead-controls">
+        <button type="button" data-kind="favorable_price_jump" aria-pressed="true">Price jump</button>
+        <button type="button" data-kind="event_volume_spike" aria-pressed="false">Event volume</button>
+        <button type="button" data-kind="market_volume_spike" aria-pressed="false">Market volume</button>
+      </div>
+      <h4 id="lead-title">Favorable price jump within 24 hours</h4>
+      <div class="chart" id="lead-chart"></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="wrap"><table id="lead-table"></table></div>
+    <p class="cap">Flagged rate vs matched rate. Highlighted cells have p &lt; 0.05.</p>
+  </div>
+  <p class="src">validation.lead_time_within_24h in each category summary</p>
+</section>
+
+<section class="slide" id="limits" data-label="Takeaways">
+  <div class="sec-head">
+    <span class="badge">T</span>
+    <div><h2>Takeaways</h2><p class="sub">What the three results say together.</p></div>
+  </div>
+  <div class="takes">
+    <div class="take"><span class="tag">1 · Named wallets</span><p>Fits the wallets it trained on. Near chance on two it never saw. Its alarms are mostly cheap contracts bought by other people.</p></div>
+    <div class="take"><span class="tag">2 · Unusual purchases</span><p>Ranks named purchases above average. The top of the list is still almost entirely other purchases.</p></div>
+    <div class="take"><span class="tag">3 · Volume &amp; price</span><p>Consensus flags lead a price jump in <b id="take-price">—</b> categories and an event-volume surge in <b id="take-volume">—</b>. The percentile score alone: <b id="take-stat-price">—</b> and <b id="take-stat-volume">—</b>.</p></div>
+  </div>
+  <div class="card">
+    <h4>Keep in mind</h4>
+    <ul class="points">
+      <li>Row counts differ by run: <b id="take-summaries">—</b> in the category summaries, <b id="take-ranking">—</b> in the ranking check, <b id="take-logit">—</b> in the older logistic report. Different experiments, not one table.</li>
+      <li>The holdout file is marked <b id="take-signed">—</b>.</li>
+      <li>Labels are a hand-picked public set, not a legal finding.</li>
+      <li>Economy and weather are partial pulls.</li>
+      <li>Wins, surges, and jumps are hindsight. None is a model input.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>Analysis only · no trading · no orders · public data</footer>
+
+<div id="speaker-bar" hidden>
+  <div id="speaker-progress"><i></i></div>
+  <button type="button" id="speaker-prev">← Previous</button>
+  <span id="speaker-pos"></span>
+  <button type="button" id="speaker-next">Next →</button>
+  <button type="button" id="speaker-exit">Full page</button>
+</div>
+<script src="app.js?v=12"></script>
+</body>
+</html>
