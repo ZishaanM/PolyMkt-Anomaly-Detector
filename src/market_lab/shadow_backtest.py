@@ -374,29 +374,24 @@ def _remember(names: dict[str, str], batch: dict[str, str]) -> None:
             names[wallet] = name
 
 
-def _open_events(path: Path) -> sqlite3.Connection:
-    connection = sqlite3.connect(path)
-    connection.execute("PRAGMA journal_mode=OFF")
-    connection.execute("PRAGMA synchronous=OFF")
-    connection.execute("CREATE TABLE activity (hour INTEGER, wallet INTEGER, fills INTEGER, volume REAL)")
-    connection.execute("CREATE TABLE resolution (hour INTEGER, wallet INTEGER, profit REAL, wins INTEGER, positions INTEGER)")
-    return connection
-
-
-def _fetch_grouped(connection: sqlite3.Connection, query: str, dtype: np.dtype) -> np.ndarray:
-    cursor = connection.execute(query)
-    parts: list[np.ndarray] = []
-    while True:
-        rows = cursor.fetchmany(250000)
-        if not rows:
-            break
-        part = np.empty(len(rows), dtype=dtype)
-        for index, row in enumerate(rows):
-            part[index] = row
-        parts.append(part)
-    if not parts:
+def _cat(paths: list[Path], dtype: np.dtype) -> np.ndarray:
+    if not paths:
         return _empty(dtype)
-    return np.concatenate(parts) if len(parts) > 1 else parts[0]
+    total = 0
+    for path in paths:
+        mapped = np.load(path, mmap_mode="r")
+        total += int(mapped.shape[0])
+        del mapped
+    stacked = np.empty(total, dtype=dtype)
+    offset = 0
+    for path in paths:
+        array = np.load(path)
+        count = len(array)
+        stacked[offset:offset + count] = array
+        offset += count
+        del array
+        path.unlink(missing_ok=True)
+    return stacked
 
 
 def scan_markets(root: Path, cache: Path, categories: tuple[str, ...], interval_hours: int, workers: int) -> dict:
@@ -406,10 +401,11 @@ def scan_markets(root: Path, cache: Path, categories: tuple[str, ...], interval_
     market_ids: dict[str, int] = {}
     market_list: list[str] = []
     buy_paths: list[Path] = []
+    activity_paths: list[Path] = []
+    resolution_paths: list[Path] = []
     errors = 0
     markets = 0
     chunk = 0
-    events = _open_events(cache / "events.sqlite3")
 
     def intern(wallet: str) -> int:
         slot = wallet_ids.get(wallet)
@@ -427,55 +423,44 @@ def scan_markets(root: Path, cache: Path, categories: tuple[str, ...], interval_
             market_list.append(market_id)
         return slot
 
-    try:
-        for category in categories:
-            files = [str(path) for path in (root / category / "markets").glob("*.sqlite3")]
-            markets += len(files)
-            print(f"{category}: {len(files)} files", flush=True)
-            batches = [files[index:index + 100] for index in range(0, len(files), 100)]
-            done = 0
-            with ThreadPoolExecutor(max_workers=workers) as pool:
-                futures = [pool.submit(_scan_batch, batch, interval_hours) for batch in batches]
-                for future in as_completed(futures):
-                    activity, buys, resolutions, batch_names, batch_errors = future.result()
-                    errors += batch_errors
-                    _remember(names, batch_names)
-                    if activity:
-                        events.executemany(
-                            "INSERT INTO activity VALUES (?,?,?,?)",
-                            ((hour, intern(wallet), int(fills), float(volume)) for wallet, hour, fills, volume in activity),
-                        )
-                    if resolutions:
-                        events.executemany(
-                            "INSERT INTO resolution VALUES (?,?,?,?,?)",
-                            (
-                                (hour, intern(wallet), float(profit), int(won), 1)
-                                for wallet, hour, profit, won in resolutions
-                            ),
-                        )
-                    if buys:
-                        array = _pack_buys(buys, intern, market_of)
-                        path = cache / f"buys_{chunk:05d}.npy"
-                        np.save(path, array)
-                        buy_paths.append(path)
-                    events.commit()
-                    chunk += 1
-                    done += 1
-                    if done % 5 == 0 or done == len(batches):
-                        print(f"{category}: {min(done * 100, len(files))}/{len(files)} files", flush=True)
-        print("Summing hourly wallet records", flush=True)
-        activity_rows = _fetch_grouped(
-            events,
-            "SELECT hour, wallet, SUM(fills), SUM(volume) FROM activity GROUP BY hour, wallet",
-            ACTIVITY,
-        )
-        resolution_rows = _fetch_grouped(
-            events,
-            "SELECT hour, wallet, SUM(profit), SUM(wins), SUM(positions) FROM resolution GROUP BY hour, wallet",
-            RESOLUTION,
-        )
-    finally:
-        events.close()
+    for category in categories:
+        files = [str(path) for path in (root / category / "markets").glob("*.sqlite3")]
+        markets += len(files)
+        print(f"{category}: {len(files)} files", flush=True)
+        batches = [files[index:index + 100] for index in range(0, len(files), 100)]
+        done = 0
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            futures = [pool.submit(_scan_batch, batch, interval_hours) for batch in batches]
+            for future in as_completed(futures):
+                activity, buys, resolutions, batch_names, batch_errors = future.result()
+                errors += batch_errors
+                _remember(names, batch_names)
+                if activity:
+                    array = np.empty(len(activity), dtype=ACTIVITY)
+                    for index, (wallet, hour, fills, volume) in enumerate(activity):
+                        array[index] = (hour, intern(wallet), fills, volume)
+                    path = cache / f"activity_{chunk:05d}.npy"
+                    np.save(path, array)
+                    activity_paths.append(path)
+                if resolutions:
+                    array = np.empty(len(resolutions), dtype=RESOLUTION)
+                    for index, (wallet, hour, profit, won) in enumerate(resolutions):
+                        array[index] = (hour, intern(wallet), profit, won, 1)
+                    path = cache / f"resolution_{chunk:05d}.npy"
+                    np.save(path, array)
+                    resolution_paths.append(path)
+                if buys:
+                    array = _pack_buys(buys, intern, market_of)
+                    path = cache / f"buys_{chunk:05d}.npy"
+                    np.save(path, array)
+                    buy_paths.append(path)
+                chunk += 1
+                done += 1
+                if done % 5 == 0 or done == len(batches):
+                    print(f"{category}: {min(done * 100, len(files))}/{len(files)} files", flush=True)
+    print("Loading hourly records", flush=True)
+    activity_rows = _cat(activity_paths, ACTIVITY)
+    resolution_rows = _cat(resolution_paths, RESOLUTION)
     return {
         "wallets": wallet_list,
         "names": names,
