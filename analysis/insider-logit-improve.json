@@ -1,0 +1,317 @@
+{
+  "selection": "Highest mean leave-one-training-wallet-out ROC-AUC. Frozen test rows were not used to choose.",
+  "frozen_rows_dropped": {
+    "positives": 6,
+    "negatives": 320
+  },
+  "validation_negatives": 750,
+  "training_wallets": [
+    "nothingeverhappens911",
+    "Bubblemaps-linked",
+    "Skoobidoobnj"
+  ],
+  "grid": [
+    {
+      "features": "baseline",
+      "penalty": "l2",
+      "C": 0.001,
+      "val_roc_auc": 0.9571,
+      "val_balanced_accuracy": 0.9101,
+      "folds": 3
+    },
+    {
+      "features": "baseline",
+      "penalty": "l2",
+      "C": 0.01,
+      "val_roc_auc": 0.9545,
+      "val_balanced_accuracy": 0.9009,
+      "folds": 3
+    },
+    {
+      "features": "baseline",
+      "penalty": "l2",
+      "C": 0.1,
+      "val_roc_auc": 0.9522,
+      "val_balanced_accuracy": 0.9018,
+      "folds": 3
+    },
+    {
+      "features": "baseline",
+      "penalty": "l2",
+      "C": 1.0,
+      "val_roc_auc": 0.9374,
+      "val_balanced_accuracy": 0.8744,
+      "folds": 3
+    },
+    {
+      "features": "baseline",
+      "penalty": "l2",
+      "C": 10.0,
+      "val_roc_auc": 0.8885,
+      "val_balanced_accuracy": 0.7821,
+      "folds": 3
+    },
+    {
+      "features": "baseline",
+      "penalty": "l2",
+      "C": 100.0,
+      "val_roc_auc": 0.8174,
+      "val_balanced_accuracy": 0.7553,
+      "folds": 3
+    },
+    {
+      "features": "baseline",
+      "penalty": "l1",
+      "C": 0.01,
+      "val_roc_auc": 0.9507,
+      "val_balanced_accuracy": 0.8807,
+      "folds": 3
+    },
+    {
+      "features": "baseline",
+      "penalty": "l1",
+      "C": 0.1,
+      "val_roc_auc": 0.9432,
+      "val_balanced_accuracy": 0.8627,
+      "folds": 3
+    },
+    {
+      "features": "baseline",
+      "penalty": "l1",
+      "C": 1.0,
+      "val_roc_auc": 0.8868,
+      "val_balanced_accuracy": 0.8086,
+      "folds": 3
+    },
+    {
+      "features": "interactions",
+      "penalty": "l2",
+      "C": 0.001,
+      "val_roc_auc": 0.9434,
+      "val_balanced_accuracy": 0.8445,
+      "folds": 3
+    },
+    {
+      "features": "interactions",
+      "penalty": "l2",
+      "C": 0.01,
+      "val_roc_auc": 0.944,
+      "val_balanced_accuracy": 0.8465,
+      "folds": 3
+    },
+    {
+      "features": "interactions",
+      "penalty": "l2",
+      "C": 0.1,
+      "val_roc_auc": 0.9327,
+      "val_balanced_accuracy": 0.87,
+      "folds": 3
+    },
+    {
+      "features": "interactions",
+      "penalty": "l2",
+      "C": 1.0,
+      "val_roc_auc": 0.9035,
+      "val_balanced_accuracy": 0.7878,
+      "folds": 3
+    },
+    {
+      "features": "interactions",
+      "penalty": "l2",
+      "C": 10.0,
+      "val_roc_auc": 0.8399,
+      "val_balanced_accuracy": 0.7554,
+      "folds": 3
+    },
+    {
+      "features": "interactions",
+      "penalty": "l2",
+      "C": 100.0,
+      "val_roc_auc": 0.7553,
+      "val_balanced_accuracy": 0.7275,
+      "folds": 3
+    },
+    {
+      "features": "squares",
+      "penalty": "l2",
+      "C": 0.001,
+      "val_roc_auc": 0.9246,
+      "val_balanced_accuracy": 0.857,
+      "folds": 3
+    },
+    {
+      "features": "squares",
+      "penalty": "l2",
+      "C": 0.01,
+      "val_roc_auc": 0.9371,
+      "val_balanced_accuracy": 0.8521,
+      "folds": 3
+    },
+    {
+      "features": "squares",
+      "penalty": "l2",
+      "C": 0.1,
+      "val_roc_auc": 0.9421,
+      "val_balanced_accuracy": 0.8568,
+      "folds": 3
+    },
+    {
+      "features": "squares",
+      "penalty": "l2",
+      "C": 1.0,
+      "val_roc_auc": 0.9302,
+      "val_balanced_accuracy": 0.8082,
+      "folds": 3
+    },
+    {
+      "features": "squares",
+      "penalty": "l2",
+      "C": 10.0,
+      "val_roc_auc": 0.8772,
+      "val_balanced_accuracy": 0.7806,
+      "folds": 3
+    },
+    {
+      "features": "squares",
+      "penalty": "l2",
+      "C": 100.0,
+      "val_roc_auc": 0.8172,
+      "val_balanced_accuracy": 0.7304,
+      "folds": 3
+    },
+    {
+      "features": "combined",
+      "penalty": "l2",
+      "C": 0.001,
+      "val_roc_auc": 0.9381,
+      "val_balanced_accuracy": 0.8285,
+      "folds": 3
+    },
+    {
+      "features": "combined",
+      "penalty": "l2",
+      "C": 0.01,
+      "val_roc_auc": 0.9374,
+      "val_balanced_accuracy": 0.8186,
+      "folds": 3
+    },
+    {
+      "features": "combined",
+      "penalty": "l2",
+      "C": 0.1,
+      "val_roc_auc": 0.9221,
+      "val_balanced_accuracy": 0.8275,
+      "folds": 3
+    },
+    {
+      "features": "combined",
+      "penalty": "l2",
+      "C": 1.0,
+      "val_roc_auc": 0.8936,
+      "val_balanced_accuracy": 0.77,
+      "folds": 3
+    },
+    {
+      "features": "combined",
+      "penalty": "l2",
+      "C": 10.0,
+      "val_roc_auc": 0.849,
+      "val_balanced_accuracy": 0.7455,
+      "folds": 3
+    },
+    {
+      "features": "combined",
+      "penalty": "l2",
+      "C": 100.0,
+      "val_roc_auc": 0.8079,
+      "val_balanced_accuracy": 0.73,
+      "folds": 3
+    }
+  ],
+  "selected": {
+    "default": {
+      "features": "baseline",
+      "penalty": "l2",
+      "C": 1.0,
+      "val_roc_auc": 0.9374,
+      "val_balanced_accuracy": 0.8744,
+      "folds": 3,
+      "test": {
+        "balanced_accuracy": 0.5375,
+        "roc_auc": 0.4865,
+        "recall": 0.125,
+        "precision": 0.2812,
+        "tp": 9,
+        "fp": 23,
+        "tn": 437,
+        "fn": 63,
+        "n_pos": 72,
+        "n_neg": 460
+      },
+      "n_features": 12
+    },
+    "regularization": {
+      "features": "baseline",
+      "penalty": "l2",
+      "C": 0.001,
+      "val_roc_auc": 0.9571,
+      "val_balanced_accuracy": 0.9101,
+      "folds": 3,
+      "test": {
+        "balanced_accuracy": 0.5332,
+        "roc_auc": 0.6034,
+        "recall": 0.125,
+        "precision": 0.25,
+        "tp": 9,
+        "fp": 27,
+        "tn": 433,
+        "fn": 63,
+        "n_pos": 72,
+        "n_neg": 460
+      },
+      "n_features": 12
+    },
+    "feature_engineering": {
+      "features": "baseline",
+      "penalty": "l2",
+      "C": 1.0,
+      "val_roc_auc": 0.9374,
+      "val_balanced_accuracy": 0.8744,
+      "folds": 3,
+      "test": {
+        "balanced_accuracy": 0.5375,
+        "roc_auc": 0.4865,
+        "recall": 0.125,
+        "precision": 0.2812,
+        "tp": 9,
+        "fp": 23,
+        "tn": 437,
+        "fn": 63,
+        "n_pos": 72,
+        "n_neg": 460
+      },
+      "n_features": 12
+    },
+    "combination": {
+      "features": "interactions",
+      "penalty": "l2",
+      "C": 0.01,
+      "val_roc_auc": 0.944,
+      "val_balanced_accuracy": 0.8465,
+      "folds": 3,
+      "test": {
+        "balanced_accuracy": 0.5332,
+        "roc_auc": 0.5373,
+        "recall": 0.125,
+        "precision": 0.25,
+        "tp": 9,
+        "fp": 27,
+        "tn": 433,
+        "fn": 63,
+        "n_pos": 72,
+        "n_neg": 460
+      },
+      "n_features": 17
+    }
+  }
+}

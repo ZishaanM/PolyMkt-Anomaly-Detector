@@ -1,0 +1,1559 @@
+{
+  "model": "RobustScaler + LogisticRegression L2 C=0.001, class_weight=balanced",
+  "threshold": 0.5,
+  "intercept": -0.1466,
+  "coefficients": [
+    {
+      "feature": "longshotness",
+      "coef": 0.1967
+    },
+    {
+      "feature": "log_relative_size",
+      "coef": -0.075
+    },
+    {
+      "feature": "log_trailing_active_wallets",
+      "coef": 0.0573
+    },
+    {
+      "feature": "log_wallet_amount_ratio",
+      "coef": 0.0419
+    },
+    {
+      "feature": "log_hours_to_scheduled_end",
+      "coef": -0.0389
+    },
+    {
+      "feature": "log_pre_volume_surge",
+      "coef": 0.0372
+    },
+    {
+      "feature": "log_market_age_hours",
+      "coef": -0.0344
+    },
+    {
+      "feature": "pre_price_move",
+      "coef": 0.0312
+    },
+    {
+      "feature": "log_event_markets",
+      "coef": 0.0258
+    },
+    {
+      "feature": "log_market_amount_ratio",
+      "coef": -0.0174
+    },
+    {
+      "feature": "log_wallet_prior_trades",
+      "coef": -0.0115
+    },
+    {
+      "feature": "log_dollars",
+      "coef": -0.0068
+    }
+  ],
+  "group_means_of_raw_features": {
+    "true_positive": {
+      "n": 9,
+      "log_dollars": 7.3452,
+      "longshotness": 1.4448,
+      "log_relative_size": 0.0013,
+      "log_hours_to_scheduled_end": 3.345,
+      "log_market_age_hours": 3.7962,
+      "log_pre_volume_surge": 0.5156,
+      "pre_price_move": 0.0273,
+      "log_trailing_active_wallets": 7.7142,
+      "log_wallet_prior_trades": 3.1341,
+      "log_wallet_amount_ratio": 2.2919,
+      "log_market_amount_ratio": 4.0398,
+      "log_event_markets": 2.6272
+    },
+    "false_positive": {
+      "n": 27,
+      "log_dollars": 6.0078,
+      "longshotness": 1.4779,
+      "log_relative_size": 0.0015,
+      "log_hours_to_scheduled_end": 3.1008,
+      "log_market_age_hours": 5.4917,
+      "log_pre_volume_surge": 0.5313,
+      "pre_price_move": 0.1419,
+      "log_trailing_active_wallets": 7.5032,
+      "log_wallet_prior_trades": 5.7425,
+      "log_wallet_amount_ratio": 2.4167,
+      "log_market_amount_ratio": 3.1701,
+      "log_event_markets": 2.1656
+    },
+    "true_negative": {
+      "n": 433,
+      "log_dollars": 5.9772,
+      "longshotness": 0.3001,
+      "log_relative_size": 0.0315,
+      "log_hours_to_scheduled_end": 5.4568,
+      "log_market_age_hours": 5.798,
+      "log_pre_volume_surge": 0.2407,
+      "pre_price_move": 0.0273,
+      "log_trailing_active_wallets": 6.391,
+      "log_wallet_prior_trades": 6.1904,
+      "log_wallet_amount_ratio": 2.324,
+      "log_market_amount_ratio": 3.3245,
+      "log_event_markets": 2.0152
+    },
+    "false_negative": {
+      "n": 63,
+      "log_dollars": 7.2401,
+      "longshotness": 0.3008,
+      "log_relative_size": 0.0028,
+      "log_hours_to_scheduled_end": 3.5226,
+      "log_market_age_hours": 5.0915,
+      "log_pre_volume_surge": 0.3778,
+      "pre_price_move": -0.0712,
+      "log_trailing_active_wallets": 7.2266,
+      "log_wallet_prior_trades": 3.776,
+      "log_wallet_amount_ratio": 1.1657,
+      "log_market_amount_ratio": 3.8996,
+      "log_event_markets": 2.7596
+    }
+  },
+  "false_positive_purchases": [
+    {
+      "rank": 0,
+      "dollars": 400.0,
+      "entry_price": 0.011,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.629556,
+      "percentile": null,
+      "timestamp": "2026-02-01T09:32:48+00:00",
+      "event_title": "US strikes Iran by...?",
+      "question": "US strikes Iran by February 1, 2026?",
+      "market_id": "0x8fcd8d30e559d75d1f1ac26fb61c118910d271a55ecce8e05367b1a6114bf20e",
+      "event_id": "event:114242",
+      "wallet": "0x0eafc20c32e3885f9dd7bd68c56484cad61b97e2",
+      "user_name": "0x0eAfC20c32E3885f9dD7bd68c56484CaD61B97E2-1769906322965",
+      "transaction": "0x3db6dced7d8978810ef706afec6dfe96ee30571dd835dc97e2a7fc4f057181ec",
+      "relative_size": 0.0001,
+      "longshotness": 4.5099,
+      "polymarket_event_url": "https://polymarket.com/event/event:114242",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.617,
+          "raw": 4.51
+        },
+        {
+          "feature": "log_hours_to_scheduled_end",
+          "contribution": 0.029,
+          "raw": 0.0
+        },
+        {
+          "feature": "log_trailing_active_wallets",
+          "contribution": 0.026,
+          "raw": 8.875
+        },
+        {
+          "feature": "log_market_age_hours",
+          "contribution": 0.018,
+          "raw": 4.097
+        }
+      ],
+      "log_odds": 0.53
+    },
+    {
+      "rank": 0,
+      "dollars": 225.6,
+      "entry_price": 0.012,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.590721,
+      "percentile": null,
+      "timestamp": "2026-05-11T05:51:55+00:00",
+      "event_title": "Mohammed bin Salman out as leader of Saudi Arabia by...?",
+      "question": "Will Mohammed bin Salman cease to be the de facto leader of Saudi Arabia by June 30, 2026?",
+      "market_id": "0x699a6fd285f914ca3c6c3cf97156594d323fa8a0503ec444caa9d45dc2a95fc0",
+      "event_id": "event:304701",
+      "wallet": "0xbdc8abf39513839ef3c1eb2aa98789f5a78edc1e",
+      "user_name": "ztrrtt",
+      "transaction": "0x093b212723294119fbcfabc352f645ebbc7a900670a2bffbb3b8e5b644e5f0b6",
+      "relative_size": 0.0005,
+      "longshotness": 4.4228,
+      "polymarket_event_url": "https://polymarket.com/event/event:304701",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.604,
+          "raw": 4.423
+        },
+        {
+          "feature": "log_market_amount_ratio",
+          "contribution": 0.007,
+          "raw": 1.94
+        },
+        {
+          "feature": "log_wallet_prior_trades",
+          "contribution": 0.005,
+          "raw": 2.944
+        },
+        {
+          "feature": "log_relative_size",
+          "contribution": 0.001,
+          "raw": 0.001
+        }
+      ],
+      "log_odds": 0.367
+    },
+    {
+      "rank": 0,
+      "dollars": 109.48,
+      "entry_price": 0.025,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.575086,
+      "percentile": null,
+      "timestamp": "2026-04-19T04:23:58+00:00",
+      "event_title": "Will China invade Taiwan by June 30, 2026?",
+      "question": "Will China invade Taiwan by June 30, 2026?",
+      "market_id": "0xa0b56d7e621c7cbcfa47fe1a9c24f3409e189180fd6bda55b7a8113129839afc",
+      "event_id": "event:107726",
+      "wallet": "0x84a520417371c3506ba5027386d83d8912358581",
+      "user_name": "Kenton807",
+      "transaction": "0xb82df613c2ce147101408641e22219f919c18168f7a15a395940926ed673b36d",
+      "relative_size": 0.0007,
+      "longshotness": 3.6889,
+      "polymarket_event_url": "https://polymarket.com/event/event:107726",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.498,
+          "raw": 3.689
+        },
+        {
+          "feature": "log_wallet_prior_trades",
+          "contribution": 0.009,
+          "raw": 0.693
+        },
+        {
+          "feature": "log_market_amount_ratio",
+          "contribution": 0.004,
+          "raw": 2.481
+        },
+        {
+          "feature": "log_dollars",
+          "contribution": 0.003,
+          "raw": 4.705
+        }
+      ],
+      "log_odds": 0.303
+    },
+    {
+      "rank": 0,
+      "dollars": 207.52,
+      "entry_price": 0.08,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.55324,
+      "percentile": null,
+      "timestamp": "2026-05-23T12:17:39+00:00",
+      "event_title": "US x Iran permanent peace deal by...?",
+      "question": "US x Iran permanent peace deal by May 26, 2026?",
+      "market_id": "0x421bc1929df1429cf2cb94f80c1ce6a3ed0d1f0b7a2749b9890075f94eb549e9",
+      "event_id": "event:357807",
+      "wallet": "0x048215305cbcf7cc790735bf00119551d75c6b0a",
+      "user_name": "dumbfuqLIQUIDITYprovider",
+      "transaction": "0xc76df3dad1b31ece61f466b473b2f65f6897972b53984c213fb3d5feceb5b058",
+      "relative_size": 0.0,
+      "longshotness": 2.5257,
+      "polymarket_event_url": "https://polymarket.com/event/event:357807",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.33,
+          "raw": 2.526
+        },
+        {
+          "feature": "log_market_age_hours",
+          "contribution": 0.021,
+          "raw": 3.784
+        },
+        {
+          "feature": "log_trailing_active_wallets",
+          "contribution": 0.016,
+          "raw": 8.134
+        },
+        {
+          "feature": "log_hours_to_scheduled_end",
+          "contribution": 0.009,
+          "raw": 4.106
+        }
+      ],
+      "log_odds": 0.214
+    },
+    {
+      "rank": 0,
+      "dollars": 1906.8,
+      "entry_price": 0.1363,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.544293,
+      "percentile": null,
+      "timestamp": "2026-06-11T20:28:40+00:00",
+      "event_title": "US announces new Iran agreement/ceasefire extension by...?",
+      "question": "US announces new Iran agreement/ceasefire extension by June 12?",
+      "market_id": "0x876047c0df88886ddbe468fe811bc75a667da45a552d798e626ecfc5c60d52d9",
+      "event_id": "event:517606",
+      "wallet": "0x162f6fff88a52864f2ecc9833e58089d5254798d",
+      "user_name": "Valen9",
+      "transaction": "0x7f10b35eda24ed9dd03570cc6b2196ca93617b3da09ba05521b7b61db95901a7",
+      "relative_size": 0.0014,
+      "longshotness": 1.9931,
+      "polymarket_event_url": "https://polymarket.com/event/event:517606",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.252,
+          "raw": 1.993
+        },
+        {
+          "feature": "log_wallet_amount_ratio",
+          "contribution": 0.038,
+          "raw": 5.023
+        },
+        {
+          "feature": "log_hours_to_scheduled_end",
+          "contribution": 0.029,
+          "raw": 0.0
+        },
+        {
+          "feature": "log_trailing_active_wallets",
+          "contribution": 0.012,
+          "raw": 7.816
+        }
+      ],
+      "log_odds": 0.178
+    },
+    {
+      "rank": 0,
+      "dollars": 140.69,
+      "entry_price": 0.236,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.525797,
+      "percentile": null,
+      "timestamp": "2026-06-12T01:49:30+00:00",
+      "event_title": "US announces new Iran agreement/ceasefire extension by...?",
+      "question": "US announces new Iran agreement/ceasefire extension by June 12?",
+      "market_id": "0x876047c0df88886ddbe468fe811bc75a667da45a552d798e626ecfc5c60d52d9",
+      "event_id": "event:517606",
+      "wallet": "0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7",
+      "user_name": "0xFc2F4f50ce2F6045d35558A5E2D8d4b2aC6610c7-1769097007451",
+      "transaction": "0x0a9495b7f2f9726e8a8582e88ecf3e0420b08adbaff4c99d969a2c60fdc617a3",
+      "relative_size": 0.0001,
+      "longshotness": 1.4439,
+      "polymarket_event_url": "https://polymarket.com/event/event:517606",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.173,
+          "raw": 1.444
+        },
+        {
+          "feature": "log_hours_to_scheduled_end",
+          "contribution": 0.029,
+          "raw": 0.0
+        },
+        {
+          "feature": "pre_price_move",
+          "contribution": 0.021,
+          "raw": 0.204
+        },
+        {
+          "feature": "log_trailing_active_wallets",
+          "contribution": 0.011,
+          "raw": 7.774
+        }
+      ],
+      "log_odds": 0.103
+    },
+    {
+      "rank": 0,
+      "dollars": 2000.0,
+      "entry_price": 0.19,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.524214,
+      "percentile": null,
+      "timestamp": "2026-03-07T22:07:47+00:00",
+      "event_title": "US forces enter Iran by..?",
+      "question": "US forces enter Iran by March 14?",
+      "market_id": "0x30a892ea01a40602dd58029243f165a97ce22dbfeabf427f86d705ae650fad4b",
+      "event_id": "event:158299",
+      "wallet": "0xe83816997c000207fbea6a8924c0d64fe5ec92fb",
+      "user_name": "Pnpnpnpn",
+      "transaction": "0x2a23a950e72877dcd1252b5bc603cb4fd592396a61a89fcfd200b92fd9e58455",
+      "relative_size": 0.0018,
+      "longshotness": 1.6607,
+      "polymarket_event_url": "https://polymarket.com/event/event:158299",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.204,
+          "raw": 1.661
+        },
+        {
+          "feature": "log_hours_to_scheduled_end",
+          "contribution": 0.029,
+          "raw": 0.0
+        },
+        {
+          "feature": "log_pre_volume_surge",
+          "contribution": 0.014,
+          "raw": 0.406
+        },
+        {
+          "feature": "log_trailing_active_wallets",
+          "contribution": 0.012,
+          "raw": 7.824
+        }
+      ],
+      "log_odds": 0.097
+    },
+    {
+      "rank": 0,
+      "dollars": 152.0,
+      "entry_price": 0.16,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.523135,
+      "percentile": null,
+      "timestamp": "2026-03-27T11:26:49+00:00",
+      "event_title": "US forces enter Iran by..?",
+      "question": "US forces enter Iran by March 31?",
+      "market_id": "0x306d10d4a4d51b41910dbc779ca00908bd917c131541c5c42bbbc736258d2d56",
+      "event_id": "event:158299",
+      "wallet": "0xa7d1ae08567d192db3c3cf1858c62c76dc8cb824",
+      "user_name": "Cinibengales",
+      "transaction": "0xec80e7c68db5829c65b2b69e51fcf437955bc57a859ab3004ac0ac1ac611e944",
+      "relative_size": 0.0001,
+      "longshotness": 1.8326,
+      "polymarket_event_url": "https://polymarket.com/event/event:158299",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.229,
+          "raw": 1.833
+        },
+        {
+          "feature": "log_trailing_active_wallets",
+          "contribution": 0.017,
+          "raw": 8.196
+        },
+        {
+          "feature": "log_wallet_amount_ratio",
+          "contribution": 0.008,
+          "raw": 2.785
+        },
+        {
+          "feature": "log_hours_to_scheduled_end",
+          "contribution": 0.007,
+          "raw": 4.449
+        }
+      ],
+      "log_odds": 0.093
+    },
+    {
+      "rank": 0,
+      "dollars": 434.55,
+      "entry_price": 0.6,
+      "won": true,
+      "won_before_surge": false,
+      "score": 0.520633,
+      "percentile": null,
+      "timestamp": "2026-02-28T10:05:41+00:00",
+      "event_title": "US strikes Iraq by February 28?",
+      "question": "US strikes Iraq by February 28?",
+      "market_id": "0x4b7cd1050a0c87baebe5e6008260d14b2a9d6d705cf7e7daac1be94ad5253b27",
+      "event_id": "event:197085",
+      "wallet": "0xf8a72ca42a0a5824cde2beee8df26faa8e1d6fa3",
+      "user_name": "CertifiedCRY",
+      "transaction": "0x427e36024bfb659fa941a31e65c8056f77f8a96e5ae811e1acb25d2cc2eaa268",
+      "relative_size": 0.0024,
+      "longshotness": 0.5108,
+      "polymarket_event_url": "https://polymarket.com/event/event:197085",
+      "top_contributions": [
+        {
+          "feature": "log_pre_volume_surge",
+          "contribution": 0.129,
+          "raw": 2.27
+        },
+        {
+          "feature": "pre_price_move",
+          "contribution": 0.073,
+          "raw": 0.68
+        },
+        {
+          "feature": "longshotness",
+          "contribution": 0.038,
+          "raw": 0.511
+        },
+        {
+          "feature": "log_hours_to_scheduled_end",
+          "contribution": 0.029,
+          "raw": 0.0
+        }
+      ],
+      "log_odds": 0.083
+    },
+    {
+      "rank": 0,
+      "dollars": 3285.27,
+      "entry_price": 0.3194,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.51833,
+      "percentile": null,
+      "timestamp": "2026-08-01T20:17:05+00:00",
+      "event_title": "Israel x Iran ceasefire continues through...?",
+      "question": "Israel x Iran ceasefire continues through August 2?",
+      "market_id": "0x93796dea2fe5dfc8da1a942448e6ab767d9bb3464a96ea3a527dfed0ef7bd958",
+      "event_id": "event:711714",
+      "wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
+      "user_name": "0xa7517ed74c6b07843946e0e69cad10a9fa94e05",
+      "transaction": "0xae8c87487e1ab9fadcd31a0d9d485caa56964c5086a883b6744be655b161cbea",
+      "relative_size": 0.0018,
+      "longshotness": 1.1414,
+      "polymarket_event_url": "https://polymarket.com/event/event:711714",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.129,
+          "raw": 1.141
+        },
+        {
+          "feature": "log_wallet_amount_ratio",
+          "contribution": 0.032,
+          "raw": 4.554
+        },
+        {
+          "feature": "pre_price_move",
+          "contribution": 0.022,
+          "raw": 0.212
+        },
+        {
+          "feature": "log_pre_volume_surge",
+          "contribution": 0.014,
+          "raw": 0.411
+        }
+      ],
+      "log_odds": 0.073
+    },
+    {
+      "rank": 0,
+      "dollars": 120.0,
+      "entry_price": 0.24,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.51785,
+      "percentile": null,
+      "timestamp": "2026-01-10T23:07:56+00:00",
+      "event_title": "Khamenei out as Supreme Leader of Iran by January 31?",
+      "question": "Khamenei out as Supreme Leader of Iran by January 31?",
+      "market_id": "0xa8b744720006da3c08b4dc8a61a5ce930542f550fcf8d27380ae898de636799d",
+      "event_id": "event:143573",
+      "wallet": "0x64e93f87d8a0c1b2cde6f20d71f211372a95eb4c",
+      "user_name": "oudine2",
+      "transaction": "0x9eb4ffa2bdb4619ccae13bd17307229ca94f63a1e580eea641ac34bfcb4f32df",
+      "relative_size": 0.0001,
+      "longshotness": 1.4271,
+      "polymarket_event_url": "https://polymarket.com/event/event:143573",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.171,
+          "raw": 1.427
+        },
+        {
+          "feature": "log_trailing_active_wallets",
+          "contribution": 0.015,
+          "raw": 8.037
+        },
+        {
+          "feature": "log_pre_volume_surge",
+          "contribution": 0.014,
+          "raw": 0.404
+        },
+        {
+          "feature": "log_market_age_hours",
+          "contribution": 0.009,
+          "raw": 5.005
+        }
+      ],
+      "log_odds": 0.071
+    },
+    {
+      "rank": 0,
+      "dollars": 845.55,
+      "entry_price": 0.2298,
+      "won": true,
+      "won_before_surge": false,
+      "score": 0.516711,
+      "percentile": null,
+      "timestamp": "2026-05-19T14:08:37+00:00",
+      "event_title": "How many ships transit the Strait of Hormuz week of May 11?",
+      "question": "Will fewer than 20 ships transit the Strait of Hormuz between May 11-May 17?",
+      "market_id": "0x330d50532f868a3a04b33a9d299ec09c68847cedbc839dded4412984338eb990",
+      "event_id": "event:462449",
+      "wallet": "0xcd71fd5370880f3d92bb941e628c05840fe0d127",
+      "user_name": "Kevindoto",
+      "transaction": "0x9476155314bb4ea2fa0d1e3dc7db2226a3826c3088247ec030a090dbbdc56f39",
+      "relative_size": 0.0056,
+      "longshotness": 1.4705,
+      "polymarket_event_url": "https://polymarket.com/event/event:462449",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.177,
+          "raw": 1.471
+        },
+        {
+          "feature": "log_pre_volume_surge",
+          "contribution": 0.137,
+          "raw": 2.41
+        },
+        {
+          "feature": "log_hours_to_scheduled_end",
+          "contribution": 0.029,
+          "raw": 0.0
+        },
+        {
+          "feature": "log_wallet_amount_ratio",
+          "contribution": 0.008,
+          "raw": 2.803
+        }
+      ],
+      "log_odds": 0.067
+    },
+    {
+      "rank": 0,
+      "dollars": 2277.38,
+      "entry_price": 0.46,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.514037,
+      "percentile": null,
+      "timestamp": "2026-05-24T03:01:24+00:00",
+      "event_title": "US x Iran permanent peace deal by...?",
+      "question": "US x Iran permanent peace deal by May 26, 2026?",
+      "market_id": "0x421bc1929df1429cf2cb94f80c1ce6a3ed0d1f0b7a2749b9890075f94eb549e9",
+      "event_id": "event:357807",
+      "wallet": "0x5ccf62ac8155e49bc7d021a1a66e9ef18f5579d7",
+      "user_name": "Cungly",
+      "transaction": "0xa43ef6bfbd992d30e5a77c774d2759a58975430735f5034dffd84e8765718421",
+      "relative_size": 0.0003,
+      "longshotness": 0.7765,
+      "polymarket_event_url": "https://polymarket.com/event/event:357807",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.076,
+          "raw": 0.777
+        },
+        {
+          "feature": "log_wallet_amount_ratio",
+          "contribution": 0.035,
+          "raw": 4.797
+        },
+        {
+          "feature": "pre_price_move",
+          "contribution": 0.035,
+          "raw": 0.327
+        },
+        {
+          "feature": "log_trailing_active_wallets",
+          "contribution": 0.024,
+          "raw": 8.728
+        }
+      ],
+      "log_odds": 0.056
+    },
+    {
+      "rank": 0,
+      "dollars": 711.33,
+      "entry_price": 0.67,
+      "won": true,
+      "won_before_surge": false,
+      "score": 0.513772,
+      "percentile": null,
+      "timestamp": "2026-06-07T20:03:57+00:00",
+      "event_title": "Iran closes its airspace by...?",
+      "question": "Iran closes its airspace by June 8?",
+      "market_id": "0xc88e812beb27442554b9231273f6cdda7c96022afc1a5b2a841f03c17dbceaaf",
+      "event_id": "event:438327",
+      "wallet": "0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7",
+      "user_name": "0xFc2F4f50ce2F6045d35558A5E2D8d4b2aC6610c7-1769097007451",
+      "transaction": "0xec389ba219021e8c260bcd9c0f62c7d61fc19f8084d1fbce39019b2f9d53898f",
+      "relative_size": 0.0006,
+      "longshotness": 0.4005,
+      "polymarket_event_url": "https://polymarket.com/event/event:438327",
+      "top_contributions": [
+        {
+          "feature": "log_pre_volume_surge",
+          "contribution": 0.055,
+          "raw": 1.074
+        },
+        {
+          "feature": "pre_price_move",
+          "contribution": 0.047,
+          "raw": 0.442
+        },
+        {
+          "feature": "log_wallet_amount_ratio",
+          "contribution": 0.028,
+          "raw": 4.279
+        },
+        {
+          "feature": "longshotness",
+          "contribution": 0.022,
+          "raw": 0.4
+        }
+      ],
+      "log_odds": 0.055
+    },
+    {
+      "rank": 0,
+      "dollars": 398.81,
+      "entry_price": 0.76,
+      "won": true,
+      "won_before_surge": false,
+      "score": 0.512454,
+      "percentile": null,
+      "timestamp": "2026-02-28T06:34:17+00:00",
+      "event_title": "US strikes Iran by...?",
+      "question": "US strikes Iran by February 28, 2026?",
+      "market_id": "0x3488f31e6449f9803f99a8b5dd232c7ad883637f1c86e6953305a2ef19c77f20",
+      "event_id": "event:114242",
+      "wallet": "0x7a555d69dff70d7a3b5c6fa3b0bd153a28abc349",
+      "user_name": "thenewb44",
+      "transaction": "0x60488a634940cc45e6fc784f6ca316b757bc73a3574f752e19b4a890103cd773",
+      "relative_size": 0.0,
+      "longshotness": 0.2744,
+      "polymarket_event_url": "https://polymarket.com/event/event:114242",
+      "top_contributions": [
+        {
+          "feature": "pre_price_move",
+          "contribution": 0.063,
+          "raw": 0.587
+        },
+        {
+          "feature": "log_trailing_active_wallets",
+          "contribution": 0.036,
+          "raw": 9.637
+        },
+        {
+          "feature": "log_pre_volume_surge",
+          "contribution": 0.033,
+          "raw": 0.72
+        },
+        {
+          "feature": "log_hours_to_scheduled_end",
+          "contribution": 0.029,
+          "raw": 0.0
+        }
+      ],
+      "log_odds": 0.05
+    },
+    {
+      "rank": 0,
+      "dollars": 205.95,
+      "entry_price": 0.2,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.512353,
+      "percentile": null,
+      "timestamp": "2026-01-15T00:01:52+00:00",
+      "event_title": "Khamenei out as Supreme Leader of Iran by January 31?",
+      "question": "Khamenei out as Supreme Leader of Iran by January 31?",
+      "market_id": "0xa8b744720006da3c08b4dc8a61a5ce930542f550fcf8d27380ae898de636799d",
+      "event_id": "event:143573",
+      "wallet": "0xf7f5d456888bb54a0447a41acf0dcbc9d099fe12",
+      "user_name": "SimpleSimonSays",
+      "transaction": "0x7a91c2dbad768983c59fa2f5b9755f3b4e6c47e34c5942013377dd3fcaf8f04c",
+      "relative_size": 0.0001,
+      "longshotness": 1.6094,
+      "polymarket_event_url": "https://polymarket.com/event/event:143573",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.197,
+          "raw": 1.609
+        },
+        {
+          "feature": "log_trailing_active_wallets",
+          "contribution": 0.016,
+          "raw": 8.149
+        },
+        {
+          "feature": "log_market_amount_ratio",
+          "contribution": 0.005,
+          "raw": 2.34
+        },
+        {
+          "feature": "log_market_age_hours",
+          "contribution": 0.004,
+          "raw": 5.506
+        }
+      ],
+      "log_odds": 0.049
+    },
+    {
+      "rank": 0,
+      "dollars": 465.68,
+      "entry_price": 0.887,
+      "won": true,
+      "won_before_surge": false,
+      "score": 0.511829,
+      "percentile": null,
+      "timestamp": "2026-02-28T20:40:47+00:00",
+      "event_title": "Khamenei out as Supreme Leader of Iran by February 28?",
+      "question": "Khamenei out as Supreme Leader of Iran by February 28?",
+      "market_id": "0xd4bbf7f6707c67beb736135ad32a41f6db41f8ae52d3ac4919650de9eeb94ed8",
+      "event_id": "event:162818",
+      "wallet": "0x0a6d26d31b28fd5a84c301f8b27296612f3b1d0a",
+      "user_name": "Bikesarethebest",
+      "transaction": "0x4d9e4d8aa5c3bd887cbaf38e91469e9279ac9880b96b176dc5e1e873831dd12f",
+      "relative_size": 0.0,
+      "longshotness": 0.1199,
+      "polymarket_event_url": "https://polymarket.com/event/event:162818",
+      "top_contributions": [
+        {
+          "feature": "pre_price_move",
+          "contribution": 0.1,
+          "raw": 0.932
+        },
+        {
+          "feature": "log_pre_volume_surge",
+          "contribution": 0.057,
+          "raw": 1.107
+        },
+        {
+          "feature": "log_trailing_active_wallets",
+          "contribution": 0.03,
+          "raw": 9.194
+        },
+        {
+          "feature": "log_hours_to_scheduled_end",
+          "contribution": 0.029,
+          "raw": 0.0
+        }
+      ],
+      "log_odds": 0.047
+    },
+    {
+      "rank": 0,
+      "dollars": 214.0,
+      "entry_price": 0.2471,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.511611,
+      "percentile": null,
+      "timestamp": "2026-03-16T19:08:27+00:00",
+      "event_title": "Will Crude Oil (CL) hit__ by end of March?",
+      "question": "Will Crude Oil (CL) hit (HIGH) $100 by end of March?",
+      "market_id": "0xc5300759dc2089042380795fe7384010a6b6ebdf9e6da7ed3f786d9a5f61c563",
+      "event_id": "event:237260",
+      "wallet": "0xc3a6f4c5573c231cf3b91df2be361e3b45b4765e",
+      "user_name": "0xc3a6F4c5573C231cf3b91DF2BE361e3b45B4765E-1759170156806",
+      "transaction": "0xc8d8a348b5351ffbe3369673fdf0bbf512c73d3a61fae64e2b740e8306a1a957",
+      "relative_size": 0.0001,
+      "longshotness": 1.3978,
+      "polymarket_event_url": "https://polymarket.com/event/event:237260",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.166,
+          "raw": 1.398
+        },
+        {
+          "feature": "log_trailing_active_wallets",
+          "contribution": 0.02,
+          "raw": 8.458
+        },
+        {
+          "feature": "pre_price_move",
+          "contribution": 0.011,
+          "raw": 0.111
+        },
+        {
+          "feature": "log_event_markets",
+          "contribution": 0.011,
+          "raw": 3.401
+        }
+      ],
+      "log_odds": 0.046
+    },
+    {
+      "rank": 0,
+      "dollars": 433.69,
+      "entry_price": 0.6181,
+      "won": true,
+      "won_before_surge": false,
+      "score": 0.50719,
+      "percentile": null,
+      "timestamp": "2026-04-07T22:42:51+00:00",
+      "event_title": "US x Iran ceasefire by...?",
+      "question": "US x Iran ceasefire by April 7?",
+      "market_id": "0x4c5701bcde0b8fb7d7f48c8e9d20245a6caa58c61a77f981fad98f2bfa0b1bc7",
+      "event_id": "event:236840",
+      "wallet": "0x285171fec5a9a6e7b8354a79f6dbf571a091dd19",
+      "user_name": "thejuicesoftheworldwin",
+      "transaction": "0x4f49f03a293d01ab7140697ad23b05045f7308c4861da183b7f5e524cfab37d7",
+      "relative_size": 0.0,
+      "longshotness": 0.481,
+      "polymarket_event_url": "https://polymarket.com/event/event:236840",
+      "top_contributions": [
+        {
+          "feature": "log_pre_volume_surge",
+          "contribution": 0.064,
+          "raw": 1.21
+        },
+        {
+          "feature": "pre_price_move",
+          "contribution": 0.034,
+          "raw": 0.318
+        },
+        {
+          "feature": "longshotness",
+          "contribution": 0.034,
+          "raw": 0.481
+        },
+        {
+          "feature": "log_hours_to_scheduled_end",
+          "contribution": 0.029,
+          "raw": 0.0
+        }
+      ],
+      "log_odds": 0.029
+    },
+    {
+      "rank": 0,
+      "dollars": 2000.0,
+      "entry_price": 0.1643,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.505724,
+      "percentile": null,
+      "timestamp": "2025-10-16T17:52:55+00:00",
+      "event_title": "Russia x Ukraine ceasefire in 2025?",
+      "question": "Russia x Ukraine ceasefire in 2025?",
+      "market_id": "0x8ee2f1640386310eb5e7ffa596ba9335f2d324e303d21b0dfea6998874445791",
+      "event_id": "event:16108",
+      "wallet": "0xd2ab906144c7bfa77fe46cc160e3e33906371f24",
+      "user_name": "Johnson1",
+      "transaction": "0xfe0d3ca3613ca4976dde86a252f7662924bc68d318927bec52698f418a42a417",
+      "relative_size": 0.0175,
+      "longshotness": 1.8058,
+      "polymarket_event_url": "https://polymarket.com/event/event:16108",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.225,
+          "raw": 1.806
+        },
+        {
+          "feature": "log_pre_volume_surge",
+          "contribution": 0.031,
+          "raw": 0.683
+        },
+        {
+          "feature": "log_wallet_prior_trades",
+          "contribution": 0.007,
+          "raw": 2.079
+        },
+        {
+          "feature": "pre_price_move",
+          "contribution": 0.006,
+          "raw": 0.063
+        }
+      ],
+      "log_odds": 0.023
+    },
+    {
+      "rank": 0,
+      "dollars": 412.25,
+      "entry_price": 0.38,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.505153,
+      "percentile": null,
+      "timestamp": "2026-06-10T21:40:10+00:00",
+      "event_title": "Trump announces US x Iran ceasefire over by...?",
+      "question": "Trump announces US x Iran ceasefire over by June 30?",
+      "market_id": "0x26ca74d41edc9e3a6643698fbe8eae446377e4579d2f55f505da4ff6a1cf0f66",
+      "event_id": "event:574642",
+      "wallet": "0x0fa66e806ccde64e557c867c36276ae281f32663",
+      "user_name": "bl4ckvoya1",
+      "transaction": "0x3df9d21cf2a1250be77ae8bfeea279fd9048f55a2cc5f7d55f8ce7fd9db60a4e",
+      "relative_size": 0.0009,
+      "longshotness": 0.9676,
+      "polymarket_event_url": "https://polymarket.com/event/event:574642",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.104,
+          "raw": 0.968
+        },
+        {
+          "feature": "log_market_age_hours",
+          "contribution": 0.021,
+          "raw": 3.801
+        },
+        {
+          "feature": "log_wallet_amount_ratio",
+          "contribution": 0.021,
+          "raw": 3.743
+        },
+        {
+          "feature": "pre_price_move",
+          "contribution": 0.02,
+          "raw": 0.192
+        }
+      ],
+      "log_odds": 0.021
+    },
+    {
+      "rank": 0,
+      "dollars": 915.61,
+      "entry_price": 0.51,
+      "won": true,
+      "won_before_surge": false,
+      "score": 0.504732,
+      "percentile": null,
+      "timestamp": "2026-04-20T16:51:00+00:00",
+      "event_title": "US x Iran diplomatic meeting by...?",
+      "question": "US x Iran diplomatic meeting by April 21, 2026?",
+      "market_id": "0x6c31c73a5447ef744d271098ce51594afa5a521fe367c07f7138c868703d693f",
+      "event_id": "event:371649",
+      "wallet": "0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d",
+      "user_name": "tetrose",
+      "transaction": "0xa5ce0d5a7e05d8a5717ddd8593da7894743429fda5cfd6fda4f16cc3d13d3bec",
+      "relative_size": 0.001,
+      "longshotness": 0.6734,
+      "polymarket_event_url": "https://polymarket.com/event/event:371649",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.061,
+          "raw": 0.673
+        },
+        {
+          "feature": "pre_price_move",
+          "contribution": 0.025,
+          "raw": 0.24
+        },
+        {
+          "feature": "log_wallet_amount_ratio",
+          "contribution": 0.022,
+          "raw": 3.827
+        },
+        {
+          "feature": "log_hours_to_scheduled_end",
+          "contribution": 0.019,
+          "raw": 2.098
+        }
+      ],
+      "log_odds": 0.019
+    },
+    {
+      "rank": 0,
+      "dollars": 120.0,
+      "entry_price": 0.2,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.504001,
+      "percentile": null,
+      "timestamp": "2025-06-24T08:58:07+00:00",
+      "event_title": "Khamenei out as Supreme Leader of Iran by July 31?",
+      "question": "Khamenei out as Supreme Leader of Iran by July 31?",
+      "market_id": "0x5d892486e700e4b7afb9b1726ce4697b0c3002bc086dca4bf1131c932788e920",
+      "event_id": "event:27821",
+      "wallet": "0x938958bda84f140aa53946c5ff504f6ce052aaff",
+      "user_name": "0x938958BDA84f140AA53946C5Ff504F6Ce052AAFf-1721588151126",
+      "transaction": "0x4a76128ed0a6bfed59868e0b031462f2c632db9ad1d967a27ac0ce3d9a6a889d",
+      "relative_size": 0.001,
+      "longshotness": 1.6094,
+      "polymarket_event_url": "https://polymarket.com/event/event:27821",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.197,
+          "raw": 1.609
+        },
+        {
+          "feature": "log_market_age_hours",
+          "contribution": 0.012,
+          "raw": 4.739
+        },
+        {
+          "feature": "log_market_amount_ratio",
+          "contribution": 0.01,
+          "raw": 1.532
+        },
+        {
+          "feature": "log_wallet_prior_trades",
+          "contribution": 0.003,
+          "raw": 4.304
+        }
+      ],
+      "log_odds": 0.016
+    },
+    {
+      "rank": 0,
+      "dollars": 534.15,
+      "entry_price": 0.5341,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.502121,
+      "percentile": null,
+      "timestamp": "2026-04-20T14:03:32+00:00",
+      "event_title": "US x Iran diplomatic meeting by...?",
+      "question": "US x Iran diplomatic meeting by April 21, 2026?",
+      "market_id": "0x6c31c73a5447ef744d271098ce51594afa5a521fe367c07f7138c868703d693f",
+      "event_id": "event:371649",
+      "wallet": "0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7",
+      "user_name": "0xFc2F4f50ce2F6045d35558A5E2D8d4b2aC6610c7-1769097007451",
+      "transaction": "0x6dc44d907750a83e12fecfd4b2fbecb826a50741a3d4f42e5eb00d509948f1e8",
+      "relative_size": 0.0007,
+      "longshotness": 0.6271,
+      "polymarket_event_url": "https://polymarket.com/event/event:371649",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.055,
+          "raw": 0.627
+        },
+        {
+          "feature": "log_pre_volume_surge",
+          "contribution": 0.027,
+          "raw": 0.622
+        },
+        {
+          "feature": "log_wallet_amount_ratio",
+          "contribution": 0.024,
+          "raw": 3.997
+        },
+        {
+          "feature": "log_hours_to_scheduled_end",
+          "contribution": 0.017,
+          "raw": 2.393
+        }
+      ],
+      "log_odds": 0.008
+    },
+    {
+      "rank": 0,
+      "dollars": 104.84,
+      "entry_price": 0.4473,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.500485,
+      "percentile": null,
+      "timestamp": "2025-06-22T14:52:31+00:00",
+      "event_title": "Will Iran close the Strait of Hormuz before July?",
+      "question": "Will Iran close the Strait of Hormuz before July?",
+      "market_id": "0x0f4d9792bdf45a5fa5f717cbe55d78107878854816374b2dd741f46062aba2b0",
+      "event_id": "event:27199",
+      "wallet": "0xd61fa741a1d191ed143deb015f50012da78410bf",
+      "user_name": "FIREPILLAR",
+      "transaction": "0xbd0c069bce91703fea2c8b5dd48c81df1664f9415b0f47b213dc234edf589f29",
+      "relative_size": 0.0002,
+      "longshotness": 0.8045,
+      "polymarket_event_url": "https://polymarket.com/event/event:27199",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.08,
+          "raw": 0.804
+        },
+        {
+          "feature": "pre_price_move",
+          "contribution": 0.045,
+          "raw": 0.418
+        },
+        {
+          "feature": "log_pre_volume_surge",
+          "contribution": 0.016,
+          "raw": 0.43
+        },
+        {
+          "feature": "log_market_amount_ratio",
+          "contribution": 0.009,
+          "raw": 1.582
+        }
+      ],
+      "log_odds": 0.002
+    },
+    {
+      "rank": 0,
+      "dollars": 179.31,
+      "entry_price": 0.4,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.500137,
+      "percentile": null,
+      "timestamp": "2026-05-22T17:51:49+00:00",
+      "event_title": "US x Iran diplomatic meeting by...?",
+      "question": "US x Iran diplomatic meeting by June 15, 2026?",
+      "market_id": "0x35c73eb41a0ee54b49358c523a2d3335e9df5ee21bba9e526813a6fbaa0f70b6",
+      "event_id": "event:371649",
+      "wallet": "0x68722f6d6e51947c88724c3f382b60f4f8cc876f",
+      "user_name": "Pycckue-Ha-Mecme",
+      "transaction": "0x5b89d3cee931942f1b8ecfd49ecc9151ca715367b7418c9116b4e63122fcd0d2",
+      "relative_size": 0.0007,
+      "longshotness": 0.9163,
+      "polymarket_event_url": "https://polymarket.com/event/event:371649",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.097,
+          "raw": 0.916
+        },
+        {
+          "feature": "log_hours_to_scheduled_end",
+          "contribution": 0.029,
+          "raw": 0.0
+        },
+        {
+          "feature": "log_market_age_hours",
+          "contribution": 0.014,
+          "raw": 4.515
+        },
+        {
+          "feature": "log_event_markets",
+          "contribution": 0.012,
+          "raw": 3.555
+        }
+      ],
+      "log_odds": 0.001
+    },
+    {
+      "rank": 0,
+      "dollars": 200.0,
+      "entry_price": 0.4441,
+      "won": false,
+      "won_before_surge": false,
+      "score": 0.500123,
+      "percentile": null,
+      "timestamp": "2026-07-12T08:08:07+00:00",
+      "event_title": "Iran military action against a gulf state on...?",
+      "question": "Iran military action against a Gulf State on July 13?",
+      "market_id": "0x83a77ebdd51de03302e736ba66c9d2285da508f7b282814a84ab5129b3098e4f",
+      "event_id": "event:682091",
+      "wallet": "0x83f107cd7f190bd52d906489a7aaa950b8451936",
+      "user_name": "0xCf46f45cE63f56201B8952B6B9Af2bEb572804cc-1760082884757",
+      "transaction": "0x3138a32cf56bd7f20815a33cd5a9658e062b22d5c99cd9514ac5acf2491dc364",
+      "relative_size": 0.0026,
+      "longshotness": 0.8118,
+      "polymarket_event_url": "https://polymarket.com/event/event:682091",
+      "top_contributions": [
+        {
+          "feature": "longshotness",
+          "contribution": 0.081,
+          "raw": 0.812
+        },
+        {
+          "feature": "pre_price_move",
+          "contribution": 0.03,
+          "raw": 0.281
+        },
+        {
+          "feature": "log_market_age_hours",
+          "contribution": 0.015,
+          "raw": 4.416
+        },
+        {
+          "feature": "log_pre_volume_surge",
+          "contribution": 0.013,
+          "raw": 0.393
+        }
+      ],
+      "log_odds": 0.0
+    }
+  ],
+  "false_positive_wallets": [
+    {
+      "wallet": "0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7",
+      "user_name": "0xFc2F4f50ce2F6045d35558A5E2D8d4b2aC6610c7-1769097007451",
+      "calls": 3,
+      "dollars": 1386.17,
+      "wins": 1,
+      "questions": [
+        "US announces new Iran agreement/ceasefire extension by June 12?",
+        "Iran closes its airspace by June 8?",
+        "US x Iran diplomatic meeting by April 21, 2026?"
+      ],
+      "mean_score": 0.5139
+    },
+    {
+      "wallet": "0x0eafc20c32e3885f9dd7bd68c56484cad61b97e2",
+      "user_name": "0x0eAfC20c32E3885f9dD7bd68c56484CaD61B97E2-1769906322965",
+      "calls": 1,
+      "dollars": 400.0,
+      "wins": 0,
+      "questions": [
+        "US strikes Iran by February 1, 2026?"
+      ],
+      "mean_score": 0.6296
+    },
+    {
+      "wallet": "0xbdc8abf39513839ef3c1eb2aa98789f5a78edc1e",
+      "user_name": "ztrrtt",
+      "calls": 1,
+      "dollars": 225.6,
+      "wins": 0,
+      "questions": [
+        "Will Mohammed bin Salman cease to be the de facto leader of Saudi Arabia by June 30, 2026?"
+      ],
+      "mean_score": 0.5907
+    },
+    {
+      "wallet": "0x84a520417371c3506ba5027386d83d8912358581",
+      "user_name": "Kenton807",
+      "calls": 1,
+      "dollars": 109.48,
+      "wins": 0,
+      "questions": [
+        "Will China invade Taiwan by June 30, 2026?"
+      ],
+      "mean_score": 0.5751
+    },
+    {
+      "wallet": "0x048215305cbcf7cc790735bf00119551d75c6b0a",
+      "user_name": "dumbfuqLIQUIDITYprovider",
+      "calls": 1,
+      "dollars": 207.52,
+      "wins": 0,
+      "questions": [
+        "US x Iran permanent peace deal by May 26, 2026?"
+      ],
+      "mean_score": 0.5532
+    },
+    {
+      "wallet": "0x162f6fff88a52864f2ecc9833e58089d5254798d",
+      "user_name": "Valen9",
+      "calls": 1,
+      "dollars": 1906.8,
+      "wins": 0,
+      "questions": [
+        "US announces new Iran agreement/ceasefire extension by June 12?"
+      ],
+      "mean_score": 0.5443
+    },
+    {
+      "wallet": "0xe83816997c000207fbea6a8924c0d64fe5ec92fb",
+      "user_name": "Pnpnpnpn",
+      "calls": 1,
+      "dollars": 2000.0,
+      "wins": 0,
+      "questions": [
+        "US forces enter Iran by March 14?"
+      ],
+      "mean_score": 0.5242
+    },
+    {
+      "wallet": "0xa7d1ae08567d192db3c3cf1858c62c76dc8cb824",
+      "user_name": "Cinibengales",
+      "calls": 1,
+      "dollars": 152.0,
+      "wins": 0,
+      "questions": [
+        "US forces enter Iran by March 31?"
+      ],
+      "mean_score": 0.5231
+    },
+    {
+      "wallet": "0xf8a72ca42a0a5824cde2beee8df26faa8e1d6fa3",
+      "user_name": "CertifiedCRY",
+      "calls": 1,
+      "dollars": 434.55,
+      "wins": 1,
+      "questions": [
+        "US strikes Iraq by February 28?"
+      ],
+      "mean_score": 0.5206
+    },
+    {
+      "wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
+      "user_name": "0xa7517ed74c6b07843946e0e69cad10a9fa94e05",
+      "calls": 1,
+      "dollars": 3285.27,
+      "wins": 0,
+      "questions": [
+        "Israel x Iran ceasefire continues through August 2?"
+      ],
+      "mean_score": 0.5183
+    },
+    {
+      "wallet": "0x64e93f87d8a0c1b2cde6f20d71f211372a95eb4c",
+      "user_name": "oudine2",
+      "calls": 1,
+      "dollars": 120.0,
+      "wins": 0,
+      "questions": [
+        "Khamenei out as Supreme Leader of Iran by January 31?"
+      ],
+      "mean_score": 0.5179
+    },
+    {
+      "wallet": "0xcd71fd5370880f3d92bb941e628c05840fe0d127",
+      "user_name": "Kevindoto",
+      "calls": 1,
+      "dollars": 845.55,
+      "wins": 1,
+      "questions": [
+        "Will fewer than 20 ships transit the Strait of Hormuz between May 11-May 17?"
+      ],
+      "mean_score": 0.5167
+    },
+    {
+      "wallet": "0x5ccf62ac8155e49bc7d021a1a66e9ef18f5579d7",
+      "user_name": "Cungly",
+      "calls": 1,
+      "dollars": 2277.38,
+      "wins": 0,
+      "questions": [
+        "US x Iran permanent peace deal by May 26, 2026?"
+      ],
+      "mean_score": 0.514
+    },
+    {
+      "wallet": "0x7a555d69dff70d7a3b5c6fa3b0bd153a28abc349",
+      "user_name": "thenewb44",
+      "calls": 1,
+      "dollars": 398.81,
+      "wins": 1,
+      "questions": [
+        "US strikes Iran by February 28, 2026?"
+      ],
+      "mean_score": 0.5125
+    },
+    {
+      "wallet": "0xf7f5d456888bb54a0447a41acf0dcbc9d099fe12",
+      "user_name": "SimpleSimonSays",
+      "calls": 1,
+      "dollars": 205.95,
+      "wins": 0,
+      "questions": [
+        "Khamenei out as Supreme Leader of Iran by January 31?"
+      ],
+      "mean_score": 0.5124
+    },
+    {
+      "wallet": "0x0a6d26d31b28fd5a84c301f8b27296612f3b1d0a",
+      "user_name": "Bikesarethebest",
+      "calls": 1,
+      "dollars": 465.68,
+      "wins": 1,
+      "questions": [
+        "Khamenei out as Supreme Leader of Iran by February 28?"
+      ],
+      "mean_score": 0.5118
+    },
+    {
+      "wallet": "0xc3a6f4c5573c231cf3b91df2be361e3b45b4765e",
+      "user_name": "0xc3a6F4c5573C231cf3b91DF2BE361e3b45B4765E-1759170156806",
+      "calls": 1,
+      "dollars": 214.0,
+      "wins": 0,
+      "questions": [
+        "Will Crude Oil (CL) hit (HIGH) $100 by end of March?"
+      ],
+      "mean_score": 0.5116
+    },
+    {
+      "wallet": "0x285171fec5a9a6e7b8354a79f6dbf571a091dd19",
+      "user_name": "thejuicesoftheworldwin",
+      "calls": 1,
+      "dollars": 433.69,
+      "wins": 1,
+      "questions": [
+        "US x Iran ceasefire by April 7?"
+      ],
+      "mean_score": 0.5072
+    },
+    {
+      "wallet": "0xd2ab906144c7bfa77fe46cc160e3e33906371f24",
+      "user_name": "Johnson1",
+      "calls": 1,
+      "dollars": 2000.0,
+      "wins": 0,
+      "questions": [
+        "Russia x Ukraine ceasefire in 2025?"
+      ],
+      "mean_score": 0.5057
+    },
+    {
+      "wallet": "0x0fa66e806ccde64e557c867c36276ae281f32663",
+      "user_name": "bl4ckvoya1",
+      "calls": 1,
+      "dollars": 412.25,
+      "wins": 0,
+      "questions": [
+        "Trump announces US x Iran ceasefire over by June 30?"
+      ],
+      "mean_score": 0.5052
+    },
+    {
+      "wallet": "0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d",
+      "user_name": "tetrose",
+      "calls": 1,
+      "dollars": 915.61,
+      "wins": 1,
+      "questions": [
+        "US x Iran diplomatic meeting by April 21, 2026?"
+      ],
+      "mean_score": 0.5047
+    },
+    {
+      "wallet": "0x938958bda84f140aa53946c5ff504f6ce052aaff",
+      "user_name": "0x938958BDA84f140AA53946C5Ff504F6Ce052AAFf-1721588151126",
+      "calls": 1,
+      "dollars": 120.0,
+      "wins": 0,
+      "questions": [
+        "Khamenei out as Supreme Leader of Iran by July 31?"
+      ],
+      "mean_score": 0.504
+    },
+    {
+      "wallet": "0xd61fa741a1d191ed143deb015f50012da78410bf",
+      "user_name": "FIREPILLAR",
+      "calls": 1,
+      "dollars": 104.84,
+      "wins": 0,
+      "questions": [
+        "Will Iran close the Strait of Hormuz before July?"
+      ],
+      "mean_score": 0.5005
+    },
+    {
+      "wallet": "0x68722f6d6e51947c88724c3f382b60f4f8cc876f",
+      "user_name": "Pycckue-Ha-Mecme",
+      "calls": 1,
+      "dollars": 179.31,
+      "wins": 0,
+      "questions": [
+        "US x Iran diplomatic meeting by June 15, 2026?"
+      ],
+      "mean_score": 0.5001
+    },
+    {
+      "wallet": "0x83f107cd7f190bd52d906489a7aaa950b8451936",
+      "user_name": "0xCf46f45cE63f56201B8952B6B9Af2bEb572804cc-1760082884757",
+      "calls": 1,
+      "dollars": 200.0,
+      "wins": 0,
+      "questions": [
+        "Iran military action against a Gulf State on July 13?"
+      ],
+      "mean_score": 0.5001
+    }
+  ]
+}
